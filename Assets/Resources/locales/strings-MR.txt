@@ -1,0 +1,1021 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="txt_gummy_desc" ScaleFactor="1">Gummy Paradise is a fun and colorful drag and connect puzzle adventure that lets you explore a world filled with candy!</string>
+  <string name="txt_fruitblast_desc" ScaleFactor="1">Fruit Cube Blast is a fun puzzle game you can enjoy for FREE! Fresh fruit flavors are just a few taps away! Download now and start playing!</string>
+  <string name="txt_fruitblast_desc_1" ScaleFactor="1">Fruit Cube Blast is a fun puzzle game you can enjoy for FREE! Fresh fruit flavors are just a few taps away! Download now and start playing!</string>
+  <string name="txt_TitleLanguage">मराठी</string>
+  <!--मराठी-->
+  <!--txt_TitleLanguage-->
+  <string name="txt_MoreAppsBtn">अिधक ऐꀣस</string>
+  <!--अधिक ऐप्स -->
+  <!--txt_MoreAppsBtn-->
+  <string name="txt_BackExit">बाहेर पडꀗयासाठी पुꀢहा दाबा</string>
+  <!--बाहेर पडण्यासाठी पुन्हा दाबा-->
+  <!--txtBackExit-->
+  <string name="txt_HoldFor3Sec">3 सेकंदांसाठी धꈆन ठेवा</string>
+  <!--3 सेकंदांसाठी धरून ठेवा-->
+  <!--txt_HoldFor3Sec-->
+  <string name="txt_DragPictures">िचꁔ ओढा</string>
+  <!--चित्र ओढा-->
+  <!--txt_DragPictures-->
+  <string name="txt_ShapePuzzle">आकाराची कोडी</string>
+  <!--आकाराची कोडी-->
+  <!--txt_ShapePuzzle-->
+  <string name="txt_PictureMystery">िचꁔ रहꀵय</string>
+  <!--चित्र रहस्य-->
+  <!--txt_PictureMystery-->
+  <string name="txt_JigsawPuzzle">िजगसॉव कोडे</string>
+  <!--जिगसॉव कोडे-->
+  <!--txt_JigsawPuzzle-->
+  <string name="txt_MOREAPPS">अिधक ऐꀣस</string>
+  <!--अधिक ऐप्स-->
+  <!--txt_MoreAppsBtn-->
+  <string name="txt_LearnWith">मराठी सह पण िशका</string>
+  <!--मराठी सह पण शिका-->
+  <!--txtLearnWith-->
+  <string name="txt_forGrownUp">मोꀔया माणसांसाठी</string>
+  <!--मोठ्या माणसांसाठी-->
+  <!--txt_forGrownUp-->
+  <string name="txt_txt_Inst">ꁙेवश िमळवꀗयासाठी, अंक ꁙिवꀴठ कराा.</string>
+  <!--प्रेवश मिळवण्यासाठी, अंक प्रविष्ठ करा-->
+  <!--txt_access-->
+  <string name="Zero">शूꀢय</string>
+  <!--शून्य-->
+  <string name="One">एक</string>
+  <!--एक-->
+  <string name="Two">दोन</string>
+  <!--दोन-->
+  <string name="Three">तीन</string>
+  <!--तीन-->
+  <string name="Four">चार</string>
+  <!--चार-->
+  <string name="Five">पाच</string>
+  <!--पाच-->
+  <string name="Six">सहा</string>
+  <!--सहा-->
+  <string name="Seven">सात</string>
+  <!--सात-->
+  <string name="Eight">आठ</string>
+  <!--आठ-->
+  <string name="Nine">नऊ</string>
+  <!--नऊ-->
+  <string name="txt_Settng_Title">सेिटंꀅज</string>
+  <!--सेटिंग्ज-->
+  <!--txt_Settng_Title-->
+  <string name="txt_rateUs">गेमचा आनंद घेत आहात का?</string>
+  <!--गेमचा आनंद घेत आहात का?-->
+  <!--txt_rateUs-->
+  <string name="txt_rateUsReview_microsoft">Please Visit Microsoft Store To Review</string>
+  <string name="txt_rateUsReview_amazon">Please Visit Amazon Appstore To Review</string>
+  <string name="txt_rateUsReview_ios">Please Visit App Store To Review</string>
+  <string name="txt_rateUsReview_google">Please Visit Google Play Store To Review</string>
+  <string name="txt_rateUsReview">पुनरावलोकन करꀗयासाठी ꀵटोअरला भेट ꈈा</string>
+  <!--पुनरावलोकन करण्यासाठी स्टोअरला भेट द्या-->
+  <!--txt_rateUsReview-->
+  <string name="title_selectLanguage">भाषा िनवडा</string>
+  <!--भाषा निवडा-->
+  <!--title_selectLanguage-->
+  <string name="txt_SELECTLANGUAGEPOPUP">भाषा िनवडा</string>
+  <!--भाषा निवडा-->
+  <!--title_selectLanguage-->
+  <string name="txt_BGMusic">पाꈃꈁसंगीत</string>
+  <!--पार्श्वसंगीत-->
+  <!--txt_BGMusic-->
+  <string name="txt_Sound">ꀡवनी</string>
+  <!--ध्वनी-->
+  <!--txt_Sound-->
+  <string name="txt_MagneticEffect">तुकडे जोडꀗयात चुंबकीय ꁙभाव</string>
+  <!--तुकडे जोडण्यात चुंबकीय प्रभाव-->
+  <!--txt_MagneticEffect-->
+  <string name="txt_JigsawModeSettings">िजगसॉव मोड सेिटंꀅज</string>
+  <!--जिगसॉव मोड सेटिंग्ज-->
+  <!--txt_JigsawModeSettings-->
+  <string name="txt_GenerateJigsawReport">िरपोटꈁ िनमण करा</string>
+  <!--रिपोर्ट निमण करा-->
+  <!--txt_GenerateJigsawReport-->
+  <string name="txt_ViewReportcard">िरपोटꈁ काडꈁ पहा</string>
+  <!--रिपोर्ट कार्ड पहा-->
+  <!--txt_ViewReportcard-->
+  <string name="txt_VisibleMode">दृꀳय मोड</string>
+  <!--दृश्य मोड-->
+  <!--txt_VisibleMDstng-->
+  <string name="txt_ShowMoreappBtn">मुꀄय मेनूमधून "अिधक अॅꀣस बटण" लपवा</string>
+  <!--अधिक ऐप्स बटण-->
+  <!--txt_ShowMoreappBtn-->
+  <string name="txt_Share">शेअर करा</string>
+  <!--शेअर करा-->
+  <!--txt_SocialShare-->
+  <string name="txt_WhyItsFree">हे मोफत का आहे?</string>
+  <!--हे मोफत का आहे-->
+  <!--txt_WhyFree-->
+  <string name="txt_SelectfromPlayMode">ꀣले मोड मधून िनवडा</string>
+  <!--प्ले मोड मधून निवडा-->
+  <!--txt_SelectfromPlayMode-->
+  <string name="txt_Pieces">खंड</string>
+  <!--खंड-->
+  <!--txt_Pieces-->
+  <string name="txt_PuzzleAssist">कोडे साहायक</string>
+  <!--कोडे साहायक-->
+  <!--txt_PuzzleAssist-->
+  <string name="txt_ShowImginBg">पाꈃꈁभूमीमꀡये ꁙितमा दशꈁवा</string>
+  <!--पार्श्वभूमीमध्ये प्रतिमा दर्शवा-->
+  <!--txt_ShowImginBg-->
+  <string name="txt_ShowTimer">टायमर दाखवा</string>
+  <!--टायमर दाखवा-->
+  <!--txt_ShowTimer-->
+  <string name="txt_HideLines">लाईनी लपवा</string>
+  <!--लाईनी लपवा-->
+  <!--txt_HideLines-->
+  <string name="txt_SelectJigsawStyle">िजगसॉव शैली िनवडा</string>
+  <!--जिगसॉव शैली निवडा-->
+  <!--txt_SelectJigsawStyle-->
+  <string name="txt_DearParents">िꁙय पालक,</string>
+  <!--प्रिय पालक-->
+  <!--txt_DearParents-->
+  <string name="txt_MainContaintAssistMode">तुꀧहाला आिण तुमꀈया मुलांना आवडेल असे नवे वैिशꈓ्य आꀧही समािवꈓ केले आहे! कोꀕयाचा सहाꀨयक मुलांसाठी कोडे सोडवत नाही, ꀘया ꀘयांना कोडे कसे सोडवावे यामꀡये मदत करतो. बाहेरꀈया तुकꀕयांसोबत सुꈆवात करणे आिण मग तुमꀈया पꈐतीने काम करणे नेहमी उꈄम असते. कोꀕयांचा सहाꀨयक सिꀹय केꀰयानंतर, पिहꀰयांदा बाहेरचे तुकडे दशꈁवले जातील, ꀐयाꈇारे पꈐतशीरपणे कोडे सोडवꀗयासाठी मुलांना अनुभव िमळेल. तुमꀈया नकळत, ते मोठी 36 तुकꀕयांची कोडी ꀵवत: सोडवꀗयास तयार होतील!</string>
+  <!--तुम्हाला आणि तुमच्या मुलांना आवडेल असे नवे वैशिष्ट्य आम्ही समाविष्ट केले आहे! कोड्याचा सहाय्यक मुलांसाठी कोडे सोडवत नाही, त्या त्यांना कोडे कसे सोडवावे यामध्ये मदत करतो. बाहेरच्या तुकड्यांसोबत सुरूवात करणे आणि मग तुमच्या पद्धतीने काम करणे नेहमी उत्तम असते. कोड्यांचा सहाय्यक सक्रिय केल्यानंतर, पहिल्यांदा बाहेरचे तुकडे दर्शवले जातील, ज्याद्वारे पद्धतशीरपणे कोडे सोडवण्यासाठी मुलांना अनुभव मिळेल. तुमच्या नकळत, ते मोठी 36 तुकड्यांची कोडी स्वत: सोडवण्यास तयार होतील!-->
+  <!--txt_MainContaintAssistMode-->
+  <string name="txt_ThanksGiving">
+    आमꀈयासोबत िशकꀰयाबꈡल धꀢयवाद,
+    RV AppStudios Team
+  </string>
+  <!--txt_ThanksGiving-->
+  <!-- आमच्यासोबत शिकल्याबद्दल धन्यवाद, RV AppStudios Team-->
+  <string name="txt_SelectJigsawStyle">िजगसॉव शैली िनवडा</string>
+  <!--जिगसॉव शैली निवडा-->
+  <!--txt_SelectJigsawStyle-->
+  <string name="txt_JigsawReportCardTitle">िरपोटꈁ काडꈁ</string>
+  <!--रिपोर्ट कार्ड-->
+  <!--txt_ReportCardTitle-->
+  <string name="txt_No">अंक</string>
+  <!--अंक-->
+  <!--txt_TracedNum-->
+  <string name="txt_Picture">िचꁔ</string>
+  <!--चित्र-->
+  <!--txt_Picture-->
+  <string name="txt_Date-Time">िदनांक/समय</string>
+  <!--दिनांक/समय-->
+  <!--txt_Date_Time-->
+  <string name="txt_Duration">कालावधी</string>
+  <!--कालावधी-->
+  <!--txt_Duration-->
+  <string name="txt_Pieces">खंड</string>
+  <!--खंड-->
+  <!--txt_Pieces-->
+  <string name="txt_NoReport">िरपोटꈁ नाही</string>
+  <!--रिपोर्ट नाही-->
+  <!--txt_NoReport-->
+  <string name="txt_VisibleModeSettingsTitle">दृꀳय मोड सेिटंꀅज</string>
+  <!--दृश्य मोड सेटिंग्ज-->
+  <!--txt_VisibleTitle-->
+  <string name="txt_TitleKids">मुलांसाठी गेꀧस</string>
+  <!--मुलांसाठी गेम्स-->
+  <!--txt_TitleKids-->
+  <string name="txt_TitleParents">पालकांसाठी गेꀧस</string>
+  <!--पालकांसाठी गेम्स-->
+  <!--txt_TitleParents-->
+  <string name="txt_Kids">मुले</string>
+  <!--मुले-->
+  <!--txt_Kids-->
+  <string name="txt_Parents">पालक</string>
+  <!--पालक-->
+  <!--txt_Parents-->
+  <string name="txt_Play_now">आता खेळा</string>
+  <!--आता खेळा-->
+  <!--txt_Play_now-->
+  <string name="txt_WhYFREE_Title">का मोफत आिण जिाहराती िवना?</string>
+  <!--का मोफत आणि जाहिराती विना?-->
+  <!--txt_WhyFree_Title-->
+  <string name="txt_txt1_ItsFree">हा आमꀈयासाठी उꀘकृꈓ ꁙोजेꀃट आहे. आꀧही मुलांना शैꀁिणक लाभ पोहचवू ईिꀈछतो. ꀐया िठकाणी शाळेꀲयितिरꀃत फोन वापरणे सामाय आहे अशा िठकाणी मुले शैꀁिणक ऐप ꈇारे िशकꀗयाचा लाभ घेऊ शकतात.</string>
+  <!--txt_WhyFree_txt1-->
+  <string name="txt_txt2_ItsFree">अशी मुले आहेत जी िशꀁणापासून िवंचत आहेत, ꀧहणून आꀧही ꀘया अꀕथꀲꀲयांना काढू ईिꀈछतो. पालक ꀧहणून, आपण िशꀁणाता आनंद वाढवयासाठी आꀧहाला मदत करु शकता.</string>
+  <!--txt_WhyFree_txt2-->
+  <string name="txt_txt3_ItsFree"> िमꁔ, कुटुंब इꀘयादीसह ऐप शेअर करा िकंवा फꀃत Facebook िकंवा Twitter वर पोꀵट करा. एक शेअर, एक िꀓवट, खूप फरक िनमꈁाण करु शकते.</string>
+  <!--txt_WhyFree_txt3-->
+  <string name="txt_txt4_ItsFree">आꀧही ꀵवतःच पालक आहोत आिण मुलांसाठी िवनामूꀰय शैꀁिणक ऐꀣस बनिवꀗयाचा आमचा हेतू आहे. हे घडयासाठी आꀧहाला आपꀰया मदतीची आवꀳयकता आहे ꁙꀘयेक मुलास मूलभूत गोꈓी िशकायला िमꀔठाꀰया पिाहजेत. आꀧही बालवाडीꀈया ꁙाथिमक िशꀁणासाठी अिगणत मुलांना संधी देऊ शकतो.</string>
+  <!--txt_WhyFree_txt4-->
+  <string name="txt_txt5_ItsFree">धꀢयवाद!</string>
+  <!--txt_WhyFree_Thnks-->
+  <string name="txt_txt6_ItsFree">- RV AppStudios ꀲयवꀵथापन</string>
+  <!--txt_WhyFree_Thnks-->
+  <!--हा आमच्यासाठी उत्कृष्ट प्रोजेक्ट आहे. आम्ही मुलांना शैक्षणिक लाभ पोहचवू ईच्छितो. ज्या ठिकाणी शाळेव्यतिरिक्त फोन वापरणे सामान्य आहे अशा ठिकाणी मुले शैक्षणिक ऐप द्वारे शिकण्याचा लाभ घेऊ शकतात. अशी मुले आहेत जी शिक्षणापासून वंचित आहेत,म्हणून आम्ही त्या अडथळ्यांना काढू इच्छितो.
+पालक म्हणून, आपण शिक्षणाचा आनंद वाढवण्यासाठी आम्हाला मदत करू शकता. मित्र, कुटुंब इत्यादीसह ऐप शेअर करा किंवा फक्त Facebook किंवा Twitter वर पोस्ट करा. एक शेअर, एक ट्विट, खूप फरक निर्माण करू शकते.
+आम्ही स्वतःच पालक आहोत आणि मुलांसाठी विनामूल्य शैक्षणिक ऐप्स बनविण्याचा आमचा हेतू आहे. हे घडण्यासाठी आम्हाला आपल्या मदतीची आवश्यकता आहे प्रत्येक मुलास मूलभूत गोष्टी शिकायला मिळाल्या पाहिजेत. आम्ही बालवाडीच्या प्राथमिक शिक्षणासाठी अगणित मुलांना संधी देऊ शकतो.
+धन्यवाद!-->
+  <string name="txt_Share_ItsFree">सामिायक करा</string>
+  <!--सामायिक करा-->
+  <!--txt_WhyFree_Share-->
+  <string name="txt_collectsticker">ꀵटीकर गोळा करा</string>
+  <!--स्टीकर गोळा करा-->
+  <!--txt_collectsticker-->
+  <string name="txt_collectGift">भेट गोळा करा</string>
+  <!--भेट गोळा करा-->
+  <!--txt_collectGift-->
+  <string name="txt_pick_a_stamp">एक ꀵटॅꀧप िनवडा</string>
+  <!--एक स्टँप निवडा-->
+  <!--Pick a stamp-->
+  <string name="txt_stickershowcase_toys">खेळणी</string>
+  <!--खेळणी-->
+  <!--txt_ToyBtn-->
+  <string name="txt_stickershowcase_stickers">ꀵटीकसꈁ</string>
+  <!--स्टिकर्स-->
+  <!--txt_StickerBtn-->
+  <string name="txt_stickershowcase_stamps">ꀵटॅꀧपस</string>
+  <!--स्टँम्पस-->
+  <!--txt_stickershowcase_stamps-->
+  <string name="txt_no_of_puzzle_pieces">कोꀕयाꀈया तुकꀕयांची संꀄया</string>
+  <!--कोड्याच्या तुकड्यांची संख्या-->
+  <!--txt_no_of_puzzle_pieces-->
+  <string name="txt_showimage">ꁙितमा दाखवा:</string>
+  <!--प्रतिमा दाखवा-->
+  <!--txt_showimage-->
+  <string name="txt_hidelines">लाईनी लपवा:</string>
+  <!--लाईनी लपवा-->
+  <!--txt_hidelines-->
+  <string name="txt_select_puzzle">कोडे िनवडा</string>
+  <!--कोडे निवडा-->
+  <!--txt_select_puzzle-->
+  <string name="txt_for_moreOptions_Holdfor2Seconds">अिधक पयꈁायसाठी २ सेकंदांसाठी धꈆन ठेवा</string>
+  <!--अधिक पर्यायसाठी 2 सेकंदांसाठी धरून ठेवा-->
+  <!--txt_for_moreOptions_Holdfor2Seconds-->
+  <string name="txt_help_report_share">आपले मुल उꈄम काम करत आहे! आपꀰया िमꁔॎंसह पिरणाम शेयर करा.</string>
+  <!--नऊ-->
+  <!--txt_help_report_share-->
+  <string name="txt_delete_report">तुꀧहाला खाꁔी आहे की तुꀧही सवꈁ िरपोटꈁ काडꈁ डेटा हटवू इिꀈछता?</string>
+  <!--तुम्हाला खात्री आहे की तुम्ही सर्व रिपोर्ट कार्ड डेटा हटवू इच्छिता-->
+  <!--txt_DeleteAllReport-->
+  <string name="txt_yes">होय</string>
+  <!--होय-->
+  <!--txt_btn_YES-->
+  <string name="txt_no">नाही</string>
+  <!--नाही-->
+  <!--txt_btn_NO-->
+  <string name="txt_Ant">मुंगी</string>
+  <!--मुंगी-->
+  <string name="txt_Bat">वटवाघुळ</string>
+  <!--वाटवाघुळ-->
+  <string name="txt_Bee">मधमाशी</string>
+  <!--मधमाशी-->
+  <string name="txt_Bear">अꀵवल</string>
+  <!--अस्वल-->
+  <string name="txt_Bird">पꀁी</string>
+  <!--पक्षी-->
+  <string name="txt_Buffalo">ꀧहैस</string>
+  <!--म्हैस-->
+  <string name="txt_Bug">िकडे</string>
+  <!--किडे-->
+  <string name="txt_Butterfly">फुलपाखꈆ</string>
+  <!--फुलपाखरू-->
+  <string name="txt_Camel">उंट</string>
+  <!--उंट-->
+  <string name="txt_Cat">मांजर</string>
+  <!--मांजर-->
+  <string name="txt_Caterpillar">सुरवंट</string>
+  <!--सुरवंट-->
+  <string name="txt_Chameleon">सरडा</string>
+  <!--सरडा-->
+  <string name="txt_Cheetah">िचꈄा</string>
+  <!--चित्ता-->
+  <string name="txt_Chimpanzee">िचंपांझी</string>
+  <!--चिंपांझी-->
+  <string name="txt_Cockroach">झुरळ</string>
+  <!--झुरळ-->
+  <string name="txt_Cow">गाय</string>
+  <!--गाय-->
+  <string name="txt_Crab">खेकडा</string>
+  <!--खेकडा-->
+  <string name="txt_Crocodile">मगर</string>
+  <!--मगर-->
+  <string name="txt_Crow">कावळा</string>
+  <!--कावळा-->
+  <string name="txt_Deer">हरीण</string>
+  <!--हरीण-->
+  <string name="txt_Dinosaur">डायनोसोर</string>
+  <!--डायनोसोर-->
+  <string name="txt_Dog">कुꁔा</string>
+  <!--कुत्रा-->
+  <string name="txt_Dolphin">डॉिꀰफन</string>
+  <!--डॉल्फिन-->
+  <string name="txt_Donkey">गाढव</string>
+  <!--गाढव-->
+  <string name="txt_Duck">बदक</string>
+  <!--बदक-->
+  <string name="txt_Eagle">घार</string>
+  <!--घार-->
+  <string name="txt_Elephant">हꈄी</string>
+  <!--हत्ती-->
+  <string name="txt_Fish">मासा</string>
+  <!--मासा-->
+  <string name="txt_Fox">कोꀰहा</string>
+  <!--कोल्हा-->
+  <string name="txt_Frog">बेडूक</string>
+  <!--बेडूक-->
+  <string name="txt_Giraffe">िजराफ</string>
+  <!--जिराफ-->
+  <string name="txt_Goat">बकरी</string>
+  <!--बकरी-->
+  <string name="txt_Goldfish">गोꀰडिफश</string>
+  <!--गोल्डफिश-->
+  <string name="txt_Gorilla">गोरीला</string>
+  <!--गोरील्ला-->
+  <string name="txt_Grasshopper">नाकतोडा</string>
+  <!--नाकतोडा-->
+  <string name="txt_Hamster">हॅꀧꀵटर</string>
+  <!--हॅम्स्टर-->
+  <string name="txt_Hedgehog">हेजहॉग</string>
+  <!--हेजहॉग-->
+  <string name="txt_Chicken">कोंबडी</string>
+  <!--कोंबडी-->
+  <string name="txt_Hippopotamus">पाणघोडा</string>
+  <!--पाणघोडा-->
+  <string name="txt_Horse">घोडा</string>
+  <!--घोडा-->
+  <string name="txt_Kangaroo">कांगाꈆ</string>
+  <!--कांगारू-->
+  <string name="txt_Koala">ꀃवाला</string>
+  <!--क्वाला-->
+  <string name="txt_Lemur">लेमूर</string>
+  <!--लेमूर-->
+  <string name="txt_Lion">िसंह</string>
+  <!--सिंह-->
+  <string name="txt_Mosquito">डास</string>
+  <!--डास-->
+  <string name="txt_Octopus">ऑꀃटोपस</string>
+  <!--ऑक्टोपस-->
+  <string name="txt_Ostrich">शहामृग</string>
+  <!--शहामृग-->
+  <string name="txt_Owl">घुबड</string>
+  <!--घुबड-->
+  <string name="txt_Oyster">ऑयꀵटर</string>
+  <!--ऑयस्टर-->
+  <string name="txt_Panda">पांडा</string>
+  <!--पांडा-->
+  <string name="txt_Parrot">पोपट</string>
+  <!--पोपट-->
+  <string name="txt_Peacock">मोर</string>
+  <!--मोर-->
+  <string name="txt_Penguin">पेंिꀅवन</string>
+  <!--पेंग्विन-->
+  <string name="txt_Pig">डुꀃकर</string>
+  <!--डुक्कर-->
+  <string name="txt_Rabbit">ससा</string>
+  <!--ससा-->
+  <string name="txt_Sheep">मेंढी</string>
+  <!--मेंढी-->
+  <string name="txt_Squirrel">खार</string>
+  <!--खार-->
+  <string name="txt_Tiger">वाघ</string>
+  <!--वाघ-->
+  <string name="txt_Turtle">कासव</string>
+  <!--कासव-->
+  <string name="txt_Zebra">झेꁡा</string>
+  <!--झेब्रा-->
+  <string name="txtOtherLanguages">इतर भाषा</string>
+  <!--Google Translate-->
+  <string name="txt_Report_a_Translation_error">भाषांतर ꁔुटी कळवा</string>
+  <!--भाषांतर त्रुटी कळवा-->
+  <string name="txt_Report_a_Translation_error_msg">आꀧहाला आपꀰया मदतीची आवꀳयकता आहे! आमꀈयासाठी महꀘवाचे आहे की आमचे ऐꀣस अचूक भाषा वापꈆन मुलांना िशकवते. आपणास मजकुरात कोणꀘयाही चुका लꀁात आꀰयास, आꀧहाला अहवाल पाठिवꀗयासाठी खालील बॉꀃस वापरा. धꀢयवाद!</string>
+  <!--आम्हाला आपल्या मदतीची आवश्यकता आहे! आमच्यासाठी महत्वाचे आहे की आमचे ऐप्स अचूक भाषा वापरून मुलांना शिकवते. आपणास मजकुरात कोणत्याही चुका लक्षात आल्यास, आम्हाला अहवाल पाठविण्यासाठी खालील बॉक्स वापरा. धन्यवाद!-->
+  <string name="txt_Report_a_Translation_error_placeholder">चुका / ꁔुटी येथे नोंदवा</string>
+  <!--चुका / त्रुटी येथे नोंदवा-->
+  <string name="txt_send">पाठवा</string>
+  <!--पाठवा-->
+  <string name="txtReadyBundle">डाउनलोड लवकरच सुꈆ होईल.</string>
+  <!--डाउनलोड थोड्याच वेळात सुरु होईल.-->
+  <string name="txtDownloadingBundle">भाषा पॅक डाउनलोड करीत आहे.</string>
+  <!--भाषा पॅक डाउनलोड करीत आहे.-->
+  <string name="txtDownloadBundleError">भाषा पॅक डाउनलोड कꈆ शकत नाही. पुꀢहा ꁙयꀘन करा.</string>
+  <!--भाषा पॅक डाउनलोड करू शकत नाही. पुन्हा प्रयत्न करा.-->
+  <string name="txt_Welldone">खूप छान</string>
+  <string name="txt_GoodJob">छान काम</string>
+  <string name="txt_ABC_Name">ABC Kids - Tracing &amp; Phonics</string>
+  <string name="txt_ABC_Desc">Fun phonics &amp; alphabet tracing game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_Spell_Name">ABC Spelling - Spell &amp; Phonics</string>
+  <string name="txt_Spell_Desc">Best free spelling and phonics game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_123_Name">123 नंबर - मोजणे आिण ꁉेिसंग</string>
+  <!--123 नंबर - मोजणे आणि ट्रेसिंग-->
+  <string name="txt_123_Desc">बालवाडीꀈया मुलांना संꀄया िशकꀗयासाठी, गणना आिण ꁉेिसंगसाठी मजेदार पयꈁाय.</string>
+  <!--बालवाडीच्या मुलांना संख्या शिकण्यासाठी, गणना आणि ट्रेसिंगसाठी मजेदार पर्याय-->
+  <string name="txt_Math_Name">Math Kids - बेरीज, वजाबाकी, मोजणी िशका </string>
+  <!--Math Kids - बेरीज, वजाबाकी, मोजणी शिका -->
+  <string name="txt_Math_Desc">बेरीज, वजाबाकी, मोजणी आिण गिणत जाणून घेꀗयासाठी ꁙीꀵकूलसꈁसाठी िवनामूꀰय मागꈁ!</string>
+  <!--बेरीज, वजाबाकी, मोजणी आणि गणित जाणून घेण्यासाठी प्रीस्कूलर्ससाठी विनामूल्य मार्ग!-->
+  <string name="txt_Color_Name">रंग आिण आकार - लहान मुलांसाठी रंग आिण आकार जाणून ꀆया</string>
+  <!--रंग आणि आकार - लहान मुलांसाठी रंग आणि आकार जाणून घ्या-->
+  <string name="txt_Color_Desc">मुलांसाठी मजेदार िशꀁण खेळांꈇारे रंग आिण आकृꀘया िशकवणारे एक िवनामूꀰय गेम!</string>
+  <!--मुलांसाठी मजेदार शिक्षण खेळांद्वारे रंग आणि आकृत्या शिकवणारे एक विनामूल्य गेम!-->
+  <string name="txt_Puzzle_Name">Puzzle Kids - Animals Shapes and Jigsaw Puzzles</string>
+  <string name="txt_Puzzle_Desc">A fun, free, and educational jigsaw puzzle game for kids and preschoolers.</string>
+  <string name="txt_English">English</string>
+  <string name="txt_Hindi">िहꀢदी</string>
+  <string name="txt_Marathi">मराठी</string>
+  <string name="txt_Spanish">Español</string>
+  <string name="txt_French">Français</string>
+  <string name="txt_Germany">Deutsch</string>
+  <string name="txt_Portuguese">Português</string>
+  <string name="txt_Russian">русский</string>
+  <string name="txt_Punjabi">ਪੰਜਾਬੀ</string>
+  <string name="txt_Italian">Italiano</string>
+  <string name="txt_Turkish">Türkçe</string>
+  <string name="txt_Japanese">日本語</string>
+  <string name="txt_Korean">한국어</string>
+  <string name="txt_ConnectionError">कनेꀃशन ꁔुटी!</string>
+  <string name="txt_InstallNow">इंꀵटाल करा</string>
+  <string name="txt_PostSuccess">मॅसेज यशꀵवीिरꀘया पोꀵट केला</string>
+  <!--मॅसेज यशस्वीरित्या पोस्ट केला.-->
+  <string name="txtShareNow1">मुलांꀈया िशꀁणाला पिाठंबा ꈈा</string>
+  <!--मुलांच्या शिक्षणाला पाठिंबा द्या-->
+  <string name="txtShareNow2">कृपया शेअर करा आिण मुलांꀈया िशꀁणाला पिाठंबा ꈈा. पालकांना, िशꀁकांना, शाळांना आिण इतरांनाही सांगा. धꀢयवाद!</string>
+  <!--कृपया शेअर करा आणि मुलांच्या शिक्षणाला पाठिंबा द्या. पालकांना, शिक्षकांना, शाळांना आणि इतरांनाही सांगा. धन्यवाद!-->
+  <string name="txtShareNow3">आपली मते आिण पिाठंबा आꀧहाला अिधक िवनामूꀰय मुले ऐꀣस तयार करꀗयासाठी ꁙेरणा देतात.</string>
+  <!--आपली मते आणि पाठिंबा आम्हाला अधिक विनामूल्य मुले ऐप्स तयार करण्यासाठी प्रेरणा देतात.-->
+  <string name="txtShareNow4">100 करोड़ मुलांना मदत करꀗयाꀈया आमꀈया ꀡयेयात आꀧहाला मदत करा!</string>
+  <!--अब्ज मुलांना मदत करण्याच्या आमच्या ध्येयात आम्हाला मदत करा!-->
+  <string name="txtShareNow">शेअर करा</string>
+  <!--New WhyFree-->
+  <string name="txtWhyFreeTitle1">मोफत िशꀁण</string>
+  <!--मोफत शिक्षण-->
+  <string name="txtWhyFreeDesc1">मुलांसाठी िशꀁण महꀘवपूणꈁ आहे. दुदꈁैवाने, जगभरातील शहरे, गाव आिण दुगꈁम भागातील बहुतेक मुलांना चांगꀰया दजꈁाचे िशकꀗयाचे सािहꀘय वापरꀗयास कमी ꁙमाणात िमळते. या ऐपसह, आपण एक बदल िनमꈁाण कꈆ शकतो.</string>
+  <!--मुलांसाठी शिक्षण महत्वपूर्ण आहे. दुर्दैवाने, जगभरातील शहरे, गाव आणि दुर्गम भागातील बहुतेक मुलांना चांगल्या दर्जाचे शिकण्याचे साहित्य वापरण्यास कमी प्रमाणात मिळते. या ऐपसह, आपण एक बदल निर्माण करू शकतो.-->
+  <string name="txtWhyFreeTitle2">शेिअरंग</string>
+  <!--शेअरिंग-->
+  <string name="txtWhyFreeDesc2">तंꁔꀂान आपꀰयाला जगभरातील मुलांपयꈁंत पोहचꀗयात मदत कꈆ शकते आिण िवनामूꀰय शैꀁिणक साधनांसह ꀘयांना ꁙारंभ कꈆ शकते. आपण हे ऐप इतर पालकांसोबत, डेकेअर, नॉन-ꁙॉिफट आिण िमꁔांसह शेअर कꈆन मदत कꈆ शकता. अगिणत मुलांचे जीवन बदलꀗयासाठी काही सेकंदच लागतात.</string>
+  <!--तंत्रज्ञान आपल्याला जगभरातील मुलांपर्यंत पोहचण्यात मदत करू शकते आणि विनामूल्य शैक्षणिक साधनांसह त्यांना प्रारंभ करू शकते. आपण हे ऐप इतर पालकांसोबत, डेकेअर, नॉन-प्रॉफिट आणि मित्रांसह शेअर करून मदत करू शकता. अगणित मुलांचे जीवन बदलण्यासाठी काही सेकंदच लागतात.-->
+  <string name="txtWhyFreeTitle3">िशकꀗयाची देणगी</string>
+  <!--शिकण्याची देणगी-->
+  <string name="txtWhyFreeDesc3">आꀧही आमचे शैꀁिणक ऐꀣस एका कारणासाठी तयार केले आहे : मुलांना िशकꀗयास मदत करꀗयासाठी. आꀧही ꀵवत: पालक आहोत, आिण आꀧहाला मािहत आहे की मुलांना आवडेल अशी िशꀁण सामꁁी शोधणे िकती कठीण आहे. हे ऐप िवꈈाथꈁ्यांना िशꀁणाचा आनंद शोधꀗयात मदत करते आिण ꀘयांना िशꀁणाꈇारे सꀁम बनवते.</string>
+  <!--आम्ही आमचे शैक्षणिक ऐप्स एका कारणासाठी तयार केले आहे : मुलांना शिकण्यास मदत करण्यासाठी. आम्ही स्वत: पालक आहोत, आणि आम्हाला माहित आहे की मुलांना आवडेल अशी शिक्षण सामग्री शोधणे किती कठीण आहे. हे ऐप विद्यार्थ्यांना शिक्षणाचा आनंद शोधण्यात मदत करते आणि त्यांना शिक्षणाद्वारे सक्षम बनवते.-->
+  <!--Quick Facts-->
+  <string name="txtQuickFacts">Quick Facts</string>
+  <string name="txtShareToSupport">Share if you support education</string>
+  <string name="txt1MUsers">1 MILLION MONTHLY APP USERS AND COUNTING</string>
+  <string name="txtQuickFact1">25,000,000 kids have never attended primary school.</string>
+  <string name="txtQuickFact2">131 million girls worldwide are out of school (2015).</string>
+  <string name="txtQuickFact3">274 million primary school children worldwide are not learning basic foundational skills necessary to lead productive and healthy lives.</string>
+  <string name="txtQuickFact4">Education is the most powerful weapon which you can use to change the world. - Nelson Mandela</string>
+  <string name="txtQuickFact5">150 million children ages 3 to 5 who do not have access to pre-primary education.</string>
+  <string name="txtQuickFact6">Education = the key to unlock the limitless potential.</string>
+  <!--Multi Kids User-->
+  <string name="txtWelcome">ꀵवागत आहे</string>
+  <!--स्वागत आहे-->
+  <string name="txtChildProfiles">बाल ꁙोफाइल</string>
+  <!--बाल प्रोफाइल-->
+  <string name="txtBtnAdd">भरा</string>
+  <!--भरा-->
+  <string name="txtAddHelp">आपꀰया ꁙꀘयेक मुलांसाठी सेिटंꀅज आिण अहवाल जतन करꀗयासाठी ꁙोफाइल भरा.</string>
+  <!--आपल्या प्रत्येक मुलांसाठी सेटिंग्ज आणि अहवाल जतन करण्यासाठी प्रोफाइल भरा.-->
+  <string name="txtAddProfileName">मुलाचे नाव</string>
+  <!--मुलाचे नाव-->
+  <string name="txtEnterName">नाव ꁙिवꈓ करा...</string>
+  <!--नाव प्रविष्ट करा...-->
+  <string name="txtDefaultName">1-बालक</string>
+  <!--बालक 1-->
+  <string name="txtMaxLimit">कमाल 20 ꁙोफाइल नावे</string>
+  <!--कमाल 20 प्रोफाइल नावे-->
+  <string name="txtEditProfile">ꁙोफाइल िएडट करा</string>
+  <!--प्रोफाइल एडिट करा-->
+  <string name="txtDeleteProfile">ꁙोफाइल हटवा</string>
+  <!--प्रोफाइल हटवा-->
+  <string name="txtDeleteProfileConfirm">आपꀰयाला खाꁔी आहे की आपण ### ची ꁙोफाइल हटवू इिꀈछता?</string>
+  <!--आपल्याला खात्री आहे की आपण ### ची प्रोफाइल हटवू इच्छिता?-->
+  <string name="txtNo">नाही</string>
+  <!--नाही-->
+  <string name="txtYes">होय</string>
+  <!--होय-->
+  <string name="txtNameDuplication">हे नाव आधीच अिꀵतꀘवात आहे!</string>
+  <!--हे नाव आधीच अस्तित्वात आहे!-->
+  <string name="txtUserChangeMsg">ꁙोफाईल यशꀵवीिरꀘया बदलली.</string>
+  <!--प्रोफाइल यशस्वीरित्या बदलली.-->
+  <string name="txtWrongPswrdMsg">अयोꀅय उꈄर, कृपया पुꀢहा ꁙयꀘन करा.</string>
+  <!--अयोग्य उत्तर, कृपया पुन्हा प्रयत्न करा.-->
+  <string name="txtShareWithParents">पालक, शाळा, डे-केअर आिण अिधकांना शेअर करा.</string>
+  <!--पालक, शाळा, डे केअर आणि अधिकांना शेअर करा.-->
+  <string name="txtBtnUpdate">अपडेट</string>
+  <!--अपडेट-->
+  <string name="txtNew">नवीन</string>
+  <!--नवीन-->
+  <string name="txtKidsGames">मुलांसाठी गेꀧस</string>
+  <string name="txtParentsGames">पालकांसाठी गेꀧस</string>
+  <string name="txt_DownloadNow" ScaleFactor="1">डाउनलोड करा</string>
+  <!--डाउनलोड करा-->
+  <string name="txtShareSupport">मुलांꀈया िशꀁणाला पिाठंबा ꈈा</string>
+  <string name="text_showhint">िशकत असताना संकेत दशꈁवा</string>
+  <string name="txtDearParents">िꁙय पालक,</string>
+  <string name="txtParentsInfoNote1">Jigsaw Puzzles Clash हा आमचा नवीनतम गेम कौटुंिबक-अनुकूल मनोरंजनसाठी तयार केला आहे. यात शेकडो िवनामूꀰय िचꁔकोडी, दोन िजगꀵवा मोड, सानुकूल कोडे तयार करणे आिण िसंगल आिण मꀰटीꀣलेअर पयꈁाय समािवꈓ आहेत.</string>
+  <!--Jigsaw Puzzles Clash हा आमचा नवीनतम गेम कौटुंबिक-अनुकूल मनोरंजनसाठी तयार केला आहे. यात शेकडो विनामूल्य चित्रकोडी, दोन जिगस्वा मोड, सानुकूल कोडे तयार करणे आणि सिंगल आणि मल्टीप्लेअर पर्याय समाविष्ट आहेत.-->
+  <string name="txtParentsInfoNote2">आꀧही येथे िलंक समािवꈓ केलेली नाही कारण गेम गुगल फॅिमली अंतगꈁत सूचीबꈐ नाही. आपण गूगल ꀣले ꀵटोर मꀡये "िजगꀵवा पजल ꀃलेश" या नावाने शोधू शकता.</string>
+  <!--आम्ही येथे लिंक समाविष्ट केलेली नाही कारण गेम गुगल फॅमिली अंतर्गत सूचीबद्ध नाही. आपण गुगल प्ले स्टोर मध्ये "जिगस्वा पझल क्लेश" या नावाने शोधू शकता.-->
+  <string name="txtParentsInfoNote3">आꀧही हे सुिनिꈗत करतो िक हा गेम एक मजेदार अनुभव आहे, हा गेम डाउनलोड करꀗयासाठी मोफत आहे, तर डाउनलोड करा आिण आनंद ꀆया!</string>
+  <!--आम्ही हे सुनिश्चित करतो कि हा गेम एक मजेदार अनुभव आहे, हा गेम डाउनलोड करण्यासाठी मोफत आहे, तर डाउनलोड करा आणि आनंद घ्या!-->
+  <string name="txtThanksForSupport">आपꀰया समथꈁनाबꈡल धꀢयवाद!</string>
+  <!--आपल्या समर्थनाबद्दल धन्यवाद!-->
+  <string name="txtTeamName">RV AppStudios टीम</string>
+  <string name="txtChangeLanguageHere_Marathi">पसंदीची भाषा येथून बदला.</string>
+  <!--पसंदीची भाषा येथून बदला-->
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">भाषा बदला</string>
+  <!--भाषा बदला-->
+  <string name="txtInitHelpChangeLangDesc">### वेगवेगꀱया भाषांमधून िनवडा आिण िशकताना ꀘयाचा वापर करा</string>
+  <!--8 वेगवेगळ्या भाषांमधून निवडा आणि शिकताना त्याचा वापर करा-->
+  <string name="txtInitHelpOurMissionTitle">आमचे ꀡयेय</string>
+  <!--आमचे ध्येय-->
+  <string name="txtInitHelpOurMissionDesc">आमचे मुलांचे ऍꀣस आमचे #PassionProject आहे आिण कोणꀘयाही जिाहराती िकंवा पेमेंिटशवाय आꈗयꈁकारक िवनामूꀰय िकꀕस ऐप बिनवणे हे आमचे उꈡीꈓ आहे।</string>
+  <!--आमचे मुलांचे ऍप्स आमचे #PassionProject आहे आणि कोणत्याही जाहिराती किंवा पेमेंटशिवाय आश्चर्यकारक विनामूल्य किड्स ऐप बनविणे हे आमचे उद्दीष्ट आहे। -->
+  <string name="txtInitHelpCustomSettingTitle">सेिटंꀅस ला कꀵटमाइज़ करा</string>
+  <!--सेटिंग्स ला कस्टमाइज़ करा -->
+  <string name="txtInitHelpCustomSettingDesc">चांगले िशकꀗयासाठी सेिटंꀅज वैयिꀃतकृत करा।</string>
+  <!--चांगले शिकण्यासाठी सेटिंग्ज वैयक्तिकृत करा।-->
+  <string name="txtInitMoreHelpTitle">काय तुꀧहाला मिाहत होते?</string>
+  <!--काय तुम्हाला माहित होते?-->
+  <string name="txtInitMoreHelpDesc">आमꀈयाकडे आणखी िवनामूꀰय मुलांसाठी लिनꈁंग ऍꀣस आहेत! जािहराती आिण खरेदीिशवाय ते िवनामूꀰय आहेत।</string>
+  <!--आमच्याकडे आणखी विनामूल्य मुलांसाठी लर्निंग ऍप्स आहेत! जाहिराती आणि खरेदीशिवाय ते विनामूल्य आहेत।-->
+  <!--Initial Help - END-->
+  <string name="txtPhoto_Puzzle">फोटो कोडे</string>
+  <!--ऑडिओ सह फोटो कोडे-->
+  <string name="txtWith_Audio">ऑिडओ सह</string>
+  <string name="txtPhotoWithAudio">फोटो कोडे ऑिडओ सह</string>
+  <string name="txtPhoto_Bundle">फोटो बंडल</string>
+  <!--फोटो बंडल-->
+  <string name="txt_download_limit_header">डाउनलोड मयꈁादा गाठली</string>
+  <!--डाउनलोड मर्यादा गाठली-->
+  <string name="txt_download_limit_detail">डाउनलोड केलेले कोडे खेळा आिण काही िमिनटांत परत या</string>
+  <!--नंतर परत या  -->
+  <string name="txtDownload_Settings">सेिटंꀅज ꀵꀹीनवꈆन फोटो डाउनलोड करा।</string>
+  <!--सेटिंग्ज स्क्रीनवरून फोटो डाउनलोड करा।-->
+  <string name="txtDownload_Photo_Bundle">डाउनलोड फोटो बंडल</string>
+  <!--START-->
+  <string name="txtPack">पैक ###</string>
+  <!--START-->
+  <string name="txtDownload_Puzzle_Pack">पझल पॅक डाउनलोड होत आहे</string>
+  <!--पझल पॅक डाउनलोड होत आहे -->
+  <string name="txt_mayTakeTime">फोटो डाउनलोड होत आहेत। ꁙतीꀁा करताना इतर कोडे खेळा।</string>
+  <!--फोटो डाउनलोड होत आहेत। प्रतीक्षा करताना इतर कोडे खेळा।-->
+  <string name="txt_play_other_mode">इतर मोड खेळा</string>
+  <!--इतर मोड खेळा-->
+  <string name="txt_play_other_puzzles">अꀢय कोडे खेळा</string>
+  <!--अन्य कोडे खेळा -->
+  <string name="txt_Other_mayTakeTime">डाउनलोड चालू आहे, पुꀢहा ꁙयꀘन करा.</string>
+  <!--डाउनलोडिंग चालू आहे, पुन्हा प्रयत्न करा.-->
+  <string name="txt_connection_lost">संपकꈁ टूट गया</string>
+  <!--START-->
+  <string name="txt_connectionlost_detail">इंटरनेटशी कनेꀃट करताना समꀵया आली। कृपया आपले नेटवकꈁ सेिटंꀅज तपासा।</string>
+  <!--इंटरनेटशी कनेक्ट करताना समस्या आली। कृपया आपले नेटवर्क सेटिंग्ज तपासा।-->
+  <string name="txt_download_complete">डाउनलोड पूणꈁ झाले</string>
+  <!--डाउनलोड पूर्ण झाले -->
+  <string name="txt_download_detail">मुꀄय मेꀢयू वꈆन नवीन पझलमꀡये ꁙवेश करा।</string>
+  <!--मुख्य मेन्यू वरून नवीन पझलमध्ये प्रवेश करा।-->
+  <!--Your new puzzles have been downloaded! Access them from the main menu.-->
+  <string name="txtNote">नोट</string>
+  <!--नोट-->
+  <string name="txtMore_Picture">लवकरच अिधक िचꁔे येत आहेत!</string>
+  <!--लवकरच अधिक चित्रे येत आहेत!-->
+  <string name="txtBtnOK">ठीक</string>
+  <!--ठीक-->
+  <string name="txtSelectLanguage">भाषा िनवडा</string>
+  <!--भाषा निवडा-->
+  <string name="txtSelectLanguageInfo">आपणास मराठी िकंवा इंꁁजी मꀡये िशकायचे आहे का?</string>
+  <!--आपणास मराठी किंवा इंग्रजी मध्ये शिकायचे आहे का?-->
+  <string name="txtShowIntroAtStart">सुरुवातीस वणꈁ िपरचय दशꈁवा</string>
+  <!-- सुरुवातीस वर्ण परिचय दर्शवा->-->
+  <string name="txtLanguage">भाषा</string>
+  <!-- <string name="txtEnglish_EN">English</string> -->
+  <!-- <string name="txtGerman_DE">Deutsch</string> -->
+  <!-- <string name="txtSpanish_ES">español</string> -->
+  <!-- <string name="txtFrench_FR">Français</string> -->
+  <!-- <string name="txtHindi_HI"> >िहꀢदी</string> -->
+  <!-- <string name="txtItalian_IT">Italiano</string> -->
+  <!-- <string name="txtJapanese_JA">日本語</string> -->
+  <!-- <string name="txtKorean_KO">한국어</string> -->
+  <!-- <string name="txtMarathi_MR">मराठी</string> -->
+  <!-- <string name="txtPanjabi_PA">ਪੰਜਾਬੀ</string> -->
+  <!-- <string name="txtPortuguese_PT">Português</string> -->
+  <!-- <string name="txtRussian_RU">русском</string> -->
+  <!-- <string name="txtTurkish_TR">Türkçe</string> -->
+  <string name="txt_new_update_avaibale">नवीन सामꁁी उपलꀥध</string>
+  <!--नवीन सामग्री उपलब्ध-->
+  <string name="txt_downloadfromsetting_detail">आमꀈयाकडे आणखी िवनामूꀰय मुलांसाठी लिनꈁंग ऍꀣस आहेत! जािहराती आिण खरेदीिशवाय ते िवनामूꀰय आहेत।</string>
+  <!--आमच्याकडे आणखी विनामूल्य मुलांसाठी लर्निंग ऍप्स आहेत! जाहिराती आणि खरेदीशिवाय ते विनामूल्य आहेत।-->
+  <string name="txt_downloadfromsetting_parent">सेिटंꀅज ꀵꀹीनवꈆन फोटो डाउनलोड करा।</string>
+  <string name="txt_free">मोफत</string>
+  <string name="txtSettingsButton">सेिटंꀅज</string>
+  <string name="txtInitHelpChangeLangMainTitle" ScaleFactor="1">ꁙथम हेꀰप ꈉूटोिरयल पूणꈁ करा</string>
+  <!--प्रथम पूर्ण मदत ट्यूटोरियल-->
+  <string name="txtInitOurStoryDesc" ScaleFactor="1">मजेदार शैꀁिणक मुलांचे ऐꀣस जगाꀈया ꁙꀘयेक भागातील मुलांसाठी िवनामूꀰय ꁙवेश उपलꀥध करꀗयाꀈया आमꀈया मते आहे.</string>
+  <!--मजेदार शैक्षणिक मुलांचे ऐप्स जगाच्या प्रत्येक भागातील मुलांसाठी विनामूल्य प्रवेश उपलब्ध करण्याच्या आमच्या मते आहे.-->
+  <string name="txtInitOurStoryDescTitle" ScaleFactor="1">आमꀈया कथा तपासा</string>
+  <!--आमच्या कथा तपासा-->
+  <!-- Why Its Free Banner Text -->
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">आमची कथा</string>
+  <!-- आमची  कथा -->
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">आमची कथा</string>
+  <!-- आमची कथा  -->
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">परत देणे महꈄ्वाचे का आहे?</string>
+  <!-- परत देणे महत्वाचे का आहे? -->
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">आꀧही आमꀈया मुलांचे ऐꀣस मोफत कसे ठेवू?</string>
+  <!-- आम्ही आमचे मुलांचे ऐप्स विनामूल्य कसे ठेवतो?  -->
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">आमचा ꁙभाव - 250+ दशलꀁ डाउनलोडने फरक पडतो</string>
+  <!-- आमचा प्रभाव: 180+ लाख डाउनलोड फरक निर्माण करतो  -->
+  <string name="txtShareSpreadStory" ScaleFactor="1">आमची कथा जगभर पसरिवꀗयासाठी शेअर कꈆन मदत करा</string>
+  <!-- आमची कथा जगभर पसरविण्यासाठी शेअर करून मदत करा  -->
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">आपꀰया मुलांकडे पाहꀗयास ꀁणभर ꀆया आिण ꀘयांना 10, 20 िकंवा 30 वषꈁांमꀡये कोठे पहाता याबꈡल िवचार करा. आयुꀴयात आपण ꀘयांना कोणती संधी देवू पहाता? चांगले िशꀁण? अशे ꀵथान जे ꀘयांꀈया कुटुंबासाठी आिण समुदायासाठी सकाराꀘमक फरक िनमꈁाण कꈆ शकतात?</string>
+  <!-- आपल्या मुलांकडे पाहण्यास क्षणभर घ्या आणि त्यांना 10, 20 किंवा 30 वर्षांमध्ये कोठे पहाता याबद्दल विचार करा. आयुष्यात आपण त्यांना कोणती संधी देवू पहाता? चांगले शिक्षण? अशे स्थान जे त्यांच्या कुटुंबासाठी आणि समुदायासाठी सकारात्मक फरक निर्माण करू शकतात?  -->
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">आपली मुले आपले भिवꀴय आहेत, आिण पालक आिण समाज ꀘयांना देऊ शकतील अशा सवोꈁꈄम संधीचे ते हꀃकदार आहेत. परंतु सवꈁ पालकांना ꀘयांꀈया मुलामुलींचे गृहपाठ घेऊन मदत करꀗयासाठी वेळ िकंवा ꀁमता नसते. आिण आपꀰयापैकी बहुतेक, पालक ꀧहणून, आपꀰयापेꀁा आपꀰया मुलांना चांगले िशꀁण िमळꀗयाची इꀈछा कदिाचत आपण ओळखू शकतो.</string>
+  <!-- आपली मुले आपले भविष्य आहेत,  आणि पालक आणि समाज त्यांना देऊ शकतील अशा सर्वोत्तम संधीचे ते हक्कदार आहेत. परंतु सर्व पालकांना त्यांच्या मुलामुलींचे गृहपाठ घेऊन मदत करण्यासाठी वेळ किंवा क्षमता नसते. आणि आपल्यापैकी बहुतेक, पालक म्हणून, आपल्यापेक्षा आपल्या मुलांना चांगले शिक्षण मिळण्याची इच्छा कदाचित आपण ओळखू शकतो. -->
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">जेꀲहा मी पालक बनलो तेꀲहा मला मािहत होते की मी माꀑया मुलीला उꈄम िशꀁण आिण उꈄम संधी देꀗयाकिरता सवꈁकाही करेन जशी ती मोठी होत जाईल. परंतु ꀘयाच वेळी, मला असे वाटले िक हे अयोꀅय आहे जगभरातील कोꈉवधी मुलांना साधे मूलभूत िशꀁण िकंवा वाचꀗयाची आिण िलिहꀗयाची संधी देखील िमळत नाही.</string>
+  <!-- जेव्हा मी पालक बनलो तेव्हा मला माहित होते की मी माझ्या मुलीला उत्तम शिक्षण आणि उत्तम संधी देण्याकरिता सर्वकाही करेन जशी ती मोठी होत जाईल. परंतु त्याच वेळी, मला असे वाटले कि हे अयोग्य आहे जगभरातील कोट्यवधी मुलांना साधे मूलभूत शिक्षण किंवा वाचण्याची आणि लिहिण्याची संधी देखील मिळत नाही.  -->
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">ꀧहणूनच मी     &lt;b&gt;RV AppStudios&lt;/b&gt; ची शैꀁिणक ऐꀣस शाखा लॉꀢच करꀗयाचा िनणयꈁ घेतला ꀐयामुळे मुले लवकर मोजणी, शꀥदलेखन आिण गिणत यांसारखे आवꀳयक कौशꀰय िशकꀗयास ꁙारंभ कꈆ शकतात ... आिण ते ऐꀣस अगदी     &lt;bि&gt;वनामूय!&lt;/b&gt;</string>
+  <!-- ची शैक्षणिक ऐप्स शाखा लॉन्च करण्याचा निर्णय घेतला ज्यामुळे मुले लवकर मोजणी, शब्दलेखन आणि गणित यांसारखे आवश्यक कौशल्य शिकण्यास प्रारंभ करू शकतात ... आणि ते ऐप्स अगदी <![CDATA[<b>विनामूल्य!</b>]]>-->
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- RV AppStudios चे संꀵथापक</string>
+  <!-- - RV AppStudios चे संस्थापक  -->
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">खेळ खेळून आिण मजा घेत मुलांना िशकयाची गरज आहे! ꀧहणून आꀧही मनोरंजक     &lt;bि&gt;वनामय&lt;/b&gt; मुलांसाठी  ऐꀣस िवकिसत करतो ꀐयामुळे मुले ꀘयांची सजꈁनशीलता िवकिसत कꈆ शकतात आिण ꀘयांꀈया बुिꈐमꈄेला मजेदार िजगसॉ पहेलीसह, मेमरी गेमला आꀲहान देꀗयास आिण बरेच काही करꀗयास मदत कꈆ शकतात.</string>
+  <!-- खेळ खेळून आणि मजा घेत मुलांना शिकण्याची गरज आहे! म्हणून आम्ही मनोरंजक <![CDATA[<b>विनामूल्य</b>]]> मुलांसाठी  ऐप्स विकसित करतो ज्यामुळे मुले त्यांची सर्जनशीलता विकसित करू शकतात आणि त्यांच्या बुद्धिमत्तेला मजेदार जिगसॉ पहेलीसह, मेमरी गेमला आव्हान देण्यास आणि बरेच काही करण्यास मदत करू शकतात.-->
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">जगातील सवꈁ कोप-यात मोबाइल िडꀲहाइस आिण इंटरनेट कनेꀃशन उपलꀥध आहे. ऐप डेꀲहलपरꀈया ꈆपात आꀧहाला शाळा िकंवा पुꀵतके नसलेꀰया परंतु ꀐयांꀈया पालकांकडे ꀵमाटꈁफोन आहे अꀳया मुलांसाठी सकाराꀘमक बदल गाठꀗयाची आिण सकाराꀘमक फरक िनमꈁाण करꀗयाची ही संधी आहे.</string>
+  <!-- जगातील सर्व कोप-यात मोबाइल डिव्हाइस आणि इंटरनेट कनेक्शन उपलब्ध आहे. ऐप डेव्हलपरच्या रूपात आम्हाला शाळा किंवा पुस्तके नसलेल्या परंतु ज्यांच्या पालकांकडे स्मार्टफोन आहे अश्या मुलांसाठी सकारात्मक बदल गाठण्याची आणि सकारात्मक फरक निर्माण करण्याची ही संधी आहे.  -->
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">आमचे ऐꀣस जगाꀈया सवꈁ कोपयꈁातून िꁙꀵकूलसꈁना शैꀁिणक लाभ देꀗयासाठी िवकिसत केले जातात, परंतु िवशेषतः अशा मुलांना िशकवणे ꀐयांना मूलभूत िशꀁण िमळꀗयाची संधी उपलꀥध नाही.</string>
+  <!-- आमचे ऐप्स जगाच्या सर्व कोपर्यातून प्रिस्कूलर्सना शैक्षणिक लाभ देण्यासाठी विकसित केले जातात, परंतु विशेषतः अशा मुलांना शिकवणे ज्यांना मूलभूत शिक्षण मिळण्याची संधी उपलब्ध नाही.  -->
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">कारण अगदी सुरवातीपासून सावꈁभौिमक कौशꀰये िशकणे मुलांसाठी सवꈁꁔ चांगली संधी िनमꈁाण करतात!</string>
+  <!-- कारण अगदी सुरवातीपासून सार्वभौमिक कौशल्ये शिकणे मुलांसाठी सर्वत्र चांगली संधी निर्माण करतात!  -->
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">आꀧहाला आवडत असलेꀰया जीवनात - सꀁम गेिमंग ऐꀣस (ꁙौढांसाठी) िवकिसत करꀗयात सꀁम होꀗयासाठी माझी टीम आिण मी धꀢय आहे. आता आꀧही मजा आिण िशकꀗयासाठी उꀘसुक असलेꀰया जगभरातील मुलांसाठी आमꀈया कंपनीचा नफा गुंतवून लहान मुलांसाठी आिण मुलांसाठी काही लोकिꁙय ऐꀣस तयार कꈆ इिꀈछतो.</string>
+  <!-- आम्हाला आवडत असलेल्या जीवनात - सक्षम गेमिंग ऐप्स (प्रौढांसाठी) विकसित करण्यात सक्षम होण्यासाठी माझी टीम आणि मी धन्य आहे. आता आम्ही मजा आणि शिकण्यासाठी उत्सुक असलेल्या जगभरातील मुलांसाठी आमच्या कंपनीचा नफा गुंतवून लहान मुलांसाठी आणि मुलांसाठी काही लोकप्रिय ऐप्स तयार करू इच्छितो.  -->
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- आपण ꁩीमंत होꀗयापेꀁा ꀵवतःला अिधक फायदेशीर बनवतो.</string>
+  <!-- - आपण श्रीमंत होण्यापेक्षा स्वतःला अधिक फायदेशीर बनवतो.  -->
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">आमचा िवꈃास आहे की मुलांनी जािहरातींꈇारे िकंवा ऐप जािहरातींमꀡये ꁙभािवत होऊ नये. ꀧहणूनच आꀧही आमचे मुलांचे ऐप &lt;b&gt;100% िबना जािहराती&lt;/b&gt; आिण &lt;b&gt;िबना इन-ऐप खरेदी&lt;/b&gt; सह ठेवतो. सवꈁ मुलांसाठी ꁙीꀵकूल लिनꈁंग ऐꀣस उपलꀥध करुन देꀗयाचा एकमाꁔ मागꈁ ꀧहणजे ते वापरꀗयासाठी 100% िवनामूꀰय आहे.</string>
+  <!-- आमचा विश्वास आहे की मुलांनी जाहिरातींद्वारे किंवा ऐप जाहिरातींमध्ये प्रभावित होऊ नये. म्हणूनच आम्ही आमचे मुलांचे ऐप <![CDATA[<b>100% बिना जाहिराती</b>]]> आणि <![CDATA[<b>बिना इन-ऐप खरेदी</b>]]> सह ठेवतो. सर्व मुलांसाठी प्रीस्कूल लर्निंग ऐप्स उपलब्ध करुन देण्याचा एकमात्र मार्ग म्हणजे ते वापरण्यासाठी 100% विनामूल्य आहे.  -->
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">ꁙꀘयेक वेळी आꀧही आनंदी पालकांचे पुनरावलोकने वाचतो, आपली मुले ऐꀣस वापरुन आिण खेळ खेळून िकती िवकिसत झाली आहेत ते आꀧहाला सांगतात, ते आꀧहाला दशꈁिवते की आमꀈया ꀵथािनक आिण जागितक समाजात आमꀈया लहान योगदानांचे मूꀰय आहे!</string>
+  <!-- प्रत्येक वेळी आम्ही आनंदी पालकांचे पुनरावलोकने वाचतो, आपली मुले ऐप्स वापरुन आणि खेळ खेळून किती विकसित झाली आहेत ते आम्हाला सांगतात, ते आम्हाला दर्शविते की आमच्या स्थानिक आणि जागतिक समाजात आमच्या लहान योगदानांचे मूल्य आहे!  -->
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">आꀧहाला आशा आहे की आपꀰया ꁙयꀘनांमुळे इतरांना परत देꀗयास आिण बदल िनमꈁाण करꀗयास ꁙेरणा िमळेल. िवशेषत: जी मुले ꁙी-ꀵकूल लिनꈁंग ऐꀣसꈇारे सुरुवात करतात, ते ꀘयांꀈया समुदायातील बदलांचे भिवꀴयातील नेते बनतात.</string>
+  <!-- आम्हाला आशा आहे की आपल्या प्रयत्नांमुळे इतरांना परत देण्यास आणि बदल निर्माण करण्यास प्रेरणा मिळेल. विशेषत: जी मुले प्री-स्कूल लर्निंग ऐप्सद्वारे सुरुवात करतात, ते त्यांच्या समुदायातील बदलांचे भविष्यातील नेते बनतात.  -->
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- RV AppStudios चे संꀵथापक</string>
+  <!-- - RV AppStudios चे संस्थापक  -->
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">आतापयꈁंत, 180 दशलꀁ लोकांनी आमचे मोबाइल ऐꀣस आिण िवनामूꀰय िकꀕस ऍꀣस डाउनलोड केले आहेत. &lt;b&gt;- सꀡया ते 2.1 दशलꀁ ꁙती मिहना डाउनलोड होतात!&lt;/b&gt; ꀘयापैकी दोन तृतीयांश (1.5 दशलꀁ) डाउनलोड अꀳया पालकांचे असतात जे मुलांना अगदी लहानपणापासूनच िशकवायला मदत कꈆ इिꀈछतात, जे िक शाळा सुꈆ झाꀰयावर मागे पडꀗयाची जोखीम ꁙभावीपणे कमी करते. जगभरातील या लाखो मुलांना चांगले भिवꀴय िमळꀗयाची संधी िमळत आहे जी आमꀈया उꀘकटतेला पुढे चालू ठेवꀗयाची ꁙेरणा देते!</string>
+  <!-- >आतापर्यंत, 180 दशलक्ष लोकांनी आमचे मोबाइल गेम्स आणि विनामूल्य किड्स ऐप्स डाउनलोड केले आहेत. <![CDATA[<b>- सध्या ते 2.1 दशलक्ष प्रती महिना डाउनलोड होतात!</b>]]> त्यापैकी दोन तृतीयांश (1.5 दशलक्ष) डाउनलोड अश्या पालकांचे असतात जे मुलांना अगदी लहानपणापासूनच शिकवायला मदत करू इच्छितात, जे कि शाळा सुरू झाल्यावर मागे पडण्याची जोखीम प्रभावीपणे कमी करते. जगभरातील या लाखो मुलांना चांगले भविष्य मिळण्याची संधी मिळत आहे जी आमच्या उत्कटतेला पुढे चालू ठेवण्याची प्रेरणा देते! -->
+  <!--  For Tall Devices START -->
+  <string name="txtWhyItsFreeBannerPage1Txt1Tall" ScaleFactor="1">आपꀰया मुलांकडे पाहꀗयास ꀁणभर ꀆया आिण ꀘयांना 10, 20 िकंवा 30 वषꈁांमꀡये कोठे पहाता याबꈡल िवचार करा. आयुꀴयात आपण ꀘयांना कोणती संधी देवू पहाता? चांगले िशꀁण? अशे ꀵथान जे ꀘयांꀈया कुटुंबासाठी आिण समुदायासाठी सकाराꀘमक फरक िनमꈁाण कꈆ शकतात?</string>
+  <!-- आपल्या मुलांकडे पाहण्यास क्षणभर घ्या आणि त्यांना 10, 20 किंवा 30 वर्षांमध्ये कोठे पहाता याबद्दल विचार करा. आयुष्यात आपण त्यांना कोणती संधी देवू पहाता? चांगले शिक्षण? अशे स्थान जे त्यांच्या कुटुंबासाठी आणि समुदायासाठी सकारात्मक फरक निर्माण करू शकतात?  -->
+  <string name="txtWhyItsFreeBannerPage1Txt2Tall" ScaleFactor="1">आपली मुले आपले भिवꀴय आहेत,  आिण पालक आिण समाज ꀘयांना देऊ शकतील अशा सवोꈁꈄम संधीचे ते हꀃकदार आहेत. परंतु सवꈁ पालकांना ꀘयांꀈया मुलामुलींचे गृहपाठ घेऊन मदत करꀗयासाठी वेळ िकंवा ꀁमता नसते. आिण आपꀰयापैकी बहुतेक, पालक ꀧहणून, आपꀰयापेꀁा आपꀰया मुलांना चांगले िशꀁण िमळꀗयाची इꀈछा कदािचत आपण ओळखू शकतो.</string>
+  <!-- आपली मुले आपले भविष्य आहेत,  आणि पालक आणि समाज त्यांना देऊ शकतील अशा सर्वोत्तम संधीचे ते हक्कदार आहेत. परंतु सर्व पालकांना त्यांच्या मुलामुलींचे गृहपाठ घेऊन मदत करण्यासाठी वेळ किंवा क्षमता नसते. आणि आपल्यापैकी बहुतेक, पालक म्हणून, आपल्यापेक्षा आपल्या मुलांना चांगले शिक्षण मिळण्याची इच्छा कदाचित आपण ओळखू शकतो.  -->
+  <string name="txtWhyItsFreeBannerPage1Txt3Tall" ScaleFactor="1">जेꀲहा मी पालक बनलो तेꀲहा मला मािहत होते की मी माꀑया मुलीला उꈄम िशꀁण आिण उꈄम संधी देꀗयाकिरता सवꈁकाही करेन जशी ती मोठी होत जाईल. परंतु ꀘयाच वेळी, मला असे वाटले िक हे अयोꀅय आहे जगभरातील कोꈉवधी मुलांना साधे मूलभूत िशꀁण िकंवा वाचꀗयाची आिण िलिहꀗयाची संधी देखील िमळत नाही.</string>
+  <!-- जेव्हा मी पालक बनलो तेव्हा मला माहित होते की मी माझ्या मुलीला उत्तम शिक्षण आणि उत्तम संधी देण्याकरिता सर्वकाही करेन जशी ती मोठी होत जाईल. परंतु त्याच वेळी, मला असे वाटले कि हे अयोग्य आहे जगभरातील कोट्यवधी मुलांना साधे मूलभूत शिक्षण किंवा वाचण्याची आणि लिहिण्याची संधी देखील मिळत नाही.  -->
+  <string name="txtWhyItsFreeBannerPage1Txt4Tall" ScaleFactor="1">ꀧहणूनच मी &lt;b&gt;RV AppStudios&lt;/b&gt; ची शैꀁिणक ऐꀣस शाखा लॉꀢच करꀗयाचा िनणयꈁ घेतला ꀐयामुळे मुले लवकर मोजणी, शꀥदलेखन आिण गिणत यांसारखे आवꀳयक कौशꀰय िशकꀗयास ꁙारंभ कꈆ शकतात ... आिण ते ऐꀣस अगदी &lt;b&gt;िवनामूꀰय!&lt;/b&gt;</string>
+  <!-- म्हणूनच मी <![CDATA[<b>RV AppStudios</b>]]> ची शैक्षणिक ऐप्स शाखा लॉन्च करण्याचा निर्णय घेतला ज्यामुळे मुले लवकर मोजणी, शब्दलेखन आणि गणित यांसारखे आवश्यक कौशल्य शिकण्यास प्रारंभ करू शकतात ... आणि ते ऐप्स अगदी <![CDATA[<b>विनामूल्य!  -->
+  <string name="txtWhyItsFreeBannerPage1Txt5Tall" ScaleFactor="1">- RV AppStudios चे संꀵथापक</string>
+  <!-- - RV AppStudios चे संस्थापक  -->
+  <string name="txtWhyItsFreeBannerPage2Txt1Tall" ScaleFactor="1">खेळ खेळून आिण मजा घेत मुलांना िशकꀗयाची गरज आहे! ꀧहणून आꀧही मनोरंजक &lt;b&gt;िवनामूꀰय&lt;/b&gt; मुलांसाठी  ऐꀣस िवकिसत करतो ꀐयामुळे मुले ꀘयांची सजꈁनशीलता िवकिसत कꈆ शकतात आिण ꀘयांꀈया बुिꈐमꈄेला मजेदार िजगसॉ पहेलीसह, मेमरी गेमला आꀲहान देꀗयास आिण बरेच काही करꀗयास मदत कꈆ शकतात.</string>
+  <!-- खेळ खेळून आणि मजा घेत मुलांना शिकण्याची गरज आहे! म्हणून आम्ही मनोरंजक <![CDATA[<b>विनामूल्य</b>]]> मुलांसाठी  ऐप्स विकसित करतो ज्यामुळे मुले त्यांची सर्जनशीलता विकसित करू शकतात आणि त्यांच्या बुद्धिमत्तेला मजेदार जिगसॉ पहेलीसह, मेमरी गेमला आव्हान देण्यास आणि बरेच काही करण्यास मदत करू शकतात.  -->
+  <string name="txtWhyItsFreeBannerPage2Txt2Tall" ScaleFactor="1">जगातील सवꈁ कोप-यात मोबाइल िडꀲहाइस आिण इंटरनेट कनेꀃशन उपलꀥध आहे. ऐप डेꀲहलपरꀈया ꈆपात आꀧहाला शाळा िकंवा पुꀵतके नसलेꀰया परंतु ꀐयांꀈया पालकांकडे ꀵमाटꈁफोन आहे अꀳया मुलांसाठी सकाराꀘमक बदल गाठꀗयाची आिण सकाराꀘमक फरक िनमꈁाण करꀗयाची ही संधी आहे.</string>
+  <!-- जगातील सर्व कोप-यात मोबाइल डिव्हाइस आणि इंटरनेट कनेक्शन उपलब्ध आहे. ऐप डेव्हलपरच्या रूपात आम्हाला शाळा किंवा पुस्तके नसलेल्या परंतु ज्यांच्या पालकांकडे स्मार्टफोन आहे अश्या मुलांसाठी सकारात्मक बदल गाठण्याची आणि सकारात्मक फरक निर्माण करण्याची ही संधी आहे.  -->
+  <string name="txtWhyItsFreeBannerPage2Txt3Tall" ScaleFactor="1">आमचे ऐꀣस जगाꀈया सवꈁ कोपयꈁातून िꁙꀵकूलसꈁना शैꀁिणक लाभ देꀗयासाठी िवकिसत केले जातात, परंतु िवशेषतः अशा मुलांना िशकवणे ꀐयांना मूलभूत िशꀁण िमळꀗयाची संधी उपलꀥध नाही.</string>
+  <!-- आमचे ऐप्स जगाच्या सर्व कोपर्यातून प्रिस्कूलर्सना शैक्षणिक लाभ देण्यासाठी विकसित केले जातात, परंतु विशेषतः अशा मुलांना शिकवणे ज्यांना मूलभूत शिक्षण मिळण्याची संधी उपलब्ध नाही.  -->
+  <string name="txtWhyItsFreeBannerPage2Txt4Tall" ScaleFactor="1">कारण अगदी सुरवातीपासून सावꈁभौिमक कौशꀰये िशकणे मुलांसाठी सवꈁꁔ चांगली संधी िनमꈁाण करतात!</string>
+  <!-- कारण अगदी सुरवातीपासून सार्वभौमिक कौशल्ये शिकणे मुलांसाठी सर्वत्र चांगली संधी निर्माण करतात!  -->
+  <string name="txtWhyItsFreeBannerPage3Txt1Tall" ScaleFactor="1">आꀧहाला आवडत असलेꀰया जीवनात - सꀁम गेिमंग ऐꀣस (ꁙौढांसाठी) िवकिसत करꀗयात सꀁम होꀗयासाठी माझी टीम आिण मी धꀢय आहे. आता आꀧही मजा आिण िशकꀗयासाठी उꀘसुक असलेꀰया जगभरातील मुलांसाठी आमꀈया कंपनीचा नफा गुंतवून लहान मुलांसाठी आिण मुलांसाठी काही लोकिꁙय ऐꀣस तयार कꈆ इिꀈछतो.</string>
+  <!-- आम्हाला आवडत असलेल्या जीवनात - सक्षम गेमिंग ऐप्स (प्रौढांसाठी) विकसित करण्यात सक्षम होण्यासाठी माझी टीम आणि मी धन्य आहे. आता आम्ही मजा आणि शिकण्यासाठी उत्सुक असलेल्या जगभरातील मुलांसाठी आमच्या कंपनीचा नफा गुंतवून लहान मुलांसाठी आणि मुलांसाठी काही लोकप्रिय ऐप्स तयार करू इच्छितो.  -->
+  <string name="txtWhyItsFreeBannerPage3Txt1-1Tall" ScaleFactor="1">- आपण ꁩीमंत होꀗयापेꀁा ꀵवतःला अिधक फायदेशीर बनवतो.</string>
+  <!-- - आपण श्रीमंत होण्यापेक्षा स्वतःला अधिक फायदेशीर बनवतो.  -->
+  <string name="txtWhyItsFreeBannerPage3Txt2Tall" ScaleFactor="1">आमचा िवꈃास आहे की मुलांनी जािहरातींꈇारे िकंवा ऐप जािहरातींमꀡये ꁙभािवत होऊ नये. ꀧहणूनच आꀧही आमचे मुलांचे ऐप &lt;b&gt;100% िबना जािहराती&lt;/b&gt; आिण &lt;b&gt;िबना इन-ऐप खरेदी&lt;/b&gt; सह ठेवतो. सवꈁ मुलांसाठी ꁙीꀵकूल लिनꈁंग ऐꀣस उपलꀥध करुन देꀗयाचा एकमाꁔ मागꈁ ꀧहणजे ते वापरꀗयासाठी 100% िवनामूꀰय आहे.</string>
+  <!-- आमचा विश्वास आहे की मुलांनी जाहिरातींद्वारे किंवा ऐप जाहिरातींमध्ये प्रभावित होऊ नये. म्हणूनच आम्ही आमचे मुलांचे ऐप <![CDATA[<b>100% बिना जाहिराती</b>]]> आणि <![CDATA[<b>बिना इन-ऐप खरेदी</b>]]> सह ठेवतो. सर्व मुलांसाठी प्रीस्कूल लर्निंग ऐप्स उपलब्ध करुन देण्याचा एकमात्र मार्ग म्हणजे ते वापरण्यासाठी 100% विनामूल्य आहे. -->
+  <string name="txtWhyItsFreeBannerPage3Txt3Tall" ScaleFactor="1">ꁙꀘयेक वेळी आꀧही आनंदी पालकांचे पुनरावलोकने वाचतो, आपली मुले ऐꀣस वापरुन आिण खेळ खेळून िकती िवकिसत झाली आहेत ते आꀧहाला सांगतात, ते आꀧहाला दशꈁिवते की आमꀈया ꀵथािनक आिण जागितक समाजात आमꀈया लहान योगदानांचे मूꀰय आहे </string>
+  <!-- प्रत्येक वेळी आम्ही आनंदी पालकांचे पुनरावलोकने वाचतो, आपली मुले ऐप्स वापरुन आणि खेळ खेळून किती विकसित झाली आहेत ते आम्हाला सांगतात, ते आम्हाला दर्शविते की आमच्या स्थानिक आणि जागतिक समाजात आमच्या लहान योगदानांचे मूल्य आहे  -->
+  <string name="txtWhyItsFreeBannerPage3Txt4Tall" ScaleFactor="1">आꀧहाला आशा आहे की आपꀰया ꁙयꀘनांमुळे इतरांना परत देꀗयास आिण बदल िनमꈁाण करꀗयास ꁙेरणा िमळेल. िवशेषत: जी मुले ꁙी-ꀵकूल लिनꈁंग ऐꀣसꈇारे सुरुवात करतात, ते ꀘयांꀈया समुदायातील बदलांचे भिवꀴयातील नेते बनतात.</string>
+  <!-- आम्हाला आशा आहे की आपल्या प्रयत्नांमुळे इतरांना परत देण्यास आणि बदल निर्माण करण्यास प्रेरणा मिळेल. विशेषत: जी मुले प्री-स्कूल लर्निंग ऐप्सद्वारे सुरुवात करतात, ते त्यांच्या समुदायातील बदलांचे भविष्यातील नेते बनतात.  -->
+  <string name="txtWhyItsFreeBannerPage3Txt5Tall" ScaleFactor="1">- RV AppStudios चे संꀵथापक</string>
+  <!-- - RV AppStudios चे संस्थापक  -->
+  <string name="txtWhyItsFreeBannerPage4Txt1Tall" ScaleFactor="1">आतापयꈁंत, 400 दशलꀁ लोकांनी आमचे मोबाइल गेꀧस आिण िवनामूꀰय िकꀕस ऐꀣस डाउनलोड केले आहेत. &lt;b&gt;- सꀡया ते 2.1 दशलꀁ ꁙती मिहना डाउनलोड होतात!&lt;/b&gt; ꀘयापैकी दोन तृतीयांश (1.5 दशलꀁ) डाउनलोड अꀳया पालकांचे असतात जे मुलांना अगदी लहानपणापासूनच िशकवायला मदत कꈆ इिꀈछतात, जे िक शाळा सुꈆ झाꀰयावर मागे पडꀗयाची जोखीम ꁙभावीपणे कमी करते. जगभरातील या लाखो मुलांना चांगले भिवꀴय िमळꀗयाची संधी िमळत आहे जी आमꀈया उꀘकटतेला पुढे चालू ठेवꀗयाची ꁙेरणा देते!</string>
+  <!-- आतापर्यंत, 400 दशलक्ष लोकांनी आमचे मोबाइल गेम्स आणि विनामूल्य किड्स ऐप्स डाउनलोड केले आहेत. <![CDATA[<b>- सध्या ते 2.1 दशलक्ष प्रती महिना डाउनलोड होतात!</b>]]> त्यापैकी दोन तृतीयांश (1.5 दशलक्ष) डाउनलोड अश्या पालकांचे असतात जे मुलांना अगदी लहानपणापासूनच शिकवायला मदत करू इच्छितात, जे कि शाळा सुरू झाल्यावर मागे पडण्याची जोखीम प्रभावीपणे कमी करते. जगभरातील या लाखो मुलांना चांगले भविष्य मिळण्याची संधी मिळत आहे जी आमच्या उत्कटतेला पुढे चालू ठेवण्याची प्रेरणा देते! -->
+  <!-- For Tall Devices END -->
+  <string name="txtloading" ScaleFactor="1">लोड करीत आहे ...</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 14 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txt_gamename" ScaleFactor="1">Puzzle Kids - Animals Shapes and Jigsaw Puzzles</string>
+  <string name="txt_gamenameiOS" ScaleFactor="1">Puzzle Kids - Jigsaw Puzzles</string>
+  <string name="txtChangePieces" ScaleFactor="1">िजगसॉव सेिटंꀅस</string>
+  <string name="txtBtnBack" ScaleFactor="1">मागे</string>
+  <string name="txtBtnSelect" ScaleFactor="1">िनवडा</string>
+  <string name="txtBtnDelete" ScaleFactor="1">हटवा</string>
+  <string name="txtBtnNavigate" ScaleFactor="1">नेिवगेट</string>
+  <string name="txtPressKeyToContinue" ScaleFactor="1">सुरु ठेवꀗयासाठी कोणतेही बटन दाबा...</string>
+  <string name="txtResolutionError" ScaleFactor="1">ꀵꀹीन िरजोꀰयूशन या गेमसाठी आवꀳयक असलेꀰया िकमान आवशꀃयतेपेꀁा लहान आहे.</string>
+  <!--स्क्रीन रेझोल्यूशन या गेमसाठी आवश्यक असलेल्या किमान आवशक्यतेपेक्षा लहान आहे.-->
+  <string name="title_quitConfirm" ScaleFactor="1">गेम सोडायचा?</string>
+  <string name="msg_quitConfirm" ScaleFactor="1">ꀃतुमची खाꁔी आहे की तुꀧही सोडू इिꀈछता?</string>
+  <string name="txtSupportUsByReview" ScaleFactor="1">ऐप बꈡल ꁙितिꀹया ꀲयꀃत कꈆन आमचे समथꈁन करा.</string>
+  <string name="txtRateUsBtn" ScaleFactor="1">आꀧहाला रेट करा</string>
+  <string name="txtLaterBtn" ScaleFactor="1">नंतर</string>
+  <string name="txtHavingFun" ScaleFactor="1">मजा करणे?</string>
+  <string name="txtEnjoyingTheApp" ScaleFactor="1">आपण ऐꀣस आनंद घेत आहात का?</string>
+  <string name="txtSupportKidsEdu" ScaleFactor="1">ऐप बꈡल ꁙितिꀹया ꀲयꀃत कꈆन मुलांꀈया िशꀁणाला समथꈁन करा!</string>
+  <string name="txtWatchInspirVideo" ScaleFactor="1">िकꀕस ऐꀣस मागची ꁙेरणा पहा</string>
+  <string name="txtWhyFreeSmall" ScaleFactor="1">का मोफत आिण जिाहराती िवना?</string>
+  <string name="txtComingSoonCap" ScaleFactor="1">लवकरच येत आहे</string>
+  <!-- T-Shirts Shop - START -->
+  <string name="txtWaysToSupportUs" ScaleFactor="1">समथꈁन देꀗयासाठी मागꈁ</string>
+  <!-- आम्हाला समर्थन देण्यासाठी मार्ग -->
+  <string name="txtTshirtSizeHdr" ScaleFactor="1">लहान मुले आिण पालकांसाठी टी-शटꈁचे माप</string>
+  <!-- >लहान मुले आणि पालकांसाठी टी-शर्टचे माप -->
+  <string name="txtTshirtSizeDesc" ScaleFactor="1">आपꀰया मुलास टी-शटꈁ बꀁीस ꈈा आिण आमचे समथꈁन करा </string>
+  <!-- आपल्या मुलास टी-शर्ट बक्षीस द्या आणि आमचे समर्थन करा -->
+  <string name="txtTshirtSupportPopup" ScaleFactor="1">आꀧहाला समथꈁन करꀗयाचा उꈄम िवनामूꀰय मागꈁ ꀧहणजे आमचे लहान मुलांचे गेम शाळा,िमꁔ,सोशल मीिडया आिण अगदी ꁙेस (टीꀲही आिण वतꈁमानपꁔात) शेअर करा.</string>
+  <!-- आम्हाला समर्थन करण्याचा उत्तम विनामूल्य मार्ग म्हणजे आमचे लहान मुलांचे गेम शाळा,मित्र,सोशल मीडिया आणि अगदी प्रेस (टीव्ही आणि वर्तमानपत्रात) शेअर करा. -->
+  <string name="txtVisitStoreDesc" ScaleFactor="1">अिधक टी-शटꈁसाठी ꀵटोअरला भेट ꈈा.</string>
+  <!-- अधिक टी-शर्टसाठी स्टोअरला भेट द्या. -->
+  <string name="txtVisitStoreBtn" ScaleFactor="1">ꀵटोअरला भेट ꈈा</string>
+  <!-- स्टोअरला भेट द्या -->
+  <string name="txtBuyTshirtHdr" ScaleFactor="1">पालक आिण मुलांसाठी टी-शटꈁ</string>
+  <!-- पालक आणि मुलांसाठी टी-शर्ट -->
+  <string name="txtBuyTshirtDesc" ScaleFactor="1">आपꀰया मुलास टी-शटꈁ खरेदी कꈆन बꀁीस ꈈा आिण आपणास पाꁔांची आवड असꀰयाचे दशꈁवा.</string>
+  <!-- आपल्या मुलास टी-शर्ट खरेदी करून बक्षीस द्या आणि आपणास पात्रांची आवड असल्याचे दर्शवा. -->
+  <string name="txtBuyTshirtBtn" ScaleFactor="1">आꈄा खरेदी करा</string>
+  <!-- आत्ता खरेदी करा -->
+  <string name="txtShopBtn" ScaleFactor="1">खरीदें</string>
+  <string name="txtShareCap" ScaleFactor="1">शेअर करा</string>
+  <!-- T-Shirts Shop - END -->
+  <string name="txt_shopConfirmTitle">नोट</string>
+  <string name="txt_shopConfirmDetail">खरेदी सुꈆ ठेवꀗयासाठी आपꀰयाला वेबसाइटवर पुनिनꈁदꈁेिशत केले जाईल. आपली खाꁔी आहे की आपण सोडू इिꀈछता?</string>
+  <string name="txtEarlyAccess" ScaleFactor="1">अलꈁी अ‍ॅꀃसेस</string>
+  <!-- अर्ली अ‍ॅक्सेस -->
+  <string name="txtShopOnAmazon" ScaleFactor="1">AMAZON खरेदी करा</string>
+  <!-- AMAZON -->
+  <string name="txtShopOnTspring" ScaleFactor="1">TEESPRING खरेदी करा</string>
+  <!-- TEESPRING -->
+  <string name="txtWiderSelection" ScaleFactor="1">िवꀵतृत िनवड,जगभर िवतरण</string>
+  <string name="txtFollowUs" ScaleFactor="1">आमचे अनुसरण करा</string>
+  <string name="txtTearmAndCondition" ScaleFactor="1">*अटी व िनयम लागू..</string>
+  <string name="txtGiveAwayInsta" ScaleFactor="1">इंꀵटाꁁाम फॉलोअसꈁसाठी िवनामूꀰय *</string>
+  <string name="txtGiveAwayInsta_1" ScaleFactor="1">आपꀰया मुलास टॅग करा ऐꀣस वापर करुन आꀧही  इंꀵटाꁁामवर हे पुꀢहा पोꀵट कꈆ शकतो.</string>
+  <!-- New Rate US Start -->
+  <string name="txtTellUs" ScaleFactor="1">गेमबꈡल तुमचे काय मत आहे ते सांगा?</string>
+  <string name="txtHowIsGame" ScaleFactor="1">गेम कसा आहे?</string>
+  <string name="txtVeryBad" ScaleFactor="1">बुरा</string>
+  <string name="txtVeryGood" ScaleFactor="1">छान</string>
+  <string name="txtReviewAndSupport" ScaleFactor="1">होय,िरꀲयू ꈈा आिण आमचे समथन करा</string>
+  <string name="txtReviewAndSupportDetail" ScaleFactor="1">आपꀰयाला ꀣले ꀵटोअरमधील ऐपचे िरꀲयू करꀗयास हरकत आहे? हे इतर पालकांना ऐपबꈡल िशकꀗयास मदत करेल</string>
+  <string name="txtVisitGoogeStore" ScaleFactor="1">िरꀲयू करꀗयासाठी ꀵटोअरला भेट ꈈा</string>
+  <string name="txtEnjoyGame" ScaleFactor="1">गेमचा आनंद घेतला?</string>
+  <string name="txtThanksForFeedBack" ScaleFactor="1">धꀢयवाद!</string>
+  <string ScaleFactor="1" name="txtBtnTab">टॅब</string>
+  <string name="txtContinue">जारी रखें</string>
+  <string name="txtinspirationbehind">बꀈचो के ऍिꀣलकेशन के िलए हमारी ꁙेरणा</string>
+  <string name="txtWorksheetAndColoringPages">वकꈁशीट और रंग पेज</string>
+  <string name="txtTapToGetWorkAndColoring">डाउनलोड करें और िन:शुꀰक वकꈁशीट िꁙंट करें।</string>
+  <string name="txtPrintableWorksheet">िꁙंट करने के िलए वकꈁशीट</string>
+  <string name="txtGreatWayTolearn">सीखने और अꀦयास करने का एक शानदार तरीका</string>
+  <string name="txtFeedback">फ़ीडबैक</string>
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="Word_Search" ScaleFactor="1">Word Search</string>
+  <string name="Jigsaw_Puzzles_Clash" ScaleFactor="1">Jigsaw Puzzles</string>
+  <string name="Balloon_Paradise" ScaleFactor="1">Balloon Paradise</string>
+  <string name="Christmas_Cookie" ScaleFactor="1">Christmas Cookie</string>
+  <string name="Fruit_Cube_Blast" ScaleFactor="1">Fruit Cube Blast</string>
+  <string name="Gummy_Paradise" ScaleFactor="1">Gummy Paradise</string>
+  <string name="Ice_Cream_Paradise" ScaleFactor="1">Ice Cream Paradise</string>
+  <string name="Pastry_Pop_Blast" ScaleFactor="1">Pastry Pop Blast</string>
+  <string name="Find_The_Differences" ScaleFactor="1">Find The Differences</string>
+  <string name="4_Pics_1_Word" ScaleFactor="1">Pics - Guess the word</string>
+  <string name="2_Pics_1_Word" ScaleFactor="1">Word Pics - Word Games</string>
+  <string name="Cake_Blast" ScaleFactor="1">Cake Blast</string>
+  <string name="Jewel_Gem" ScaleFactor="1">Jewel Gem</string>
+  <string name="Jigsaw_Puzzles_Hexa" ScaleFactor="1">Jigsaw Puzzles Hexa</string>
+  <string name="Odd_One" ScaleFactor="1">Find The Difference</string>
+  <string name="Color_Hexa" ScaleFactor="1">Block Puzzle</string>
+  <string name="txt_menuoption_home">होम</string>
+  <string name="txt_menuoption_settings">सेिटंꀅस</string>
+  <string name="txt_menuoption_shop">शॉप</string>
+  <string name="txt_menuoption_kidsapps">मुलांचे ऐꀣस</string>
+  <string name="txt_menuoption_parentapps">पालकांचे ऐꀣस</string>
+  <string name="txt_menuoption_worksheets">वकꈁशीꀓस</string>
+  <string name="txt_messagefromdave">कडून संदेश</string>
+  <string name="txt_messagefromdave1">िववेक</string>
+  <string name="txtChangeLanguageHere_English">पसंदीची भाषा येथून बदला.</string>
+  <string name="txt_getfeaturedon">INSTAGRAM वर फीचर करा</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txt_tagus"> आिण आमꀈया कथांचा एक भाग ꀲहा</string>
+  <string name="txt_heading_printables">मुिꁖत करा</string>
+  <string name="txt_watchinspirationbehind">मुलांꀈया ऐꀣसमागील ꁙेरणा पहा!</string>
+  <string name="txt_supportandrate">सपोटꈁ आिण रेट ऐप</string>
+  <string name="txt_followusandhelp">आꀧहाला अनुसरण करा आिण वडꈁचा ꁙसार करꀗयासाठी आꀧहाला मदत करा</string>
+  <string name="txt_founderof">(RVAppStudios चे संꀵथापक)</string>
+  <string name="txt_getfeatured">Instagram वर फीचर करा</string>
+  <string name="txt_takeaphoto-videoof">आमचे ऐप वापꈆन िकंवा ꁙमाणपꁔ ꁙाꀣत करताना तुमꀈया मुलाचा फोटो - िꀲहिडओ ꀆया।</string>
+  <string name="txt_sharetagusonInstagram">फीचर होꀗयाꀈया संधीसाठी आꀧहाला Instagram @rvappstudios वर शेअर आिण टॅग करा ।</string>
+  <string name="txt_watchkidsrhymes">लहान मुलांचे राइꀧस आिण शैꀁिणक िꀲहिडओ पहा</string>
+  <string name="txt_appsforkidsby">RV AppStudios ꈇारे लहान मुलांसाठी ऐꀣस</string>
+  <string name="txt_appsforparentsby">RV AppStudios ꈇारे पालकांसाठी ऐꀣस</string>
+  <string name="txt_worksheets">वकꈁशीꀓस</string>
+  <string name="txt_coloringpage">रंगीत पृꀴठ</string>
+  <string name="txt_downloadmoreworksheet">आमꀈया Pinterest पृꀴठावरील अिधक कायꈁपꁔक डाउनलोड करा</string>
+  <string name="txt_FollowUs">सोशल मिीडयावर आꀧहाला फॉलो करा</string>
+  <string name="txt_FollowUsDesc">आमचे Instagram आिण िपंटरेꀵट पृꀴठ पहा</string>
+  <string name="txtOurGoal">1. आमचे ꀡयेय</string>
+  <string name="txtFindingPurpose">2. आमचा हेतू शोधत आहे</string>
+  <string name="txtPayForward">3. पुढे ꈈा</string>
+  <string name="txtNoDonation">4. देणगी नाही</string>
+  <string name="txtImpactStatement">5. ꁙभाव िनवेदने</string>
+  <string name="txtSupportDevel">6.  िकडꀈया िवकसकांना समथꈁन</string>
+  <string name="txtOurStorySettings">आमꀈया ऐꀣसवꈆन मुलांꀈया गेꀧसꀈया 14 दशलꀁाहून अिधक मािसक डाउनलोडसह, आꀧही मुलांसाठी शैꀁिणक ऐꀣसचे जगातील सवꈁात मोठे डेवलपर बनलो आहोत। आिण आꀧही ते िवनामूꀰय देतो।
+
+का? जेꀲहा मी वडील झालो तेꀲहा मला मािहत होते की माझी मुलगी जसजशी मोठी होईल तसतसे मी माꀑया मुलीला सवोꈁꈄम िशꀁण आिण सवोꈁꈄम संधी देꀗयासाठी सवꈁतोपरी ꁙयꀘन करेन। माझा असा िवꈃास आहे की अनेक पालक आपꀰया मुलांना ꀵवतःहून अिधक संधी िकंवा चांगले िशꀁण देऊ इिꀈछतात।
+
+परंतु सवꈁच पालकांकडे आपꀰया मुलांना गृहपाठात मदत करꀗयासाठी वेळ िकंवा ꀁमता नसते। आिण मला माꀑया मुलीसाठी सवोꈁꈄम हवे होते, परंतु जगभरातील लाखो मुलांना मूलभूत िशꀁण घेꀗयाची िकंवा वाचायला आिण िलहायला िशकꀗयाची समान संधी िमळत नाही हे अयोꀅय आहे।
+
+मला जाणवले की एक ऐप डेꀲहलपर ꀧहणून मला ꀘयाबꈡल काहीतरी करꀗयाची संधी िमळाली आहे। - फायꈈासाठी नाही, तर जगाꀈया कानाकोपऱ्यातील मुलांना मजेशीर पꈐतीने मोजणी, शꀥद आिण गिणत यासारखी आवꀳयक कौशꀰये िशकवणे सुꈆ करꀗयासाठी।
+
+ꀧहणूनच मी RV AppStudios येथे िकꀕस एꀐयुकेशनल ऐपिलकेशꀢस शाखा सुꈆ केली आहे, ꀐयाचे उिꈡꈓ मोफत ऐꀣस तयार करणे आहे जे मुलांना गेम खेळून ꀘयांची सजꈁनशीलता, ꀵमरणशꀃती आिण तािकꈁक िवचार िवकिसत करꀗयात मदत करतात।
+
+हे साꀡय करꀗयासाठी, आꀧहाला ऐꀣस आिण गेम मुलांसाठी सुरिꀁत ठेवꀗयाची आवꀳयकता आहे। ꀧहणून मी माꀑया इतर ऐप डेꀲहलपमेंट ꀲयवसायातील नफा 100% िवनामूꀰय मुलांसाठी ऐꀣस बनवꀗयासाठी गुंतवꀗयाचा िनणयꈁ घेतला ꀐयामꀡये कोणꀘयाही जािहराती आिण कोणतीही खरेदी नाही। या ऐꀣसचा उꈡेश फꀃत मुलांꀈया फायꈈाचा आहे।
+
+ꁙी-ꀵकूल लिनꈁंग ऐꀣसꈇारे मुलांनी चांगली सुरुवात केली आहे हे पाहꀗयाची आमची आवड आहे. आिण मुले ꀘयांꀈया समाजातील बदलाचे भावी नेते बनतात। आꀧही तुमꀈया आवडला ꁙोꀘसाहन देतो!</string>
+  <!-- Our passion is to see the children getting a head start through pre-school learning apps, becoming the future leaders of change in their communities. And we finance our passion ourselves to make it happen! -->
+  <string name="txtPrintableSmall">मुिꁖत करा</string>
+  <string name="txtWatchUsYouTube">आꀧहाला YouTube वर पहा</string>
+  <!-- आम्हाला YouTube वर पहा -->
+  <string name="txtOurStorySettingsNew">आमची कथा</string>
+  <string name="txtRateApp">रेट ऐप</string>
+  <string name="txtSubscribeYT">YouTube वर सदꀵयता ꀡया</string>
+  <string name="txtCheckYTVideo">&lt;color=#000000&gt;शैꀁिणक विीडयोसाठी&lt;/color&gt;&lt;color=#E70000&gt; &lt;size=30&gt; @RVAppStudios &lt;/size&gt;&lt;/color&gt;&lt;color=#000000&gt;ला भेट ॎ.&lt;/color&gt;ा</string>
+  <!-- आमच्या मुलांच्या यमक आणि शैक्षणिक व्हिडिओ पहा -->
+  <string name="txtWatchNowBtn">आꈄा पाहा</string>
+  <string name="txtContinueBtn">चालू ठेवणे</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txtYT_Banner">नसꈁरी राइꀧस आिण मुलांची गाणी, आꀧहाला YouTube वर पहा</string>
+  <string name="txt_DownloadNowCap">डाउनलोड करा</string>
+  <string name="txt_Play_nowCap">आता खेळ</string>
+  <string name="txt_ConnectionErrorMsg1">इंटरनेटशी कनेꀃट करताना समꀵया आली.</string>
+  <string name="txt_ConnectionErrorMsg2">पुꀢहा ꁙयꀘन करा.</string>
+  <string name="txt_EnglishWithEng">English</string>
+  <string name="txt_FrenchWithEng">français (French)</string>
+  <string name="txt_GermanyWithEng">Deutsch (German)</string>
+  <string name="txt_HindiWithEng">िहꀢदी (Hindi)</string>
+  <string name="txt_MarathiWithEng">मराठी (Marathi)</string>
+  <string name="txt_PortugueseWithEng">Português (Portuguese)</string>
+  <string name="txt_RussianWithEng">Русский (Russian)</string>
+  <string name="txt_SpanishWithEng">español (Spanish)</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">KIDS</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios आता YouTube वर</string>
+  <string name="txt_textrhymesYT">नसꈁरी राइꀧस आिण मुलांची गाणीा</string>
+  <!-- YouTube NEW - END -->
+  <string name="txt_PiecesGame" ScaleFactor="1">Puzzles: Jigsaw Puzzle Games</string>
+  <string name="txt_Cartoons" ScaleFactor="1">काटꈁून</string>
+  <string name="txt_Animals" ScaleFactor="1">ꁙाणी</string>
+  <string name="txt_Princess" ScaleFactor="1">राजकुमारी</string>
+  <string name="txt_Mermaid" ScaleFactor="1">जलपरी</string>
+  <string name="txt_Funny" ScaleFactor="1">मजेदार</string>
+  <string name="txt_Play" ScaleFactor="1">खेळा</string>
+  <string name="txt_Underwater" ScaleFactor="1">पाꀗयाखाली</string>
+  <string name="txt_Fruits" ScaleFactor="1">फळे</string>
+  <string name="txt_Food" ScaleFactor="1">खादय</string>
+  <string name="txt_Nature" ScaleFactor="1">िनसगꈁ</string>
+  <string name="txt_Transportation" ScaleFactor="1">वाहतूक</string>
+  <string name="txt_Birds" ScaleFactor="1">पꀁी</string>
+  <string name="txt_Delicious" ScaleFactor="1">ꀵवािदꈓ</string>
+  <string name="txt_Mixed" ScaleFactor="1">िमꁩ</string>
+  <string name="txt_SelectDifficulty" ScaleFactor="1">अवघडपणा िनवडा</string>
+  <string name="txt_Easy" ScaleFactor="1">सोपे</string>
+  <string name="txt_Medium" ScaleFactor="1">मꀡयम</string>
+  <string name="txt_TranslationFeedback">भाषांतर अिभꁙाय</string>
+  <string name="txt_TranslationFeedbackInfo">भाषांतर ꁔुटी कळवा. कृपया संवेदनशील मािहती शेअर कꈆ नका.</string>
+  <string name="txt_Bonza" ScaleFactor="1">Jigsaw Puzzles Blocks</string>
+  <string name="Block_Puzzle" ScaleFactor="1">Blocks: Block Puzzle Games</string>
+  <string name="Bubble_Pop_Kids" ScaleFactor="1">Bubble Pop: Bubble Shooter</string>
+  <string name="Kids_Games" ScaleFactor="1">Kids Games: For Toddlers 3-5</string>
+  <string name="txt_skip">वगळा</string>
+  <string name="txt_wait">ꁙतीꀁा करा</string>
+  <string name="txt_langdownloaded">डाउनलोड पूणꈁ झाले</string>
+  <string name="txtInternetIssue">इंटरनेटशी कनेꀃट करꀗयात समꀵया</string>
+  <string name="title_IndianLanguages">भारतीय भाषा</string>
+  <string name="title_OtherLanguages">अꀢय भाषा</string>
+  <string name="txt_ContinueIn">### मꀡये सुꈆ ठेवा</string>
+  <string name="txt_EnglishWord">अंꁁेज़ी</string>
+  <string name="txt_OurKidsGames">आमचे मुलांचे ऐꀣस</string>
+  <string name="txt_SuggestedLanguages">सुचवलेꀰया भाषा</string>
+  <string name="txt_VisitOurChannel">आमꀈया चॅनेलला भेट ꈈा</string>
+  <string name="txt_followusandshare">आमचे अनुसरण करा आिण आꀧहाला मदत करा।</string>
+  <string name="txt_ShowOurStoryBtn">मुꀄय मेनूमधून "आमची कथा बटण" लपवा</string>
+  <string name="txt_ShowShopBtn">मुꀄय मेनूमधून "शॉप बटण" लपवा</string>
+  <string name="txtShopTitleWithWorkbook" ScaleFactor="1">मुलांसाठी टी-शटꈁ आिण शैꀁिणक पुꀵतके</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">लहान मुलांसाठी टी-शटꈁ</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">मुलांसाठी शैꀁिणक पुꀵतके</string>
+  <string name="txtShopTitleWithWorkbook2" ScaleFactor="1">LUCAS &amp; FRIENDS टी-शटꈁ आिण शैꀁिणक पुꀵतके</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">ꁙथमच LUCAS &amp; FRIENDS पुꀵतक</string>
+  <string name="txt_OurImpact">आमचा ꁙभाव</string>
+  <string name="txt_OurImpactDesc">RV AppStudios दर मिहꀢयाला &lt;color=#EB0000&gt;14,000,000&lt;/color&gt; पेꀁा जाꀵत मुलांना आमꀈया मोफत मुलांꀈया अॅꀣससह िशिꀁत करते.</string>
+  <string name="txt_KidsApp">िकꀕस ऍꀣस</string>
+  <string name="txt_Countries">देश</string>
+  <string name="txt_NoOfKidsUseApp">175,000,000 मुले आमची अॅꀣस वापरतील</string>
+  <string name="txt_Hello">नमꀵकार</string>
+  <string name="txt_SettingDesc">तुꀧही गेम सेिटंꀅज कꀵटमाइझ कꈆ शकता</string>
+  <string name="txt_RvAppStudios">RV AppStudios</string>
+  <string name="txt_LucasAndFriends">Lucas &amp; Friends</string>
+  <string name="txt_ShopDesc2">नवीन टी-शटꈁ िडझाइन आठवꀕयात जोडले!</string>
+  <string name="txt_LucasAndFriendsShopTitle">LUCAS &amp; FRIENDS T-SHIRTS</string>
+  <string name="txt_AllGamesAreFree">(सवꈁ खेळ िवनामूꀰय आहेत आिण जािहराती नाहीत)</string>
+  <string name="txt_HideButtons">बटणे लपवा</string>
+  <string name="txt_HideButtonsFromMenu">मुꀄय मेनूमधून बटणे लपवा</string>
+  <string name="txt_SelectParentGate">सेिटंग अनलॉक करꀗयासाठी पयꈁाय िनवडा</string>
+  <string name="txt_VisibleMDstng">ꁙदिशꈁत करꀗयासाठी मोड िनवडा</string>
+  <string name="txt_rateThanks">ꁙेम आिण समथꈁनाबꈡल धꀢयवाद. आꀧही पण तुꀑयावर ꁙेम करतो!</string>
+  <string name="txt_rateFeedback">धꀢयवाद, तुमचे मत ऐकायला आꀧहाला आवडेल. कृपया आपला अिभꁙाय कळवा.</string>
+  <string name="txt_rateLetUsKnow">तुमꀈया मुलाला आमचे अॅप कसे आवडते ते आꀧहाला कळवा.</string>
+  <string name="txt_rateHappySad">आपण अॅपसह आनंदी आहात?</string>
+  <string name="txt_rateHappy">आनंदी</string>
+  <string name="txt_rateSad">दुःखी</string>
+  <string name="txtRateDesc1">Play Store मधील अॅपचे पुनरावलोकन करꀗयास तुमची हरकत आहे का? हे इतर पालकांना अॅपबꈡल जाणून घेꀗयास मदत करेल.</string>
+  <string name="txtVeryBadCap">फार वाईट</string>
+  <string name="txtGoodCap">चांगले</string>
+  <string name="txtRateAppBtn">रेट करा</string>
+  <string name="txtRateHdr">रेट करा</string>
+  <string name="FindOurApp" ScaleFactor="1">आमचे अॅꀣस शोधꀗयासाठी RV Appstudios टाइप करा</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios is on YouTube</string>
+  <string name="english_name">इंꁁजी</string>
+  <string name="UseOurApps">मुले दर मिहꀢयाला आमचे शैꀁिणक अॅꀣस वापरतात</string>
+  <string name="Sendfeedback" ScaleFactor="1">अिभꁙाय पाठवा</string>
+  <string name="txt_Transport">वाहतूक</string>
+  <string name="txt_birds">पꀁी</string>
+  <string name="txt_Toys">खेळणीे</string>
+  <string name="txt_Dessert">िमꈓाꈘ</string>
+  <string name="Lucas_Room" ScaleFactor="1">लुकास ꈆम</string>
+  <string name="GiphyTenor" ScaleFactor="1">तुमꀈया GIF कीबोडꈁमꀡये @RVAppStudios शोधा</string>
+  <string name="GiphyStickers" ScaleFactor="1">अॅिनमेटेड GIF आिण िꀵटकसꈁ आता उपलꀥध आहेत!</string>
+  <string name="Intro_Text" ScaleFactor="1">ताꀐया बातꀧयांसाठी RVAppStudios.com ला भेट ꈈा!</string>
+  <string name="Unicorn" ScaleFactor="1">युिनकॉनꈁ</string>
+  <string name="About_Us">आमꀈयाबꈡल</string>
+  <string name="MessageForAdult1">आपꀰयापैकी ꁙꀘयेकामꀡये एक अिꈇतीय ꁙितभा आहे. मी ॲꀣस बनवतो. तुꀧही एक अꁙितम िशꀁक, डॉꀃटर, कलाकार इꀘयादी असू शकता. जसे की मी मला जे आवडते ते िवनामूꀰय शेअर करत आहे, मला आशा आहे की मी तुꀧहाला तुमची कौशꀰये शेअर करꀗयासाठी ꁙेिरत करेल. इतरांना मदत केꀰयाने तुꀧहाला चांगले वाटते आिण इतरांना ꁙेरणा िमळते. आपण एकꁔ काय ꁙभाव पाडु शकतो याचा िवचार करा! Lucas &amp; Friends चा उꈡेश लोकांमधील चांगꀰया गोꈓींना ꁙेिरत करणे आहे. कृपया तुमꀈया मागꈁाने इतरांना परत देऊन आꀧहाला पािठंबा ꈈा.
+</string>
+  <string name="MessageForAdultTitle">&lt;color=#FF6300&gt;मोꀔयांसाठी&lt;/color&gt; संदेश</string>
+  <string name="MessageForAdult">मोꀔयांसाठी संदेश</string>
+  <string name="txt_FunPuzzle">मजेदार कोडे</string>
+  <string name="txt_ModeinReport">मोड</string>
+  <string name="LucasFriendPuzzle">िमꁔांनो</string>
+  <string name="Character_Puzzle">खास िमꁔ</string>
+  <string name="Message_Parents">आई-वडील साठी संदेश</string>
+  <string name="For_Parents">आईविडलांसाठी</string>
+  <string name="Impact_together">ꁙभाव आपण एकꁔ कꈆ शकतो</string>
+  <string name="OurImpactKids1">मुलांनी आमची ॲꀣस वापरली आहेत</string>
+  <string name="OurImpactKids">१ िबिलयन</string>
+  <string name="we_Inspire">आꀧही लोकांमधील चांगꀰया गोꈓींना ꁙेिरत करतो</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends ने जािहरातीिशवाय िकंवा ॲप-मधील खरेदीिशवाय पॅशन ꁙोजेꀃट ꀧहणून मोफत शैꀁिणक मुलांꀈया ॲꀣससह सुरुवात केली. आꀧही जगात चांगले करꀗयाची, परत देꀗयाची आिण ꁙभाव पाडꀗयाची आकांꀁा बाळगतो. आमꀈया शैꀁिणक ॲꀣसमधून &lt;color=#ff0018&gt;&lt;size=45&gt;१ िबिलयन&lt;/size&gt;&lt;/color&gt;  अिधक मुले िशकली आहेत. &lt;color=#FF6400&gt;मुलांचा ꁡँड तयार करꀗयाची आिण एके िदवशी खेळणी िवकꀗयाची आꀧही कꀰपनाही केली नꀲहती!&lt;/color&gt;</string>
+  <string name="we_Inspire_msg1">आꀧहाला ꁙेरणा िदꀰयाबꈡल आिण तुमꀈया पािठंꀥयाबꈡल धꀢयवाद</string>
+  <string name="txtLanguages">भाषा</string>
+  <string name="Books_Tshirts"> पुꀵतके &amp; टी-शटꈁ</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: िशकणे मजेदार आिण सहज वापर करꀗयायोꀅय बनवꀗयाचे ꀡयेय! कोणꀘयाही जािहराती आिण शुꀰकािशवाय िवनामूꀰय शैꀁिणक ॲꀣस – मुलांसाठी फꀃत शुꈐ आिण मजेदार िशꀁण.</string>
+  <string name="txtdontshow" ScaleFactor="1">हे पुꀢहा दाखवू नका</string>
+  <string name="txt_downloading">डाउनलोड करत आहे</string>
+  <string name="txt_download_photo_video">फोटो डाउनलोड करा</string>
+  <string name="text_generate_report">िरपोटꈁ तयार करा</string>
+  <string name="text_view_report_card">िरपोटꈁ काडꈁ पहा</string>
+  <string name="txt_report_card">ꁙगितपꁔक</string>
+  <string name="Slide_Puzzle">ꀵलाइड &amp; मॅच</string>
+  <string name="Storage_low">पुरेशी ꀵटोरेज ꀵपेस नाही</string>
+  <string name="RateUsNew">तुꀧही आमꀈया खेळाचा आनंद घेत आहात? तुमचे पुनरावलोकन आमचे ꀡयेय आिण िवनामूꀰय ॲꀣस इतर पालकांपयꈁंत पोहोचिवꀗयात मदत करते.</string>
+  <string name="txtUserChangeMsg1">मुलाचे ꁙोफाइल यशꀵवीिरꀘया बदलले.</string>
+  <string name="Apparel_Accessories">कपडे आिण अॅꀃसेसरीज</string>
+  <string name="best_Seller">बेꀵट सेलर</string>
+  <string name="txtBrandTrust">ꁡँड ꀐयाꀈयावर तुꀧही िवꈃास ठेवू शकता</string>
+  <string name="txtMission">एक िमशन ꀐयाची तुꀧही ꁙशंसा कꈆ शकता</string>
+  <string name="help_us">आꀧहाला मदत करा</string>
+  <string name="movement_heading">Lucas &amp; Friends – आमꀈया चळवळीत सामील ꀲहा</string>
+  <string name="movement_title_1">पालकांना ꁙेरणा देणे, मुलांना सꀁम बनवणे, कायम िटकणारा ꁡँड तयार करणे</string>
+  <string name="movement_descri_1">आꀧही कधीच ꁡँड बनवायचा िवचार केला नꀲहता — आꀧहाला फꀃत जगभरातील मुलांसाठी मोफत आिण दजꈁेदार िशꀁण अॅꀣस तयार करायचे होते. जािहराती नाहीत. फी नाही. फꀃत दयाळूपणा, सजꈁनशीलता आिण ꁙेम. जे एका छोꈉा देꀗयाꀈया कृतीने सुꈆ झाले, ते आज 192 देशांतील एक अꀥजाहून अिधक मुलांपयꈁंत पोहोचलेꀰया जागितक चळवळीत रुपांतिरत झाले आहे.</string>
+  <string name="movement_title_2">दयाळूपणावर उभी चळवळ</string>
+  <string name="movement_descri_2">Lucas &amp; Friends ही अशा पालकांꀈया उꀘसाहातून जꀢमाला आली ꀐयांचा िवꈃास होता की िशकणे आनंददायक आिण सवꈁ मुलांसाठी सुलभ असले पािहजे. या चळवळीची खरी ताकद आमꀈया अॅꀣस िकंवा खेळꀗयांमꀡये नसून, आमꀈयासोबत िशकणाऱ्या, वाटणाऱ्या आिण वाढणाऱ्या कुटुंबांमꀡये आहे. आꀧही ꀲयापारावर नाही, दयाळूपणावर आधािरत ꁡँड तयार केला आहे.</string>
+  <string name="movement_title_3">आमचे ꀡयेय</string>
+  <string name="movement_descri_3">सवꈁ मुलांसाठी िशꀁण कायम मोफत ठेवणे. आꀧही तयार केलेले ꁙꀘयेक खेळणे, पुꀵतक आिण गोꈓ या ꀡयेयाला पुढे नेते. आꀧही “सदैव मुलांचा ꁡँड” तयार करत आहोत — जो पालकांना ꁙेरणा देतो, मुलांना आनंद देतो आिण ꁙꀘयेक उꀘपादनातून ꁙेम वाटतो.</string>
+  <string name="movement_title_4">तुꀧही कशी मदत कꈆ शकता</string>
+  <string name="movement_descri_4_1">तुमꀈया ꀵथािनक दुकानांना Lucas &amp; Friends खेळणी ठेवꀗयास सांगा</string>
+  <string name="movement_descri_4_2">तुमꀈया आवडꀘया ꀵꁉीिमंग सेवांना सांगा की तुꀧहाला Lucas &amp; Friends कायꈁꀹम पाहायचे आहेत</string>
+  <string name="movement_descri_4_3">आमचे ꀡयेय सोशल मीिडयावर शेअर करा आिण @rvappstudios फॉलो करा</string>
+  <string name="movement_descri_4_4">Lucas &amp; Friends खेळणे िकंवा पुꀵतक खरेदी करा — ꁙꀘयेक खरेदी िशꀁण मोफत ठेवꀗयात मदत करते</string>
+  <string name="movement_title_5">एकꁔ येऊन देꀗयाला नवे सौंदयꈁ देऊया</string>
+  <string name="movement_descri_5">आꀧही मानतो की खरी यशꀵवीता चांगले काम करꀗयात आहे. Lucas &amp; Friends हे िजवंत उदाहरण आहे की उदारता जगभरात ꁙेरणा िनमꈁाण कꈆ शकते. ꁙेम, हाꀵय आिण कꀰपनाशꀃतीने ꁙꀘयेक मूल िशकेल असा भिवꀴय तयार कꈆया.</string>
+  <string name="movement_title_6">या कथेतला भाग ꀲहा</string>
+  <string name="movement_descri_6">Lucas &amp; Friends हा केवळ मुलांचा ꁡँड नाही — तो पालक, िशꀁक आिण ꀵवꀣन पाहणाऱ्यांचा समुदाय आहे, जो उꀐꀐवल उꈈासाठी काम करत आहे. तुꀧही आꀧहाला साथ देता तेꀲहा, तुꀧही अशा कथेत सहभागी होता जी िपꀖयािꀢपꀖया ꁙेरणा देईल. चला, अशी दुिनया बनवूया िजथे देणे ꀧहणजे वाढꀗयाचा सवꈁात सुंदर मागꈁ असेल.</string>
+  <string name="onboarding1_1">१०० कोटी मुले. १९२ देश. १७ ऐꀣस.</string>
+  <string name="onboarding1_2">जे फꀃत १००० मुलांना मदत करꀗयाꀈया छोꈉा ꀵवꀣनाने सुꈆ झाले, ते आता १०० कोटीहून अिधक लोकांꀈया जीवनाला ꀵपशꈁ करणाऱ्या चळवळीत ꈆपांतिरत झाले आहे.</string>
+  <string name="onboarding1_3">दर मिहꀢयाला, ३० दशलꀁ अिधक मुले Lucas &amp; Friends ꈇारे िशकतात, आिण हे सवꈁ पूणꈁपणे जािहरात-मुꀃत आहे.</string>
+  <string name="onboarding1_4">एकꁔ, आपण जगातील सवꈁात िꁙय िशꀁण ꁡँड तयार करत आहोत.</string>
+  <string name="onboarding2_1">ꁙेमातून बनवलेले, मायेꀈया शꀃतीने चालवलेले</string>
+  <string name="onboarding2_2">आꀧही कधीच कंपनी ꀵथापन करꀗयाचा िवचार केला नाही. आꀧहाला फꀃत परतफेड करायची होती. मायेचे एक छोटेसे काम काहीतरी सुंदर बनले. पालकांनी आमचे ऐꀣस शेअर केले, िशꀁक ꀘयात सामील झाले आिण मुले लहान शहरांपासून ते जगभरातील मोꀔया शहरांमꀡये िशकू लागली.</string>
+  <string name="onboarding2_3">Lucas &amp; Friends ची वाढ झाली कारण लोक चांगले करꀗयावर िवꈃास ठेवत होते.</string>
+  <string name="onboarding3_1">धꀢयवाद, पालकांनो</string>
+  <string name="onboarding3_2">तुꀧही एका असाधारण गोꈓीचा भाग आहात—एक अशी चळवळ जी जािहराती िकंवा पैशांसाठी नाही, तर ꁙेम आिण मायेवर उभी आहे.</string>
+  <string name="onboarding3_3">जेꀲहा तुꀧही आमचे ऐꀣस शेअर करता, िमꁔांना सांगता िकंवा Lucas &amp; Friends ची खेळणी खरेदी करता, तेꀲहा तुꀧही मुलांसाठी सवꈁꁔ मोफत िशकꀗयास मदत करता.</string>
+  <string name="onboarding3_4">एकꁔ, आꀧही एक असा कायमचा ꁡँड तयार करत आहोत जो िसꈐ करतो की चांगले केꀰयाने जग बदलू शकते.</string>
+</resources>

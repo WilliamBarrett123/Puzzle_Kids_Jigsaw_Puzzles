@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: 88715930ce4a2ee40b62152b789e6fb8
+timeCreated: 1766919390
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  externalObjects: {}
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - IBM Plex Sans
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 4138c4d9243eb8e4fa3992a656e5ff24, type: 3}
+  - {fileID: 12800000, guid: 411ee08f42ab782459a71c558f56ebb5, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

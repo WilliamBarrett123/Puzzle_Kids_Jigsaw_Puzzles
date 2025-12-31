@@ -1,0 +1,592 @@
+<resources>
+  <string name="txt_MoreAppsBtn">更多应用</string>
+  <string name="txt_BackExit">再按退出</string>
+  <string name="txt_HoldFor3Sec">长按3秒</string>
+  <string name="txt_MOREAPPS">更多应用</string>
+  <string name="txt_forGrownUp">成人设置</string>
+  <string name="txt_txt_Inst">要访问，请输入数字</string>
+  <string name="Zero">零</string>
+  <string name="One">一</string>
+  <string name="Two">二</string>
+  <string name="Three">三</string>
+  <string name="Four">四</string>
+  <string name="Five">五</string>
+  <string name="Six">六</string>
+  <string name="Seven">七</string>
+  <string name="Eight">八</string>
+  <string name="Nine">九</string>
+  <string name="txt_Settng_Title">设置</string>
+  <string name="txt_rateUs">喜欢此游戏？</string>
+  <string name="txt_rateUsReview_microsoft">访问商店进行评论</string>
+  <!-- Please Visit Microsoft Store To Review -->
+  <string name="txt_rateUsReview_amazon">访问商店进行评论</string>
+  <!-- Please Visit Amazon Appstore To Review -->
+  <string name="txt_rateUsReview_ios">访问商店进行评论</string>
+  <!-- Please Visit App Store To Review -->
+  <string name="txt_rateUsReview_google">访问商店进行评论</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="txt_rateUsReview">访问商店进行评论</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="title_selectLanguage">选择语言</string>
+  <string name="txt_SELECTLANGUAGEPOPUP">选择语言</string>
+  <string name="txt_BGMusic">背景音乐</string>
+  <string name="txt_Sound">声音</string>
+  <string name="txt_GenerateJigsawReport">生成报告</string>
+  <string name="txt_ViewReportcard">查看成绩单</string>
+  <string name="txt_VisibleMode">可见模式</string>
+  <string name="txt_ShowMoreappBtn">从主菜单中隐藏“更多应用程序按钮”</string>
+  <string name="txt_Share">分享</string>
+  <string name="txt_WhyItsFree">我们的故事</string>
+  <string name="txt_JigsawReportCardTitle">成绩单</string>
+  <string name="txt_No">编号</string>
+  <string name="txt_Date-Time">日期/时间</string>
+  <string name="txt_NoReport">没有成绩单</string>
+  <string name="txt_VisibleModeSettingsTitle">可见模式设置</string>
+  <string name="txt_Play_now">立即游戏</string>
+  <string name="txt_collectsticker">收集贴纸</string>
+  <string name="txt_collectGift">收集你的礼物</string>
+  <string name="txt_pick_a_stamp">选择一个图章</string>
+  <string name="txt_stickershowcase_toys">玩具</string>
+  <string name="txt_stickershowcase_stickers">贴纸</string>
+  <string name="txt_stickershowcase_stamps">图章</string>
+  <string name="txt_delete_report">确定要删除所有成绩单数据吗?</string>
+  <string name="txt_yes">是</string>
+  <string name="txt_no">不</string>
+  <string name="txtOtherLanguages">其他语言</string>
+  <string name="txt_Report_a_Translation_error">报告翻译错误</string>
+  <string name="txt_send">发送</string>
+  <string name="txtReadyBundle">下载将很快开始。</string>
+  <string name="txtDownloadingBundle">下载语言包。</string>
+  <string name="txtDownloadBundleError">无法下载语言包。请稍后再试。</string>
+  <string name="txt_ConnectionError">连接错误</string>
+  <string name="txt_InstallNow">立即安装</string>
+  <string name="txt_PostSuccess">消息发布成功</string>
+  <!--Multi Kids User-->
+  <string name="txtChildProfiles">儿童个人资料</string>
+  <string name="txtBtnAdd">添加儿童</string>
+  <string name="txtAddHelp">添加个人资料可保存每个儿童的设置和报告。</string>
+  <!--Add multiple children plus save settings for each child and view customized reports for each child.-->
+  <string name="txtAddProfileName">儿童姓名</string>
+  <string name="txtEnterName">输入名字...</string>
+  <!-- EDIT: Child 1 -->
+  <string name="txtMaxLimit">最多20个名字</string>
+  <string name="txtEditProfile">编辑个人资料</string>
+  <string name="txtDeleteProfile">删除个人资料</string>
+  <string name="txtDeleteProfileConfirm">确定要删除###的个人资料吗?</string>
+  <string name="txtNo">不</string>
+  <string name="txtYes">是</string>
+  <string name="txtNameDuplication">此名字已经存在!</string>
+  <string name="txtUserChangeMsg">个人资料成功更改。</string>
+  <string name="txtShareWithParents">与父母、学校、日托所等分享</string>
+  <string name="txtBtnUpdate">更新</string>
+  <string name="txtNew">新</string>
+  <string name="txt_DownloadNow">立即下载</string>
+  <string name="text_showhint">学习时显示提示</string>
+  <string name="txtChangeLanguageHere_English">在此处更改偏好语言。</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">更换语言</string>
+  <string name="txtInitHelpChangeLangDesc">学习时可选###种语言以使用。</string>
+  <string name="txtInitHelpCustomSettingTitle">自定义设置</string>
+  <string name="txtInitHelpCustomSettingDesc">个性化设置有助于提供最好的学习体验。</string>
+  <!--We have other free kids' learning apps! They're all FREE, with no ads and no purchases.-->
+  <!--Initial Help - END-->
+  <string name="txt_connection_lost">连接丢失</string>
+  <string name="txt_connectionlost_detail">连网出现问题。请检查网络设置。</string>
+  <string name="txtNote">备注</string>
+  <string name="txtBtnOK">好</string>
+  <string name="txtSelectLanguage">选择语言</string>
+  <string name="txtSelectLanguageInfo">你想使用简体中文或英语学习吗?</string>
+  <string name="txtShowIntroAtStart">在开始时显示角色介绍</string>
+  <string name="txt_new_update_avaibale">下载更多题目</string>
+  <string name="txt_downloadfromsetting_detail">我们还有其他免费儿童学习应用!
+ 它们是免费的，没有广告和购买项目。</string>
+  <string name="txt_free">免费</string>
+  <string name="txtSettingsButton">设置</string>
+  <string ScaleFactor="1" name="txtInitHelpChangeLangMainTitle">先完成帮助教程</string>
+  <string ScaleFactor="1" name="txtloading">加载中...</string>
+  <string ScaleFactor="1" name="title_quitConfirm">退出游戏？</string>
+  <string ScaleFactor="1" name="msg_quitConfirm">确定要退出吗？</string>
+  <string ScaleFactor="1" name="txtBtnBack">返回</string>
+  <string ScaleFactor="1" name="txtBtnSelect">选择</string>
+  <string ScaleFactor="1" name="txtBtnDelete">删除</string>
+  <string ScaleFactor="1" name="txtBtnNavigate">导航</string>
+  <string ScaleFactor="1" name="txtBtnTab">TAB</string>
+  <string ScaleFactor="1" name="txtPressKeyToContinue">按任意键继续...</string>
+  <string name="txtResolutionError">屏幕分辨率小于此游戏的最低要求。</string>
+  <string ScaleFactor="1" name="txtSupportUsByReview">评价应用支持我们。</string>
+  <string ScaleFactor="1" name="txtRateUsBtn">给我们评分</string>
+  <string ScaleFactor="1" name="txtLaterBtn">稍后</string>
+  <string ScaleFactor="1" name="txtWatchInspirVideo">观看儿童应用背后的灵感!</string>
+  <string ScaleFactor="1" name="txtWhyFreeSmall">为何免费且无广告?</string>
+  <!-- T-Shirts Shop - START -->
+  <string ScaleFactor="1" name="txtWaysToSupportUs">支持我们的方式</string>
+  <string ScaleFactor="1" name="txtTshirtSizeHdr">儿童与家长的T恤尺码</string>
+  <string ScaleFactor="1" name="txtTshirtSizeDesc">奖励孩子T恤并支持我们。</string>
+  <!-- Reward your child with a t-shirt, and support us -->
+  <string ScaleFactor="1" name="txtTshirtSupportPopup">对我们最好的免费支持方式是与学校、朋友、社交媒体和新闻界(电视和报纸)分享我们的儿童游戏。</string>
+  <!-- The best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV &amp; newspapers). -->
+  <string ScaleFactor="1" name="txtVisitStoreDesc">访问商店获取更多T恤。</string>
+  <string ScaleFactor="1" name="txtVisitStoreBtn">访问商店</string>
+  <string ScaleFactor="1" name="txtShopBtn">商店</string>
+  <string ScaleFactor="1" name="txtShareCap">分享</string>
+  <!-- T-Shirts Shop - END -->
+  <!-- <string name="txtEarlyAccess" ScaleFactor="1" comment="This text informs user that they .">EARLY ACCESS</string> -->
+  <string ScaleFactor="1" name="txtNewGame">新游戏</string>
+  <string ScaleFactor="1" name="txtFollowUs">关注我们</string>
+  <string ScaleFactor="1" name="txtTearmAndCondition">*适用条款及条件..</string>
+  <!-- New Rate US Start -->
+  <!-- New Rate US Start -->
+  <string ScaleFactor="1" name="txtTellUs">告诉我们你对这个游戏的看法?</string>
+  <string ScaleFactor="1" name="txtHowIsGame">此游戏怎么样？</string>
+  <string ScaleFactor="1" name="txtVeryBad">很差</string>
+  <string ScaleFactor="1" name="txtVeryGood">很好</string>
+  <string ScaleFactor="1" name="txtReviewAndSupport">是，评价支持我们</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail">您介意在Play Store上评价一下这款应用吗?这将有助于其他家长了解这款应用程序。</string>
+  <string ScaleFactor="1" name="txtVisitGoogeStore">访问商店进行评论</string>
+  <string ScaleFactor="1" name="txtEnjoyGame">喜欢游戏？</string>
+  <string ScaleFactor="1" name="txtThanksForFeedBack">感谢反馈</string>
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_microsoft">您介意在Play Store上评价一下这款应用吗?这将有助于其他家长了解这款应用程序。</string>
+  <!-- EDIT: Do you mind reviewing the app in the Microsoft Store? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_amazon">您介意在Play Store上评价一下这款应用吗?这将有助于其他家长了解这款应用程序。</string>
+  <!-- EDIT: Do you mind reviewing the app in the Amazon Appstore? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_ios">您介意在Play Store上评价一下这款应用吗?这将有助于其他家长了解这款应用程序。</string>
+  <!-- EDIT: Do you mind reviewing the app in the App Store? &#13;&#10; This will help other parent learn about the app. -->
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtGiveAwayInsta">Instagram粉丝赠品*</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta_1">标记你的孩子使用应用，我们可能会在Instagram上转发它。</string>
+  <string name="txtContinue">继续</string>
+  <string name="txtinspirationbehind">儿童应用背后的灵感</string>
+  <!-- Download, print, and practice free worksheets for kids to make learning fun. -->
+  <!-- New Settings -->
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">主界面</string>
+  <string name="txt_menuoption_settings">设置</string>
+  <string name="txt_menuoption_shop">商店</string>
+  <string name="txt_menuoption_kidsapps">儿童应用</string>
+  <string name="txt_menuoption_parentapps">家长应用</string>
+  <string name="txt_menuoption_worksheets">作业单</string>
+  <string name="txt_messagefromdave">的来信</string>
+  <string name="txt_getfeaturedon">入选精华</string>
+  <string name="txt_tagus">添加@RVAppStudios标签并成为我们故事的一部分</string>
+  <!-- Tag @RVAppStudios and be a part of our stories -->
+  <string name="txt_founderof">(RVAppStudios的创始人)</string>
+  <string name="txt_takeaphoto-videoof">拍摄或录制儿童使用我们的app或领取证书的照片/视频。</string>
+  <string name="txt_sharetagusonInstagram">分享并在 Instagram 上标记我们 @RV AppStudios 以获得加精机会。</string>
+  <string name="txt_appsforkidsby">由RV AppStudios开发的儿童应用</string>
+  <string name="txt_appsforparentsby">由RV AppStudios开发的家长应用</string>
+  <string name="txt_worksheets">作业单</string>
+  <string name="txt_coloringpage">彩页</string>
+  <string name="txt_downloadmoreworksheet">从我们的Pinterest页面下载更多作业单</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txtOurStorySettings">我们的免费儿童应用游戏月下载量达到 14 万次，我们已经成为世界上最大的儿童教育应用开发商之一。"我们将继续完全免费地做这件事。"
+
+"为什么？"-当我为人父母时，我知道我会尽一切努力让我的女儿在成长过程中得到最好的教育和最好的机会。我相信许多父母都意识到，他们渴望给孩子提供比他们自己更多的机会或更好的教育。
+
+但并不是所有的父母都有时间或能力帮助他们的孩子完成家庭作业。尽管我非常希望我自己的女儿能得到最好的教育，但我觉得全世界数千万的孩子连接受基础教育或学习读写都得不到同样的机会，这是不公平的。
+
+我意识到，作为一名应用程序开发者，我有机会做些什么。-"不是为了赚钱"，而是让来自世界各地的孩子以有趣的方式尽早开始学习数数、拼写和数学等基本技能。
+
+为了实现这一点，我们需要确保孩子们的应用程序和游戏安全。所以我决定将从其他应用开发业务中获得的利润投入到"100%免费"的儿童应用中，即"没有广告"和"没有应用内购买"。-应从这些应用中受益的只有孩子们。</string>
+  <string name="txtWatchUsYouTube">在YouTube上观看我们</string>
+  <string name="txtRateApp">立即评分</string>
+  <!-- Check out our kids' rhymes and educational videos -->
+  <string name="txtContinueBtn">继续</string>
+  <!-- <string name="txtYT_Banner">Nursery Rhymes &amp; Kids Songs, Watch Us on YouTube!</string> -->
+  <string name="txt_DownloadNowCap">立即下载</string>
+  <string name="txt_Play_nowCap">立即游戏</string>
+  <string name="txt_ConnectionErrorMsg1">网络连接失败</string>
+  <!-- EDIT: No Internet Connection. -->
+  <string name="txt_ConnectionErrorMsg2">Unable To Connect, Please Try Again Later!</string>
+  <!-- EDIT: Remove - Unable To Connect and only Please Try Again Later. -->
+  <!-- NEW FOR PUZZLE KIDS  -->
+  <!--Mode Name-->
+  <string name="txt_DragPictures">拖动图片</string>
+  <string name="txt_ShapePuzzle">形状拼图</string>
+  <string name="txt_PictureMystery">神秘图片</string>
+  <string name="txt_JigsawPuzzle">益智拼图</string>
+  <!---->
+  <string name="txt_MagneticEffect">磁力效应连接图块</string>
+  <string name="txt_JigsawModeSettings">拼图模式设置</string>
+  <string name="txt_GenerateJigsawReport">生成报告</string>
+  <string name="txt_SelectfromPlayMode">选择游戏模式</string>
+  <string name="txt_Pieces">图块</string>
+  <string name="txt_PuzzleAssist">协助拼图</string>
+  <string name="txt_ShowImginBg">背景显示图片</string>
+  <string name="txt_ShowTimer">显示计时器</string>
+  <string name="txt_HideLines">隐藏线</string>
+  <string name="txt_SelectJigsawStyle">选择拼图样式</string>
+  <string name="txt_DearParents">亲爱的家长们，</string>
+  <string name="txt_MainContaintAssistMode">我们增加了一些新功能，相信您和您的孩子们会喜欢的！协助拼图并不是为孩子们完成拼图，而是教他们如何拼。最好的办法总是从最外面的图块开始，然后往里拼。激活协助拼图后，外面的图块将先出现，带给孩子们系统地完成拼图的亲身体验。不知不觉中，他们就已经可以自己完成更大的36块拼图了！</string>
+  <string name="txt_ThanksGiving">感谢跟我们一起学习，</string>
+  <string name="txt_SelectJigsawStyle">选择拼图样式</string>
+  <string name="txt_Picture">图片</string>
+  <string name="txt_Duration">时长</string>
+  <string name="txt_Play_now">立即游戏</string>
+  <string name="txt_no_of_puzzle_pieces">图块数</string>
+  <string name="txt_showimage">显示图片:</string>
+  <string name="txt_hidelines">隐藏线:</string>
+  <string name="txt_select_puzzle">选择拼图</string>
+  <string name="txt_for_moreOptions_Holdfor2Seconds">如需要更多选项，请长按2秒</string>
+  <string name="txt_help_report_share">你的孩子表现出色！与朋友们分享成绩。</string>
+  <string name="txtPhoto_Puzzle">带音频的</string>
+  <string name="txtWith_Audio">照片拼图</string>
+  <string name="txtPhotoWithAudio">带音频的照片拼图</string>
+  <string name="txt_download_limit_header">超过限制！</string>
+  <!--Download Limit Reached-->
+  <string name="txt_download_limit_detail">可播放已下载的类别，几分钟后再回来</string>
+  <!--Come back after-->
+  <!--Parents can download new photos by going to the settings screen-->
+  <string name="txtDownload_Photo_Bundle">下载照片包</string>
+  <string name="txtPack">拼图包 ###</string>
+  <string name="txtDownload_Puzzle_Pack">正在下载拼图包</string>
+  <string name="txt_mayTakeTime">正在下载照片。等待时可玩其他拼图。</string>
+  <string name="txt_play_other_mode">玩其他模式</string>
+  <string name="txt_Other_mayTakeTime">下载正在运行。</string>
+  <!--It seems like downloading is already running, please try after some time.-->
+  <string name="txt_download_complete">下载完成</string>
+  <string name="txt_download_detail">从主菜单访问新拼图。</string>
+  <!--Your new puzzles have been downloaded! Access them from the main menu.-->
+  <string name="txtMore_Picture">即将推出</string>
+  <!--More pictures are coming soon!-->
+  <string name="txt_downloadfromsetting_parent">家长可以访问设置屏幕下载新题目。</string>
+  <string ScaleFactor="1" name="txtChangePieces">更换图块</string>
+  <string name="txtFeedback">意见反馈</string>
+  <string name="txtPrintableSmall">小册子</string>
+  <string name="txtOurStorySettingsNew">我们的故事</string>
+  <string ScaleFactor="1" name="txt_gamename">儿童拼图：益智拼图</string>
+  <string ScaleFactor="1" name="txt_gamenameiOS">儿童拼图：益智拼图</string>
+  <!-- **************************** -->
+  <!-- NO NEED TO DO LOCALIZATION -->
+  <string name="txt_TitleLanguage">简体中文</string>
+  <string name="txtShareNow1">SUPPORT KIDS EDUCATION</string>
+  <string name="txtShareNow2">Please share and support kids education. Tell parents, teachers, schools and non-profits. Thank you!</string>
+  <string name="txtShareNow4">Support us in our goal of helping 1 billion kids!</string>
+  <string name="txtShareNow">Share Now</string>
+  <!-- <string name="txtEnglish_EN">English</string> -->
+  <!-- <string name="txtGerman_DE">Deutsch</string> -->
+  <!-- <string name="txtSpanish_ES">español</string> -->
+  <!-- <string name="txtFrench_FR">Français</string> -->
+  <!-- <string name="txtHindi_HI"> िहदी</string> -->
+  <!-- <string name="txtItalian_IT">Italiano</string> -->
+  <!-- <string name="txtJapanese_JA">日本語</string> -->
+  <!-- <string name="txtKorean_KO">한국어</string> -->
+  <!-- <string name="txtMarathi_MR">मराठी</string> -->
+  <!-- <string name="txtPanjabi_PA">ਪੰਜਾਬੀ</string> -->
+  <!-- <string name="txtPortuguese_PT">Português</string> -->
+  <!-- <string name="txtRussian_RU">русском</string> -->
+  <!-- <string name="txtTurkish_TR">Türkçe</string> -->
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think
+about where you want them to be in 10, 20 or 30
+years. What opportunities do you want them to have
+in life? A good education? A position from where they
+can make a positive difference for their families and
+community?</string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best
+opportunities we as parents and communities can
+give them. But not all parents have the time or ability
+to help their children with their homework. And most
+of us, as parents, can probably recognize the wish for
+our kids to receive a better education than we had.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to
+give my daughter the best education and the best
+opportunities as she grows up. But at the same time,
+I felt it was unfair that tens of millions of kids all over the
+world, would not get the same opportunity for even a basic
+education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps
+branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early
+start learning essential skills like counting, spelling,
+and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and
+having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’
+apps that lets children develop their creativity and test
+their intelligence with fun jigsaw puzzles, challenging
+memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming
+available in all corners of the world.
+That is our opportunity as app developers to reach
+and make a positive difference for children
+who do not have access to schools or books,
+but whose parents have a smartphone.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all
+corners of the world an educational advantage,
+but especially to teach those kids who otherwise
+don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills creates better opportunities for children everywhere!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a
+living doing what we love - developing gaming apps
+(for adults). Now we want to give back to children
+around the world by investing our company profits
+into creating some of the most popular apps for
+toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more
+rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or
+in-app promotions. That’s why we keep our kids’
+applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>No in-app</b>]]><![CDATA[<b>purchases.</b>]]> The only way we can make preschool
+learning apps available to all children, is by keeping it
+100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us
+how much their children have developed using our apps
+and playing our games, it shows us that our tiny
+contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back
+and make a difference. Especially that the children
+getting a head start through pre-school learning apps,
+becomes the future leaders of change in their
+communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 400 million people have downloaded
+our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently</b>]]><![CDATA[<b> that’s over 14 million downloads every month!</b>]]> More than
+two-thirds (14 million) of those downloads come from
+parents wanting to help their kids begin learning from
+an early age, effectively reducing the risk of falling
+behind as they start in school. It’s these millions of
+children around the world getting a chance for a better
+future that fuels our passion to continue!</string>
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 14 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txt_messagefromdave1">Dave</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txt_Ant">Ant</string>
+  <string name="txt_Bat">Bat</string>
+  <string name="txt_Bee">Bee</string>
+  <string name="txt_Bear">Bear</string>
+  <string name="txt_Bird">Bird</string>
+  <string name="txt_Buffalo">Buffalo</string>
+  <string name="txt_Bug">Bug</string>
+  <string name="txt_Butterfly">Butterfly</string>
+  <string name="txt_Camel">Camel</string>
+  <string name="txt_Cat">Cat</string>
+  <string name="txt_Caterpillar">Caterpillar</string>
+  <string name="txt_Chameleon">Chameleon</string>
+  <string name="txt_Cheetah">Cheetah</string>
+  <string name="txt_Chimpanzee">Chimpanzee</string>
+  <string name="txt_Cockroach">Cockroach</string>
+  <string name="txt_Cow">Cow</string>
+  <string name="txt_Crab">Crab</string>
+  <string name="txt_Crocodile">Crocodile</string>
+  <string name="txt_Crow">Crow</string>
+  <string name="txt_Deer">Deer</string>
+  <string name="txt_Dinosaur">Dinosaur</string>
+  <string name="txt_Dog">Dog</string>
+  <string name="txt_Dolphin">Dolphin</string>
+  <string name="txt_Donkey">Donkey</string>
+  <string name="txt_Duck">Duck</string>
+  <string name="txt_Eagle">Eagle</string>
+  <string name="txt_Elephant">Elephant</string>
+  <string name="txt_Fish">Fish</string>
+  <string name="txt_Fox">Fox</string>
+  <string name="txt_Frog">Frog</string>
+  <string name="txt_Giraffe">Giraffe</string>
+  <string name="txt_Goat">Goat</string>
+  <string name="txt_Goldfish">Goldfish</string>
+  <string name="txt_Gorilla">Gorilla</string>
+  <string name="txt_Grasshopper">Grasshopper</string>
+  <string name="txt_Hamster">Hamster</string>
+  <string name="txt_Hedgehog">Hedgehog</string>
+  <string name="txt_Chicken">Chicken</string>
+  <string name="txt_Hippopotamus">Hippopotamus</string>
+  <string name="txt_Horse">Horse</string>
+  <string name="txt_Kangaroo">Kangaroo</string>
+  <string name="txt_Koala">Koala</string>
+  <string name="txt_Lemur">Lemur</string>
+  <string name="txt_Lion">Lion</string>
+  <string name="txt_Mosquito">Mosquito</string>
+  <string name="txt_Octopus">Octopus</string>
+  <string name="txt_Ostrich">Ostrich</string>
+  <string name="txt_Owl">Owl</string>
+  <string name="txt_Oyster">Oyster</string>
+  <string name="txt_Panda">Panda</string>
+  <string name="txt_Parrot">Parrot</string>
+  <string name="txt_Peacock">Peacock</string>
+  <string name="txt_Penguin">Penguin</string>
+  <string name="txt_Pig">Pig</string>
+  <string name="txt_Rabbit">Rabbit</string>
+  <string name="txt_Sheep">Sheep</string>
+  <string name="txt_Squirrel">Squirrel</string>
+  <string name="txt_Tiger">Tiger</string>
+  <string name="txt_Turtle">Turtle</string>
+  <string name="txt_Zebra">Zebra</string>
+  <string name="txt_LearnWith">Also Learn with Hindi</string>
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">我们的故事</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">我们的故事</string>
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">为何反馈很重要？</string>
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">我们如何保持儿童应用免费？</string>
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">我们的影响力- 3亿多次下载意义重大</string>
+  <string name="txtShareSpreadStory" ScaleFactor="1">Share Our Story, Help 
+Spread The Word!</string>
+  <!--  -->
+  <string name="txt_SelectDifficulty" ScaleFactor="1">选择难度:</string>
+  <string name="txt_Easy" ScaleFactor="1">简单</string>
+  <string name="txt_Medium" ScaleFactor="1">中等的</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">KIDS</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios 现在在 YouTube 上</string>
+  <string name="txt_textrhymesYT">教育视频和童谣</string>
+  <!-- YouTube NEW - END -->
+  <string name="txt_Cartoons" ScaleFactor="1">卡通</string>
+  <string name="txt_Animals" ScaleFactor="1">动物</string>
+  <string name="txt_Princess" ScaleFactor="1">公主</string>
+  <string name="txt_Mermaid" ScaleFactor="1">美人鱼</string>
+  <string name="txt_Funny" ScaleFactor="1">有趣的</string>
+  <string name="txt_Play" ScaleFactor="1">玩</string>
+  <string name="txt_Underwater" ScaleFactor="1">水下</string>
+  <string name="txt_Fruits" ScaleFactor="1">水果</string>
+  <string name="txt_Food" ScaleFactor="1">食物</string>
+  <string name="txt_Nature" ScaleFactor="1">自然</string>
+  <string name="txt_Transportation" ScaleFactor="1">运输</string>
+  <string name="txt_Birds" ScaleFactor="1">鸟类</string>
+  <string name="txt_Delicious" ScaleFactor="1">美味的</string>
+  <string name="txt_Mixed" ScaleFactor="1">混合</string>
+  <string name="Kids_Games" ScaleFactor="1">Kids Games: For Toddlers 3-5</string>
+  <string name="txt_wait">请稍候</string>
+  <string name="txt_langdownloaded">下载完成</string>
+  <string name="txtInternetIssue">连接网络出现问题。</string>
+  <string name="title_IndianLanguages">INDIAN LANGUAGES</string>
+  <string name="title_OtherLanguages">其他语言</string>
+  <string name="txt_ContinueIn">继续使用###</string>
+  <string name="txt_OurKidsGames">我们的游戏</string>
+  <string name="txt_SuggestedLanguages">建议的语言</string>
+  <string name="txt_VisitOurChannel">访问我们的频道</string>
+  <string name="txt_followusandshare">关注我们并分享我们</string>
+  <string name="txt_ShowOurStoryBtn">从主菜单中隐藏“我们的故事按钮”</string>
+  <string name="txt_ShowShopBtn">从主菜单中隐藏“商店按钮”</string>
+  <string name="txtShopTitleWithWorkbook" ScaleFactor="1">衬衫 &amp; 儿童教育书籍</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">幼儿 T 恤</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">儿童教育书籍</string>
+  <string name="txtShopTitleWithWorkbook2" ScaleFactor="1">LUCAS &amp; FRIENDS 衬衫 &amp; 教育书籍</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">第一的 LUCAS &amp; FRIENDS 书</string>
+  <string name="txt_EnglishWord">English</string>
+  <string name="txt_OurImpact">我們的影響</string>
+  <string name="txt_OurImpactDesc">RV AppStudios 每月通過我們的免費兒童應用程序教育超過 &lt;color=#EB0000&gt;14,000,000&lt;/color&gt; 名兒童。</string>
+  <string name="txt_KidsApp">兒童應用程序</string>
+  <string name="txt_Countries">國家</string>
+  <string name="txt_NoOfKidsUseApp">175,000,000 名兒童將使用我們的應用程序</string>
+  <string name="txt_Hello">你好</string>
+  <string name="txt_SettingDesc">You can customize game settings</string>
+  <string name="txt_RvAppStudios">RV AppStudios</string>
+  <string name="txt_LucasAndFriends"><![CDATA[Lucas & Friends]]></string>
+  <string name="txt_ShopDesc2">每週增加新的 T 卹設計！</string>
+  <string name="txt_LucasAndFriendsShopTitle"><![CDATA[LUCAS & FRIENDS T-SHIRTS]]></string>
+  <string name="txt_AllGamesAreFree">(所有游戏都是免费的，没有广告)</string>
+  <string name="txt_TranslationFeedback">翻译反馈</string>
+  <string name="txt_TranslationFeedbackInfo">报告翻译错误 但请勿透露敏感信息。</string>
+  <string name="txt_HideButtons">隐藏按钮</string>
+  <string name="txt_HideButtonsFromMenu">从主菜单中隐藏按钮</string>
+  <string name="txt_SelectParentGate">选择选项以解锁设置</string>
+  <string name="txt_VisibleMDstng">选择要显示的模式</string>
+  <string name="txt_rateThanks">感谢您的爱与支持。我们也爱你！</string>
+  <string name="txt_rateFeedback">谢谢，我们很想听听您的想法。请给我们反馈。</string>
+  <string name="txt_rateLetUsKnow">告诉我们您的孩子是否喜爱我们的应用。</string>
+  <string name="txt_rateHappySad">您对本应用程序满意吗？</string>
+  <string name="txt_rateHappy">满意</string>
+  <string name="txt_rateSad">悲伤</string>
+  <string name="txtRateDesc1">您介意在Play Store上评价一下这款应用吗?这将有助于其他家长了解这款应用程序。</string>
+  <string name="txtVeryBadCap">很差</string>
+  <string name="txtGoodCap">很好</string>
+  <string name="txtRateAppBtn">给我们评分</string>
+  <string name="txtRateHdr">给我们评分</string>
+  <string name="FindOurApp" ScaleFactor="1">搜索RV Appstudios以找到我们的应用程序</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios 在YouTube上播放</string>
+  <string name="english_name">英语</string>
+  <string name="UseOurApps">孩子们每个月都在使用我们的教育应用程序。</string>
+  <string name="Sendfeedback" ScaleFactor="1">发送反馈</string>
+  <string name="txt_Transport">运输</string>
+  <string name="txt_birds">鸟类</string>
+  <string name="txt_Toys">玩具</string>
+  <string name="txt_Dessert">甜点</string>
+  <string name="Lucas_Room" ScaleFactor="1">卢卡斯 房间</string>
+  <string name="GiphyStickers" ScaleFactor="1">动画 GIF 和贴纸现已推出！</string>
+  <string name="GiphyTenor" ScaleFactor="1">在 GIF 键盘中搜索 @RVAppStudios</string>
+  <string name="Intro_Text" ScaleFactor="1">访问 RVAppStudios.com 了解最新消息！</string>
+  <string name="Unicorn" ScaleFactor="1">独角兽</string>
+  <string name="About_Us">关于我们</string>
+  <string name="txt_FunPuzzle">趣味拼图</string>
+  <string name="txt_ModeinReport">模式</string>
+  <string name="LucasFriendPuzzle">朋友们</string>
+  <string name="Character_Puzzle">最好的朋友</string>
+  <string name="Message_Parents">给家长的留言</string>
+  <string name="For_Parents">致家长</string>
+  <string name="Impact_together">我们可以共同创造影响</string>
+  <string name="MessageForAdult1">我们每个人都有独特的才能。 我制作应用程序。 您可能是一位出色的老师、医生、艺术家等。就像我免费分享我所爱的东西一样，我希望我能激励您分享您的技能。 帮助别人会让你感觉良好并激励他人。 考虑一下我们可以共同产生的影响！ Lucas &amp; Friends 旨在激发人们的善良。 请支持我们，以您自己的方式回馈他人。
+</string>
+  <string name="OurImpactKids1">名儿童使用过我们的应用程序</string>
+  <string name="OurImpactKids">10亿</string>
+  <string name="we_Inspire">我们希望激发人性中的善</string>
+  <string comment="No need to translate texts which are in []" name="we_Inspire_msg"> Lucas &amp; Friends 从开发无广告及内购的免费儿童教育APP开始。我们致力于为世人做善事，回馈社会并产生影响。已有超过 &lt;color=#ff0018&gt;&lt;size=45&gt;10亿&lt;/size&gt;&lt;/color&gt;  百万名儿童通过我们的教育应用学习。 &lt;color=#FF6400&gt;我们从未想过有一天会建立儿童品牌并销售玩具！&lt;/color&gt;</string>
+  <string name="we_Inspire_msg1">感谢您对我们的激励和支持。</string>
+  <string name="txtLanguages">语言</string>
+  <string name="Books_Tshirts">图书 &amp; T恤</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends：让学习变得有趣且方便的使命！免费教育应用程序，无广告，永不收取任何费用 – 只为带给孩子们纯粹、快乐的学习体验。</string>
+  <string name="txtdontshow">不再显示</string>
+  <string name="txt_downloading">下载</string>
+  <string name="txt_download_photo_video">下载照片</string>
+  <string name="text_generate_report">生成报告</string>
+  <string name="text_view_report_card">查看成绩单</string>
+  <string name="txt_report_card">成绩单</string>
+  <string name="Slide_Puzzle">滑动与匹配</string>
+  <string name="Storage_low">没有足够的存储空间</string>
+  <string name="RateUsNew">你喜欢我们的游戏吗？您的评论有助于向其他家长传播我们的使命和免费应用程序。</string>
+  <string name="txtUserChangeMsg1">孩子的个人资料已成功更改。</string>
+  <string name="Apparel_Accessories">服装和配饰</string>
+  <string name="best_Seller">畅销商品</string>
+  <string name="txtBrandTrust">值得信赖的品牌</string>
+  <string name="txtMission">值得您赞赏的使命</string>
+  <string name="help_us">帮帮我们</string>
+  <string name="movement_heading">Lucas &amp; Friends – 加入我们的行动</string>
+  <string name="movement_title_1">启发父母，赋能孩子，共同打造永恒的品牌</string>
+  <string name="movement_descri_1">我们从未打算创建一个品牌——我们只是想为全世界的孩子们制作免费的高质量学习应用。没有广告，没有付费墙，只有善意、创意与爱。起初只是一个小小的分享行动，如今已成长为一个覆盖192个国家、惠及十多亿儿童的全球性运动。</string>
+  <string name="movement_title_2">源于善意的行动</string>
+  <string name="movement_descri_2">Lucas &amp; Friends 源自一群父母的热情，他们相信学习应该充满快乐，并且让每个孩子都能轻松获得。这个行动的力量不仅来自我们的应用或玩具，更来自那些与我们一起分享、教导并共同成长的家庭。我们携手打造了一个以善意为动力，而非商业利益驱动的品牌。</string>
+  <string name="movement_title_3">我们的使命</string>
+  <string name="movement_descri_3">让所有孩子永远都能免费学习。我们创造的每一件玩具、每一本书、每一个故事，都在推动这一使命。我们正在打造“永远的孩子品牌”——一个能启发父母、让孩子欢笑、并通过每一件产品回馈社会的品牌。</string>
+  <string name="movement_title_4">你可以这样帮助</string>
+  <string name="movement_descri_4_1">请你所在的商店上架 Lucas &amp; Friends 玩具</string>
+  <string name="movement_descri_4_2">告诉你喜爱的流媒体平台，希望看到 Lucas &amp; Friends 的节目</string>
+  <string name="movement_descri_4_3">在社交媒体上分享我们的使命，并关注 @rvappstudios</string>
+  <string name="movement_descri_4_4">购买 Lucas &amp; Friends 玩具或书籍——每一次购买都帮助孩子们免费学习</string>
+  <string name="movement_title_5">让“给予”成为新的时尚</string>
+  <string name="movement_descri_5">我们相信，真正的成功源于行善。Lucas &amp; Friends 就是最好的证明——慷慨能点燃一场全球性的善意运动。加入我们，共同创造一个让每个孩子都能在爱、欢笑和想象中学习的未来。</string>
+  <string name="movement_title_6">成为这段故事的一部分</string>
+  <string name="movement_descri_6">Lucas &amp; Friends 不只是一个儿童品牌——它是由父母、老师和梦想家组成的社区，共同建设更光明的明天。当你支持我们时，你也成为这段将激励无数世代的故事的一员。让我们携手，共同创造一个“给予”是最美成长方式的世界。</string>
+  <string name="onboarding1_1">10亿儿童。192个国家。17款应用。</string>
+  <string name="onboarding1_2">最初，我们只是想帮助1000个孩子，如今，这个小小的梦想已经发展成为一场惠及超过10亿人的运动。</string>
+  <string name="onboarding1_3">每月有超过3000万儿童通过Lucas &amp; Friends学习，而且完全无广告。</string>
+  <string name="onboarding1_4">我们携手共建全球最受喜爱的学习品牌。</string>
+  <string name="onboarding2_1">一段用爱打造、以善意驱动的故事</string>
+  <string name="onboarding2_2">我们从没打算创办公司，只是想做点回馈社会的事。 一个小小的善举，演变成了美丽的旅程。 家长们分享了我们的应用，老师们加入进来，孩子们从小镇到大城市都开始学习。</string>
+  <string name="onboarding2_3">Lucas &amp; Friends 的成长，源自人们对善意的信念。</string>
+  <string name="onboarding3_1">感谢每一位家长</string>
+  <string name="onboarding3_2">你们是这段非凡旅程的一部分——一个不靠广告、不为利润，而因爱与分享而存在的运动。</string>
+  <string name="onboarding3_3">每当你分享我们的应用、告诉朋友、或购买 Lucas &amp; Friends 玩具时，你都在帮助世界各地的孩子免费学习。</string>
+  <string name="onboarding3_4">我们一起打造一个永恒的品牌，证明善意真的能改变世界。</string>
+</resources>

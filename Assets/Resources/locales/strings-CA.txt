@@ -1,0 +1,599 @@
+<resources>
+  <!-- Puzzle Kids -->
+  <string name="txt_MoreAppsBtn">MÉS APPS</string>
+  <string name="txt_BackExit">Prem un altre cop per sortir</string>
+  <string name="txt_HoldFor3Sec">Prem 3 segons</string>
+  <string name="txt_MOREAPPS">MÉS APPS</string>
+  <string name="txt_forGrownUp">PER ALS GRANS</string>
+  <string name="txt_txt_Inst">Introdueix els números per accedir</string>
+  <string name="Zero">Zero</string>
+  <string name="One">Un</string>
+  <string name="Two">Dos</string>
+  <string name="Three">Tres</string>
+  <string name="Four">Quatre</string>
+  <string name="Five">Cinc</string>
+  <string name="Six">Sis</string>
+  <string name="Seven">Set</string>
+  <string name="Eight">Vuit</string>
+  <string name="Nine">Nou</string>
+  <string name="txt_Settng_Title">AJUSTAMENTS</string>
+  <string name="txt_rateUs">T'agrada el joc?</string>
+  <string name="txt_rateUsReview_microsoft">Valora'l a la botiga</string>
+  <!-- Please Visit Microsoft Store To Review -->
+  <string name="txt_rateUsReview_amazon">Valora'l a la botiga</string>
+  <!-- Please Visit Amazon Appstore To Review -->
+  <string name="txt_rateUsReview_ios">Valora'l a la botiga</string>
+  <!-- Please Visit App Store To Review -->
+  <string name="txt_rateUsReview_google">Valora'l a la botiga</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="txt_rateUsReview">Valora'l a la botiga</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="title_selectLanguage">Selecció d'idioma</string>
+  <string name="txt_SELECTLANGUAGEPOPUP">SELECCIÓ D'IDIOMA</string>
+  <string name="txt_BGMusic">Música de fons</string>
+  <string name="txt_Sound">So</string>
+  <string name="txt_GenerateJigsawReport">Genera informe</string>
+  <string name="txt_ViewReportcard">Mostra l'informe</string>
+  <string name="txt_VisibleMode">Mode visible</string>
+  <string name="txt_ShowMoreappBtn">Amaga el "botó Més aplicacions" del menú principal</string>
+  <string name="txt_Share">Comparteix</string>
+  <string name="txt_WhyItsFree">D'ON VENIM</string>
+  <string name="txt_JigsawReportCardTitle">INFORME</string>
+  <string name="txt_No">Núm.</string>
+  <string name="txt_Date-Time">Dia/hora</string>
+  <string name="txt_NoReport">Cap informe</string>
+  <string name="txt_VisibleModeSettingsTitle">Ajustaments de mode visible</string>
+  <string name="txt_Play_now">Jugar</string>
+  <string name="txt_collectsticker">AGAFA UN ADHESIU</string>
+  <string name="txt_collectGift">AGAFA EL TEU REGAL</string>
+  <string name="txt_pick_a_stamp">ESCULL UN SEGELL</string>
+  <string name="txt_stickershowcase_toys">JOGUINES</string>
+  <string name="txt_stickershowcase_stickers">ADHESIUS</string>
+  <string name="txt_stickershowcase_stamps">SEGELLS</string>
+  <string name="txt_delete_report">Vols esborrar totes les dades de l'informe?</string>
+  <string name="txt_yes">SÍ</string>
+  <string name="txt_no">NO</string>
+  <string name="txtOtherLanguages">Altres idiomes</string>
+  <string name="txt_Report_a_Translation_error">Informa d'error de traducció</string>
+  <string name="txt_send">ENVÍA</string>
+  <string name="txtReadyBundle">La descàrrega començar ben aviat.</string>
+  <string name="txtDownloadingBundle">Descarregant paquet d'idioma</string>
+  <string name="txtDownloadBundleError">No és possible descarregar el paquet d'idioma. Prova-ho més tard.</string>
+  <string name="txt_ConnectionError">Error de connexió</string>
+  <string name="txt_InstallNow">Instal·la ara</string>
+  <string name="txt_PostSuccess">Missatge publicat correctament</string>
+  <!--Multi Kids User-->
+  <string name="txtChildProfiles">Perfil infant</string>
+  <string name="txtBtnAdd">AFEGEIX INFANT</string>
+  <string name="txtAddHelp">Afegeix perfils per desar els ajustaments i informes de tota la mainada.</string>
+  <!--Add multiple children plus save settings for each child and view customized reports for each child.-->
+  <string name="txtAddProfileName">Nom de l'infant</string>
+  <string name="txtEnterName">Introdueix el nom...</string>
+  <string name="txtMaxLimit">20 noms màxim</string>
+  <string name="txtEditProfile">Edita el perfil</string>
+  <string name="txtDeleteProfile">Esborra el perfil</string>
+  <string name="txtDeleteProfileConfirm">###: vols esborrar aquest perfil?</string>
+  <string name="txtNo">NO</string>
+  <string name="txtYes">SÍ</string>
+  <string name="txtNameDuplication">Aquest nom ja existeix!</string>
+  <string name="txtUserChangeMsg">Perfil canviat correctament.</string>
+  <string name="txtShareWithParents">Comparteix amb les famílies, l'escola, la llar d'infants i més</string>
+  <string name="txtBtnUpdate">Actualitza</string>
+  <string name="txtNew">Nou</string>
+  <string name="txt_DownloadNow">Descarrega ara</string>
+  <string name="text_showhint">Mostra ajuda quan s'aprèn</string>
+  <string name="txtChangeLanguageHere_English">Canvia l'idioma escollit aquí.</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">Canvia l'idioma</string>
+  <string name="txtInitHelpChangeLangDesc">Pots escollir aprendre en ### idiomes diferents.</string>
+  <string name="txtInitHelpCustomSettingTitle">Personalització dels ajustaments</string>
+  <string name="txtInitHelpCustomSettingDesc">Personalitza els teus ajustaments per obtenir la millor experiència d'aprenentatge possible.</string>
+  <!--We have other free kids' learning apps! They're all FREE, with no ads and no purchases.-->
+  <!--Initial Help - END-->
+  <string name="txt_connection_lost">S'ha perdut la connexió.</string>
+  <string name="txt_connectionlost_detail">Problema en connectar a internet. Comprova els ajustaments de xarxa.</string>
+  <string name="txtNote">Nota</string>
+  <string name="txtBtnOK">ACCEPTA</string>
+  <string name="txtSelectLanguage">SELECCIÓ D'IDIOMA</string>
+  <string name="txtSelectLanguageInfo">Vols aprendre en català o en anglès?</string>
+  <string name="txtShowIntroAtStart">Mostra la introducció del personatge en començar</string>
+  <string name="txt_new_update_avaibale">Descarregant trencaclosques addicionals</string>
+  <string name="txt_downloadfromsetting_detail">Tenim altres apps gratuïtes perquè la mainada aprengui coses! Són GRATIS, sense anuncis ni compres integrades.</string>
+  <string name="txt_free">GRATIS</string>
+  <string name="txtSettingsButton">AJUSTAMENTS</string>
+  <string ScaleFactor="1" name="txtInitHelpChangeLangMainTitle">Acaba primer el tutorial</string>
+  <string ScaleFactor="1" name="txtloading">Carregant...</string>
+  <string ScaleFactor="1" name="title_quitConfirm">SORTIR DEL JOC?</string>
+  <string ScaleFactor="1" name="msg_quitConfirm">Vols sortir?</string>
+  <string ScaleFactor="1" name="txtBtnBack">ENRERE</string>
+  <string ScaleFactor="1" name="txtBtnSelect">SELECCIONA</string>
+  <string ScaleFactor="1" name="txtBtnDelete">ESBORRA</string>
+  <string ScaleFactor="1" name="txtBtnNavigate">NAVEGA</string>
+  <string ScaleFactor="1" name="txtBtnTab">TAB</string>
+  <string ScaleFactor="1" name="txtPressKeyToContinue">Prem qualsevol botó per continuar...</string>
+  <string name="txtResolutionError">La resolució de la pantalla és menor que la dels requeriments mínims d'aquest joc.</string>
+  <string ScaleFactor="1" name="txtSupportUsByReview">Dona'ns suport i valora l'app.</string>
+  <string ScaleFactor="1" name="txtRateUsBtn">Valora'ns</string>
+  <string ScaleFactor="1" name="txtLaterBtn">Més endavant</string>
+  <string ScaleFactor="1" name="txtWatchInspirVideo">La inspiració de l'app!</string>
+  <string ScaleFactor="1" name="txtWhyFreeSmall">PER QUÈ GRATIS I SENSE ANUNCIS?</string>
+  <!-- EDIT: make it small -->
+  <!-- EDIT: make it uppercase -->
+  <!-- T-Shirts Shop - START -->
+  <string ScaleFactor="1" name="txtWaysToSupportUs">Com donar-nos suport</string>
+  <string ScaleFactor="1" name="txtTshirtSizeHdr">Samarretes per a grans i petits</string>
+  <string ScaleFactor="1" name="txtTshirtSizeDesc">Regala una samarreta als teus petits i dona'ns suport.</string>
+  <!-- Reward your child with a t-shirt, and support us -->
+  <string ScaleFactor="1" name="txtTshirtSupportPopup">La millor manera de donar-nos suport sense haver-te de rascar la butxaca és compartir els nostres jocs infantils amb l'escola, els amics, a les xarxes socials i als mitjans (TV i diaris).</string>
+  <!-- The best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV &amp; newspapers). -->
+  <string ScaleFactor="1" name="txtVisitStoreDesc">Ves la botiga per veure més samarretes.</string>
+  <string ScaleFactor="1" name="txtVisitStoreBtn">Botiga</string>
+  <string ScaleFactor="1" name="txtShopBtn">BOTIGA</string>
+  <string ScaleFactor="1" name="txtShareCap">COMPARTEIX</string>
+  <!-- T-Shirts Shop - END -->
+  <!-- <string name="txtEarlyAccess" ScaleFactor="1" comment="This text informs user that they .">EARLY ACCESS</string> -->
+  <string ScaleFactor="1" name="txtNewGame">NOVA PARTIDA</string>
+  <string ScaleFactor="1" name="txtFollowUs">Segueix-nos</string>
+  <string ScaleFactor="1" name="txtTearmAndCondition">*S'apliquen termes i condicions.</string>
+  <!-- New Rate US Start -->
+  <!-- New Rate US Start -->
+  <string ScaleFactor="1" name="txtTellUs">Què n'opines del joc?</string>
+  <string ScaleFactor="1" name="txtHowIsGame">Com és el joc?</string>
+  <string ScaleFactor="1" name="txtVeryBad">Molt dolent</string>
+  <string ScaleFactor="1" name="txtVeryGood">Molt bo</string>
+  <string ScaleFactor="1" name="txtReviewAndSupport">Sí, volara i ajuda'ns</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail">Et faries res deixar una valoració de l'app a Play Store? Així ajudes a informar les famílies quant a l'app.</string>
+  <string ScaleFactor="1" name="txtVisitGoogeStore">Valora'l a la botiga</string>
+  <string ScaleFactor="1" name="txtEnjoyGame">T'agrada el joc?</string>
+  <string ScaleFactor="1" name="txtThanksForFeedBack">Gràcies pels comentaris</string>
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_microsoft">Et faries res deixar una valoració de l'app a Microsoft Store? Així ajudes a informar les famílies quant a l'app.</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_amazon">Et faries res deixar una valoració de l'app a Amazon Appstore? Així ajudes a informar les famílies quant a l'app.</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_ios">Et faries res deixar una valoració de l'app a App Store? Així ajudes a informar les famílies quant a l'app.</string>
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtGiveAwayInsta">Obsequi per als seguidors d'Instagram*</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta_1">Etiqueta la teva mainada amb l'app per republicar-ho a Instagram.</string>
+  <string name="txtContinue">Continuar</string>
+  <string name="txtinspirationbehind">Què ha inspirat aquestes apps per a la canalla</string>
+  <!-- Download, print, and practice free worksheets for kids to make learning fun. -->
+  <!-- New Settings -->
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">Inici</string>
+  <string name="txt_menuoption_settings">Ajustaments</string>
+  <string name="txt_menuoption_shop">Botiga</string>
+  <string name="txt_menuoption_kidsapps">Apps per als petits</string>
+  <string name="txt_menuoption_parentapps">Apps per als grans</string>
+  <string name="txt_menuoption_worksheets">Fulls d'exercicis</string>
+  <string name="txt_messagefromdave">QUELCOM A DIR</string>
+  <string name="txt_getfeaturedon">APAREIX A INSTAGRAM</string>
+  <string name="txt_tagus">Etiqueta @RVAppStudios i apareix a les nostres stories</string>
+  <!-- Tag @RVAppStudios and be a part of our stories -->
+  <string name="txt_founderof">(Fundadora de RV AppStudios)</string>
+  <string name="txt_takeaphoto-videoof">Fes una foto o un vídeo de la teva mainada fent servir l'app o rebent el certificat.</string>
+  <string name="txt_sharetagusonInstagram">Etiqueta i comparteix el nostre perfil a Instagram @RVAppStudios i podràs aparèixer al nostre perfil.</string>
+  <string name="txt_appsforkidsby">Apps de RV AppStudios per a petits</string>
+  <string name="txt_appsforparentsby">Apps de RV AppStudios per a grans</string>
+  <string name="txt_worksheets">FULLS D'EXERCICIS</string>
+  <string name="txt_coloringpage">PÀGINA PER ACOLORIR</string>
+  <string name="txt_downloadmoreworksheet">Descarrega més fulls d'exercicis del nostre Pinterest</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txtOurStorySettings">Amb 14 milions de descàrregues mensuals dels jocs inclosos a les nostres apps infantils, hem esdevingut un dels principals desenvolupadors d'apps educatives per a infants. "I seguirem essent-ho sempre GRATIS."
+
+   "Per què?" -En ser pare, sabia que faria tot el possible per garantir a la meva filla la millor educació i les millors oportunitats. Molts pares som conscients del desig de donar als nostres fills més oportunitats i una millor educació que la rebuda.
+
+   Però no totes les famílies tenen el temps o la capacitat d'ajudar la mainda amb els deures. I com volia el millor per a la meva filla, veia que era injust que desenes de milions de nens de tot el món no tinguessin les mateixes oportunitats ni tan sols per rebre l'educació bàsica i aprendre a llegir i escriure.
+
+   Essent desenvolupador d'aplicacions em vaig adonar que tenia l'oportunitat de fer alguna cosa al respecte."Sense ànim de lucre" però amb ganes de treballar perquè tots els nens del món aprenguin habilitats bàsiques de ben menuts com comptar, l'ortografia i les matemàtiques d'una manera divertida.
+
+   Així que vaig llançar la línia d'aplicacions educatives infantils de "RV AppStudios" amb el propòsit d'oferir apps GRATUÏTES que ajudin a la mainada a desenvolupar la seva creativitat, la memòria i el pensament lògic de manera lúdica.
+
+   Per aconseguir-ho, calia que les apps i jocs fossin segurs per als petits. Així que vaig decidir invertir els beneficis generats per les nostres altres apps per fer-ne d'infantils "100 % GRATIS", "SENSE ANUNCIS" i "SENSE compres integrades". Els únics beneficiaris d'aquestes apps serien la mainada.
+
+   Volem veure com els menuts comencen a fer servir aplicacions educatives preescolars. D'aquesta manera, podran liderar el canvi del seu entorn. Nosaltres mateixos financem aquesta passió per fer-la realitat!</string>
+  <string name="txtPrintableSmall">Imprimibles</string>
+  <string name="txtWatchUsYouTube">Mira'ns a YouTube</string>
+  <string name="txtOurStorySettingsNew">La nostra història</string>
+  <string name="txtRateApp">Valora ara</string>
+  <!-- Rate App -->
+  <!-- Check out our kids' rhymes and educational videos -->
+  <string name="txtContinueBtn">Continuar</string>
+  <string name="txt_DownloadNowCap">DESCARREGA ARA</string>
+  <string name="txt_Play_nowCap">REPRODUEIX</string>
+  <string name="txt_ConnectionErrorMsg1">Error de connexió a internet</string>
+  <string name="txt_ConnectionErrorMsg2">Prova-ho més tard.</string>
+  <!-- NEW FOR PUZZLE KIDS  -->
+  <!--Mode Name-->
+  <string name="txt_DragPictures">Imatges arrossegades</string>
+  <string name="txt_ShapePuzzle">Trencaformes</string>
+  <string name="txt_PictureMystery">Imatge misteriosa</string>
+  <string name="txt_JigsawPuzzle">Trencaclosques</string>
+  <!---->
+  <string name="txt_MagneticEffect">Efecte magnètic per unir les peces</string>
+  <string name="txt_JigsawModeSettings">Ajustaments mode trencaclosques</string>
+  <string name="txt_GenerateJigsawReport">Genera informe</string>
+  <string name="txt_SelectfromPlayMode">Selecciona al mode de joc</string>
+  <string name="txt_Pieces">Peces</string>
+  <string name="txt_PuzzleAssist">Assistent de trencaclosques</string>
+  <string name="txt_ShowImginBg">Mostra la imatge al fons</string>
+  <string name="txt_ShowTimer">Mostra el temps</string>
+  <string name="txt_HideLines">Amaga les línies</string>
+  <string name="txt_SelectJigsawStyle">Selecciona estil de puzzle</string>
+  <string name="txt_DearParents">Benvolgudes famílies,</string>
+  <string name="txt_MainContaintAssistMode">Hem afegit una nova que pensem que als menuts els encantarà! L'assistent de trencaclosques no els resolt. El que fa és ensenyar a la mainada com resoldre el trencaclosques. Sempre és millor començar per les peces exteriors i anar fent cap a l'interior. Amb aquest assistent, es mostren en primer lloc les peces exteriors. D'aquesta manera, els menuts poden començar a completar els trencaclosques de manera sistemàtica. En un no-res, podran resoldre trencaclosques més grans de fins a 36 peces tot solets!</string>
+  <string name="txt_ThanksGiving">Gràcies per aprendre amb nosaltres.</string>
+  <string name="txt_SelectJigsawStyle">Selecciona estil de puzzle</string>
+  <string name="txt_Picture">Imatge</string>
+  <string name="txt_Duration">Durada</string>
+  <string name="txt_Play_now">Jugar</string>
+  <string name="txt_no_of_puzzle_pieces">Nombre de peces del puzzle</string>
+  <string name="txt_showimage">Mostra la imatge:</string>
+  <string name="txt_hidelines">Amaga les línies:</string>
+  <string name="txt_select_puzzle">SELECCIONA EL TRENCACLOSQUES</string>
+  <string name="txt_for_moreOptions_Holdfor2Seconds">Mantén premut 2 segons per a més opcions</string>
+  <string name="txt_help_report_share">El petit ho fa molt bé! Comparteix els seus resultats amb les amistats.</string>
+  <string name="txtPhoto_Puzzle">Fotopuzzle</string>
+  <string name="txtWith_Audio">amb àudio</string>
+  <string name="txtPhotoWithAudio">Fotopuzzle amb àudio</string>
+  <string name="txt_download_limit_header">Límit superat!</string>
+  <!--Download Limit Reached-->
+  <string name="txt_download_limit_detail">Juga amb les categories descarregades i torna d'aquí a uns minuts.</string>
+  <!--Come back after-->
+  <!--Parents can download new photos by going to the settings screen-->
+  <string name="txtDownload_Photo_Bundle">Descarrega paquet de fotos</string>
+  <string name="txtPack">Paquet ###</string>
+  <string name="txtDownload_Puzzle_Pack">Descarregant paquet de trencaclosques</string>
+  <string name="txt_mayTakeTime">S'estan descarregant les fotos. Pots jugar a d'altres trencaclosques durant l'espera.</string>
+  <string name="txt_play_other_mode">
+Juga a
+un altre mode
+  </string>
+  <string name="txt_Other_mayTakeTime">Descàrrega en curs.</string>
+  <!--It seems like downloading is already running, please try after some time.-->
+  <string name="txt_download_complete">Descàrrega completada</string>
+  <string name="txt_download_detail">Accedeix als trencaclosques nous des del menú.</string>
+  <!--Your new puzzles have been downloaded! Access them from the main menu.-->
+  <string name="txtMore_Picture">Aviat</string>
+  <!--More pictures are coming soon!-->
+  <string name="txt_downloadfromsetting_parent">Els pares poden descarregar trencaclosques nous des de la pantalla d'ajustaments.</string>
+  <string ScaleFactor="1" name="txtChangePieces">Canvia les peces</string>
+  <string name="txtFeedback">Comentaris</string>
+  <string name="txtPrintableSmall">Imprimibles</string>
+  <string name="txtOurStorySettingsNew">La nostra història</string>
+  <string ScaleFactor="1" name="txt_gamename">Trencaclosques infantils</string>
+  <string ScaleFactor="1" name="txt_gamenameiOS">Trencaclosques infantils</string>
+  <string ScaleFactor="1" name="txt_SelectDifficulty">Selecciona la dificultat:</string>
+  <string ScaleFactor="1" name="txt_Easy">Fàcil</string>
+  <string ScaleFactor="1" name="txt_Medium">Mitjà</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">NENS</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios és ara a YouTube</string>
+  <string name="txt_textrhymesYT">Cançons infantils i educatives</string>
+  <!-- YouTube NEW - END -->
+  <string ScaleFactor="1" name="txt_Cartoons">Dibuixos</string>
+  <string ScaleFactor="1" name="txt_Animals">Animals</string>
+  <string ScaleFactor="1" name="txt_Princess">Princesa</string>
+  <string ScaleFactor="1" name="txt_Mermaid">Sirena</string>
+  <string ScaleFactor="1" name="txt_Funny">Divertit</string>
+  <string ScaleFactor="1" name="txt_Play">Juga</string>
+  <string ScaleFactor="1" name="txt_Underwater">Sota l'aigua</string>
+  <string ScaleFactor="1" name="txt_Fruits">Fruita</string>
+  <string ScaleFactor="1" name="txt_Food">Menjar</string>
+  <string ScaleFactor="1" name="txt_Nature">Natura</string>
+  <string ScaleFactor="1" name="txt_Transportation">Transports</string>
+  <string ScaleFactor="1" name="txt_Birds">Ocells</string>
+  <string ScaleFactor="1" name="txt_Delicious">Deliciós</string>
+  <string ScaleFactor="1" name="txt_Mixed">Barreja</string>
+  <string ScaleFactor="1" name="txt_SelectDifficulty">Selecciona la dificultat:</string>
+  <string ScaleFactor="1" name="txt_Easy">Fàcil</string>
+  <string ScaleFactor="1" name="txt_Medium">Mitjà</string>
+  <!-- **************************** -->
+  <!-- NO NEED TO DO LOCALIZATION -->
+  <string name="txtShareNow1">SUPPORT KIDS EDUCATION</string>
+  <string name="txtShareNow2">Please share and support kids education. Tell parents, teachers, schools and non-profits. Thank you!</string>
+  <string name="txtShareNow4">Support us in our goal of helping 1 billion kids!</string>
+  <string name="txtShareNow">Share Now</string>
+  <!-- <string name="txtEnglish_EN">English</string> -->
+  <!-- <string name="txtGerman_DE">Deutsch</string> -->
+  <!-- <string name="txtSpanish_ES">español</string> -->
+  <!-- <string name="txtFrench_FR">Français</string> -->
+  <!-- <string name="txtHindi_HI"> िहदी</string> -->
+  <!-- <string name="txtItalian_IT">Italiano</string> -->
+  <!-- <string name="txtJapanese_JA">日本語</string> -->
+  <!-- <string name="txtKorean_KO">한국어</string> -->
+  <!-- <string name="txtMarathi_MR">मराठी</string> -->
+  <!-- <string name="txtPanjabi_PA">ਪੰਜਾਬੀ</string> -->
+  <!-- <string name="txtPortuguese_PT">Português</string> -->
+  <!-- <string name="txtRussian_RU">русском</string> -->
+  <!-- <string name="txtTurkish_TR">Türkçe</string> -->
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think
+about where you want them to be in 10, 20 or 30
+years. What opportunities do you want them to have
+in life? A good education? A position from where they
+can make a positive difference for their families and
+community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best
+opportunities we as parents and communities can
+give them. But not all parents have the time or ability
+to help their children with their homework. And most
+of us, as parents, can probably recognize the wish for
+our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to
+give my daughter the best education and the best
+opportunities as she grows up. But at the same time,
+I felt it was unfair that tens of millions of kids all over the
+world, would not get the same opportunity for even a basic
+education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps
+branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early
+start learning essential skills like counting, spelling,
+and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and
+having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’
+apps that lets children develop their creativity and test
+their intelligence with fun jigsaw puzzles, challenging
+memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming
+available in all corners of the world.
+That is our opportunity as app developers to reach
+and make a positive difference for children
+who do not have access to schools or books,
+but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all
+corners of the world an educational advantage,
+but especially to teach those kids who otherwise
+don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills creates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a
+living doing what we love - developing gaming apps
+(for adults). Now we want to give back to children
+around the world by investing our company profits
+into creating some of the most popular apps for
+toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more
+rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or
+in-app promotions. That’s why we keep our kids’
+applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>No in-app</b>]]><![CDATA[<b>purchases.</b>]]> The only way we can make preschool
+learning apps available to all children, is by keeping it
+100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us
+how much their children have developed using our apps
+and playing our games, it shows us that our tiny
+contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back
+and make a difference. Especially that the children
+getting a head start through pre-school learning apps,
+becomes the future leaders of change in their
+communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 250 million people have downloaded
+our mobile games and Free Kids’ Apps. &lt;b&gt;- Currently&lt;/b&gt;&lt;b&gt; that’s over 15 million downloads every month!&lt;/b&gt; More than
+two-thirds (14 million) of those downloads come from
+parents wanting to help their kids begin learning from
+an early age, effectively reducing the risk of falling
+behind as they start in school. It’s these millions of
+children around the world getting a chance for a better
+future that fuels our passion to continue!</string>
+  <string name="143_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 14 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txt_messagefromdave1">Dave</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txt_Ant">Ant</string>
+  <string name="txt_Bat">Bat</string>
+  <string name="txt_Bee">Bee</string>
+  <string name="txt_Bear">Bear</string>
+  <string name="txt_Bird">Bird</string>
+  <string name="txt_Buffalo">Buffalo</string>
+  <string name="txt_Bug">Bug</string>
+  <string name="txt_Butterfly">Butterfly</string>
+  <string name="txt_Camel">Camel</string>
+  <string name="txt_Cat">Cat</string>
+  <string name="txt_Caterpillar">Caterpillar</string>
+  <string name="txt_Chameleon">Chameleon</string>
+  <string name="txt_Cheetah">Cheetah</string>
+  <string name="txt_Chimpanzee">Chimpanzee</string>
+  <string name="txt_Cockroach">Cockroach</string>
+  <string name="txt_Cow">Cow</string>
+  <string name="txt_Crab">Crab</string>
+  <string name="txt_Crocodile">Crocodile</string>
+  <string name="txt_Crow">Crow</string>
+  <string name="txt_Deer">Deer</string>
+  <string name="txt_Dinosaur">Dinosaur</string>
+  <string name="txt_Dog">Dog</string>
+  <string name="txt_Dolphin">Dolphin</string>
+  <string name="txt_Donkey">Donkey</string>
+  <string name="txt_Duck">Duck</string>
+  <string name="txt_Eagle">Eagle</string>
+  <string name="txt_Elephant">Elephant</string>
+  <string name="txt_Fish">Fish</string>
+  <string name="txt_Fox">Fox</string>
+  <string name="txt_Frog">Frog</string>
+  <string name="txt_Giraffe">Giraffe</string>
+  <string name="txt_Goat">Goat</string>
+  <string name="txt_Goldfish">Goldfish</string>
+  <string name="txt_Gorilla">Gorilla</string>
+  <string name="txt_Grasshopper">Grasshopper</string>
+  <string name="txt_Hamster">Hamster</string>
+  <string name="txt_Hedgehog">Hedgehog</string>
+  <string name="txt_Chicken">Chicken</string>
+  <string name="txt_Hippopotamus">Hippopotamus</string>
+  <string name="txt_Horse">Horse</string>
+  <string name="txt_Kangaroo">Kangaroo</string>
+  <string name="txt_Koala">Koala</string>
+  <string name="txt_Lemur">Lemur</string>
+  <string name="txt_Lion">Lion</string>
+  <string name="txt_Mosquito">Mosquito</string>
+  <string name="txt_Octopus">Octopus</string>
+  <string name="txt_Ostrich">Ostrich</string>
+  <string name="txt_Owl">Owl</string>
+  <string name="txt_Oyster">Oyster</string>
+  <string name="txt_Panda">Panda</string>
+  <string name="txt_Parrot">Parrot</string>
+  <string name="txt_Peacock">Peacock</string>
+  <string name="txt_Penguin">Penguin</string>
+  <string name="txt_Pig">Pig</string>
+  <string name="txt_Rabbit">Rabbit</string>
+  <string name="txt_Sheep">Sheep</string>
+  <string name="txt_Squirrel">Squirrel</string>
+  <string name="txt_Tiger">Tiger</string>
+  <string name="txt_Turtle">Turtle</string>
+  <string name="txt_Zebra">Zebra</string>
+  <string name="txt_LearnWith">Also Learn with Hindi</string>
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">D'ON VENIM</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">D'ON VENIM</string>
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">PER QUÈ ÉS IMPORTANT AJUDAR ALS DEMÉS?</string>
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">COM FEM PERQUÈ LES NOSTRES APPS INFANTILS SIGUIN GRATUÏTES?</string>
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">IMPACTE: més de 200 milions de descàrregues és tota una fita</string>
+  <string name="txtShareSpreadStory" ScaleFactor="1">Share Our Story, Help
+Spread The Word!</string>
+  <string name="txt_TitleLanguage">Català</string>
+  <string name="Kids_Games" ScaleFactor="1">Kids Games: For Toddlers 3-5</string>
+  <string name="txt_wait">Espera, si us plau</string>
+  <string name="txt_langdownloaded">Descàrrega completada</string>
+  <string name="txtInternetIssue">Problema en connectar a internet</string>
+  <string name="title_IndianLanguages">Indian Languages</string>
+  <string name="title_OtherLanguages">ALTRES IDIOMES</string>
+  <string name="txt_ContinueIn">Continuar en ###</string>
+  <string name="txt_OurKidsGames">ELS NOSTRES JOCS</string>
+  <string name="txt_EnglishWord">English</string>
+  <string name="txt_SuggestedLanguages">Idiomes Suggerits</string>
+  <string name="txt_VisitOurChannel">VISITA EL NOSTRE CANAL</string>
+  <string name="txt_followusandshare">SEGUEIX-NOS I AJUDA'NS</string>
+  <string name="txt_ShowOurStoryBtn">Amaga el "botó La nostra història" al menú principal</string>
+  <string name="txt_ShowShopBtn">Amaga "botó botiga" del menú principal</string>
+  <string name="txtShopTitleWithWorkbook" ScaleFactor="1">SAMARRETES &amp; LLIBRES EDUCATIUS PER A NENS</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">SAMARRETES PER A NENS</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">LLIBRES EDUCATIUS PER A NENS</string>
+  <string name="txtShopTitleWithWorkbook2" ScaleFactor="1">LUCAS &amp; FRIENDS SAMARRETES &amp; LLIBRES EDUCATIUS</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">PRIMER LUCAS &amp; FRIENDS LLIBRE</string>
+  <string name="txt_OurImpact">EL NOSTRE IMPACTE</string>
+  <string name="txt_OurImpactDesc">RV AppStudios educa més de &lt;color=#EB0000&gt;14,000,000&lt;/color&gt; de nens mensualment amb les nostres aplicacions gratuïtes per a nens.</string>
+  <string name="txt_KidsApp">APP INFANTIL</string>
+  <string name="txt_Countries">PAÏSOS</string>
+  <string name="txt_NoOfKidsUseApp">175,000,000 NENS UTILITZARAN LES NOSTRES APLICACIONS</string>
+  <string name="txt_Hello">Hola</string>
+  <string name="txt_SettingDesc">You can customize game settings</string>
+  <string name="txt_RvAppStudios">RV AppStudios</string>
+  <string name="txt_LucasAndFriends"><![CDATA[Lucas & Friends]]></string>
+  <string name="txt_ShopDesc2">Nou disseny de samarreta afegit setmanalment!</string>
+  <string name="txt_LucasAndFriendsShopTitle"><![CDATA[LUCAS & FRIENDS T-SHIRTS]]></string>
+  <string name="txt_AllGamesAreFree">(Tots els jocs són gratuïts i sense anuncis)</string>
+  <string name="txt_TranslationFeedback">Traducció Suggeriments</string>
+  <string name="txt_TranslationFeedbackInfo">Informa d'error de traducció. No comparteixis informació sensible.</string>
+  <string name="txt_HideButtons">Oculta botons</string>
+  <string name="txt_HideButtonsFromMenu">Amaga els botons del menú principal</string>
+  <string name="txt_SelectParentGate">Seleccioneu Opcions per desbloquejar la configuració</string>
+  <string name="txt_VisibleMDstng">Seleccioneu Modes per mostrar</string>
+  <string name="txt_rateThanks">Gràcies pel vostre amor i suport. Nosaltres també us estimem!</string>
+  <string name="txt_rateFeedback">Gràcies, ens encantaria saber què en penseu. Envieu-nos els vostres comentaris.</string>
+  <string name="txt_rateLetUsKnow">Feu-nos saber si al vostre fill li agrada la nostra app.</string>
+  <string name="txt_rateHappySad">T'agrada l'app?</string>
+  <string name="txt_rateHappy">CONTENT</string>
+  <string name="txt_rateSad">TRIST</string>
+  <string name="txtRateDesc1">Et faries res deixar una valoració de l'app a Play Store? Així ajudes a informar les famílies quant a l'app.</string>
+  <string name="txtVeryBadCap">MOLT MALAMENT</string>
+  <string name="txtGoodCap">BÉ</string>
+  <string name="txtRateAppBtn">Avaluans</string>
+  <string name="txtRateHdr">AVALUA'NS</string>
+  <string name="FindOurApp" ScaleFactor="1">Cerca RV Appstudios per trobar les nostres aplicacions</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios és a YouTube</string>
+  <string name="english_name">Anglès</string>
+  <string name="UseOurApps">Els nens utilitzen les nostres aplicacions educatives cada mes.</string>
+  <string name="Sendfeedback" ScaleFactor="1">Enviar comentaris</string>
+  <string name="txt_Transport">Transport</string>
+  <string name="txt_birds">Ocells</string>
+  <string name="txt_Toys">Joguines</string>
+  <string name="txt_Dessert">Postres</string>
+  <string name="Lucas_Room" ScaleFactor="1">Lucas L'habitació</string>
+  <string name="GiphyTenor" ScaleFactor="1">Cerca @RVAppStudios al teu teclat GIF</string>
+  <string name="GiphyStickers" ScaleFactor="1">Els GIF animats i els adhesius ja estan disponibles!</string>
+  <string name="Intro_Text" ScaleFactor="1">Visiteu RVAppStudios.com per obtenir les últimes notícies!</string>
+  <string name="Unicorn" ScaleFactor="1">Unicorn</string>
+  <string name="About_Us">SOBRE NOSALTRES</string>
+  <string name="txt_FunPuzzle">Divertit trencaclosques</string>
+  <string name="txt_ModeinReport">Mode</string>
+  <string name="LucasFriendPuzzle">Amics</string>
+  <string name="Character_Puzzle">Millors amics</string>
+  <string name="Message_Parents">Missatge Per Als Pares</string>
+  <string name="For_Parents">Per Als Pares</string>
+  <string name="Impact_together">Impacte Que Podem Fer Junts</string>
+  <string name="MessageForAdult1">Tots tenim un talent únic. Jo faig apps. Tu potser et dediques a la docència, la medicina o l’art. Així com jo comparteixo el que m'agrada fer de manera gratuïta, vull animar-te a compartir les teves habilitats. Ajudar els altres et fa sentir bé i serveix d’inspiració per a altres persones. Pensa en l'impacte que podem tenir junts! Lucas &amp; Friends té l’objectiu d’inspirar el bé de les persones. Ajudeu-nos donant als altres. A la teva manera.
+</string>
+  <string name="OurImpactKids1">infants han fet servir les nostres apps</string>
+  <string name="OurImpactKids">1 Mil Milions</string>
+  <string name="we_Inspire">Inspirem el bé en les persones</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends va començar com un projecte sorgit de la passió creant aplicacions infantils gratuïtes sense anuncis ni compres a l'aplicació. Pretenem aportar un impacte positiu al món de manera altruista. Més de &lt;color=#ff0018&gt;&lt;size=45&gt;1 Mil Milions&lt;/size&gt;&lt;/color&gt;  d'infants han après amb les nostres aplicacions educatives. &lt;color=#FF6400&gt;Mai vam imaginar que crearíem una marca infantil i que acabaríem venent joguines.&lt;/color&gt;</string>
+  <string name="we_Inspire_msg1">Gràcies per inspirar-nos i donar-nos suport!</string>
+  <string name="txtLanguages">Idiomes</string>
+  <string name="Books_Tshirts">Llibres &amp; Samarretes</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: Una missió per fer que aprendre sigui divertit i accessible! Aplicacions educatives gratuïtes, sense anuncis i sense càrrecs: pur aprenentatge i pura diversió per als infants.</string>
+  <string name="txtdontshow">No ho tornis a mostrar</string>
+  <string name="txt_downloading">Descarregant</string>
+  <string name="txt_download_photo_video">Descarrega fotos</string>
+  <string name="text_generate_report">Genera informe</string>
+  <string name="text_view_report_card">Mostra l'informe</string>
+  <string name="txt_report_card">INFORME</string>
+  <string name="Slide_Puzzle">Trencaclosques &amp; diapositives</string>
+  <string name="Storage_low">No hi ha prou espai d'emmagatzematge</string>
+  <string name="RateUsNew">Estàs gaudint del nostre joc? La teva ressenya ajuda a difondre la nostra missió i les aplicacions gratuïtes a altres pares.</string>
+  <string name="txtUserChangeMsg1">El perfil del nen ha canviat correctament.</string>
+  <string name="Apparel_Accessories">ROBA I ACCESSORIS</string>
+  <string name="best_Seller">El Més Venut</string>
+  <string name="txtBrandTrust">MARCA EN QUÈ POTS CONFIAR</string>
+  <string name="txtMission">Una Missió Que Pots Apreciar</string>
+  <string name="help_us">Ajudeu-nos</string>
+  <string name="movement_heading">Lucas &amp; Friends – Uneix-te al nostre Moviment</string>
+  <string name="movement_title_1">Inspirar els pares, empoderar els nens, construir una marca per sempre</string>
+  <string name="movement_descri_1">Mai vam planejar crear una marca — simplement volíem desenvolupar aplicacions educatives gratuïtes i d’alta qualitat per a nens d’arreu del món. Sense anuncis. Sense pagaments ocults. Només bondat, creativitat i amor. El que va començar com un petit gest de generositat s’ha convertit en un moviment global que arriba a més d’un miler de milions de nens en 192 països.</string>
+  <string name="movement_title_2">Un moviment Basat en la Bondat</string>
+  <string name="movement_descri_2">Lucas &amp; Friends va néixer de la passió de pares que creien que aprendre havia de ser divertit i accessible per a tots els nens. La veritable força d’aquest moviment no es troba només en les nostres aplicacions o joguines, sinó en les famílies que comparteixen, ensenyen i creixen amb nosaltres. Junts, hem creat una marca guiada per la bondat, no pel comerç.</string>
+  <string name="movement_title_3">La nostra Missió</string>
+  <string name="movement_descri_3">Mantenir l’aprenentatge gratuït per a tots els nens, per sempre. Cada joguina, llibre i història que creem impulsa aquesta missió. Estem construint el que anomenem la “Marca per Sempre dels Nens” — una marca que inspira els pares, alegra els nens i retorna amor amb cada producte.</string>
+  <string name="movement_title_4">Com pots Ajudar</string>
+  <string name="movement_descri_4_1">Demana a les teves botigues locals que venguin joguines de Lucas &amp; Friends</string>
+  <string name="movement_descri_4_2">Digues a les teves plataformes de streaming preferides que vols veure els programes de Lucas &amp; Friends</string>
+  <string name="movement_descri_4_3">Comparteix la nostra missió a les xarxes socials i segueix @rvappstudios</string>
+  <string name="movement_descri_4_4">Compra una joguina o un llibre de Lucas &amp; Friends — cada compra ajuda a mantenir l’aprenentatge gratuït per a tots els nens</string>
+  <string name="movement_title_5">Junts fem que Donar sigui el nou Símbol de Bondat</string>
+  <string name="movement_descri_5">Creiem que fer el bé hauria de ser la nova definició d’èxit. Lucas &amp; Friends és la prova viva que la generositat pot encendre un moviment global. Uneix-te a nosaltres per crear un futur on cada nen aprengui amb amor, rialles i imaginació.</string>
+  <string name="movement_title_6">Sigues part d’aquesta Història</string>
+  <string name="movement_descri_6">Lucas &amp; Friends és molt més que una marca infantil — és una comunitat de pares, mestres i somiadors que construeixen un demà més brillant. Donant-nos suport, et converteixes en part d’una història que inspirarà generacions. Construïm junts un món on donar sigui la manera més bonica de créixer.</string>
+  <string name="onboarding1_1">1.000 Milions de Nens. 192 Països. 17 Aplicacions.</string>
+  <string name="onboarding1_2">El que va començar com un petit somni d’ajudar mil nens s’ha convertit en un moviment que ha tocat la vida de més d’un miler de milions.</string>
+  <string name="onboarding1_3">Cada mes, més de 30 milions de nens aprenen amb Lucas &amp; Friends, tot completament lliure d’anuncis.</string>
+  <string name="onboarding1_4">Junts, estem creant la marca d’aprenentatge més estimada del món.</string>
+  <string name="onboarding2_1">Fundat amb Amor, Creixent amb Amabilitat.</string>
+  <string name="onboarding2_2">Mai vam voler fundar una empresa; només volíem retornar una mica del que rebíem. Un petit gest de bondat va esdevenir una aventura preciosa. Els pares van compartir les nostres aplicacions, els mestres s’hi van sumar, i els nens van començar a aprendre, des dels pobles petits fins a les grans ciutats del món.</string>
+  <string name="onboarding2_3">Lucas &amp; Friends va créixer perquè la gent va creure en el poder de fer el bé.</string>
+  <string name="onboarding3_1">Gràcies, Pares</string>
+  <string name="onboarding3_2">Sou part d’alguna cosa extraordinària, un moviment construït no sobre anuncis ni beneficis, sinó sobre l’amor i el compartir.</string>
+  <string name="onboarding3_3">Cada vegada que compartiu les nostres apps, recomaneu un amic o compreu una joguina Lucas &amp; Friends, ajudeu a mantenir l’aprenentatge gratuït per a tots els nens del món.</string>
+  <string name="onboarding3_4">Junts, estem creant una marca eterna que demostra que fer el bé pot canviar el món.</string>
+</resources>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundsDetails xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SoundFile OldName="Acorn" NewName="" />
+  <SoundFile OldName="Aeroplane" NewName="" />
+  <SoundFile OldName="Alarm-clock" NewName="" />
+  <SoundFile OldName="Amazing" NewName="amazing" />
+  <SoundFile OldName="Ant" NewName="" />
+  <SoundFile OldName="Apple" NewName="" />
+  <SoundFile OldName="Bag" NewName="" />
+  <SoundFile OldName="Balloon" NewName="" />
+  <SoundFile OldName="Bat" NewName="" />
+  <SoundFile OldName="Bear" NewName="" />
+  <SoundFile OldName="Bee" NewName="" />
+  <SoundFile OldName="Bird" NewName="" />
+  <SoundFile OldName="Boat" NewName="" />
+  <SoundFile OldName="Book" NewName="" />
+  <SoundFile OldName="Bow" NewName="" />
+  <SoundFile OldName="Box" NewName="" />
+  <SoundFile OldName="Buffalo" NewName="" />
+  <SoundFile OldName="Bug" NewName="" />
+  <SoundFile OldName="Bulb" NewName="" />
+  <SoundFile OldName="bundleaudio_0_1" NewName="" />
+  <SoundFile OldName="bundleaudio_0_2" NewName="" />
+  <SoundFile OldName="bundleaudio_0_3" NewName="" />
+  <SoundFile OldName="bundleaudio_0_4" NewName="" />
+  <SoundFile OldName="bundleaudio_0_5" NewName="" />
+  <SoundFile OldName="bundle_0_1" NewName="" />
+  <SoundFile OldName="bundle_0_2" NewName="" />
+  <SoundFile OldName="bundle_0_3" NewName="" />
+  <SoundFile OldName="bundle_0_4" NewName="" />
+  <SoundFile OldName="bundle_0_5" NewName="" />
+  <SoundFile OldName="Butterfly" NewName="" />
+  <SoundFile OldName="Cake" NewName="" />
+  <SoundFile OldName="Camel" NewName="" />
+  <SoundFile OldName="can you guess what it is" NewName="whats_this" />
+  <SoundFile OldName="Candy" NewName="" />
+  <SoundFile OldName="Cap" NewName="" />
+  <SoundFile OldName="Car" NewName="" />
+  <SoundFile OldName="Carrot" NewName="" />
+  <SoundFile OldName="Castle" NewName="" />
+  <SoundFile OldName="Cat" NewName="" />
+  <SoundFile OldName="Caterpillar" NewName="" />
+  <SoundFile OldName="Chameleon" NewName="" />
+  <SoundFile OldName="Cheetah" NewName="" />
+  <SoundFile OldName="Chicken" NewName="" />
+  <SoundFile OldName="Chimpanzee" NewName="" />
+  <SoundFile OldName="Chocolate" NewName="" />
+  <SoundFile OldName="Cloud" NewName="" />
+  <SoundFile OldName="Cockroach" NewName="" />
+  <SoundFile OldName="Cow" NewName="" />
+  <SoundFile OldName="Crab" NewName="" />
+  <SoundFile OldName="Create the picture" NewName="create_picture" />
+  <SoundFile OldName="Crocodile" NewName="" />
+  <SoundFile OldName="Crow" NewName="" />
+  <SoundFile OldName="Crown" NewName="" />
+  <SoundFile OldName="Dart" NewName="" />
+  <SoundFile OldName="Deer" NewName="" />
+  <SoundFile OldName="Diamond" NewName="" />
+  <SoundFile OldName="Dinosaur" NewName="" />
+  <SoundFile OldName="Dog" NewName="" />
+  <SoundFile OldName="Dolphin" NewName="" />
+  <SoundFile OldName="Donkey" NewName="" />
+  <SoundFile OldName="Duck" NewName="" />
+  <SoundFile OldName="Dustbin" NewName="" />
+  <SoundFile OldName="Eagle" NewName="" />
+  <SoundFile OldName="Elephant" NewName="" />
+  <SoundFile OldName="Fantastic" NewName="fantastic" />
+  <SoundFile OldName="Fish" NewName="" />
+  <SoundFile OldName="Flag" NewName="" />
+  <SoundFile OldName="Flower" NewName="" />
+  <SoundFile OldName="Fox" NewName="" />
+  <SoundFile OldName="Frog" NewName="" />
+  <SoundFile OldName="Gift" NewName="" />
+  <SoundFile OldName="Gingerbread-man" NewName="" />
+  <SoundFile OldName="Giraffe" NewName="" />
+  <SoundFile OldName="Globe" NewName="" />
+  <SoundFile OldName="Goat" NewName="" />
+  <SoundFile OldName="Goldfish" NewName="" />
+  <SoundFile OldName="Good Job" NewName="good_job" />
+  <SoundFile OldName="Gorilla" NewName="" />
+  <SoundFile OldName="Grasshopper" NewName="" />
+  <SoundFile OldName="Great" NewName="great" />
+  <SoundFile OldName="Guitar" NewName="" />
+  <SoundFile OldName="Hammer" NewName="" />
+  <SoundFile OldName="Hamster" NewName="" />
+  <SoundFile OldName="Hedgehog" NewName="" />
+  <SoundFile OldName="Hippopotamus" NewName="" />
+  <SoundFile OldName="Home" NewName="" />
+  <SoundFile OldName="Horse" NewName="" />
+  <SoundFile OldName="Hourglass" NewName="" />
+  <SoundFile OldName="I am glad you here" NewName="i_am_glad_you_here" />
+  <SoundFile OldName="I believe in you" NewName="i_believe_in_you" />
+  <SoundFile OldName="Icecream" NewName="" />
+  <SoundFile OldName="Im proud of you" NewName="youre_doing_great" />
+  <SoundFile OldName="itis a" NewName="" />
+  <SoundFile OldName="Itis an" NewName="" />
+  <SoundFile OldName="Jigsaw-puzzle" NewName="" />
+  <SoundFile OldName="Kangaroo" NewName="" />
+  <SoundFile OldName="Key" NewName="" />
+  <SoundFile OldName="Kite" NewName="" />
+  <SoundFile OldName="Koala" NewName="" />
+  <SoundFile OldName="Lamp" NewName="" />
+  <SoundFile OldName="Leaf" NewName="" />
+  <SoundFile OldName="Lemur" NewName="" />
+  <SoundFile OldName="Lion say Hi" NewName="lion_say_hi" />
+  <SoundFile OldName="Lion" NewName="" />
+  <SoundFile OldName="Lock" NewName="" />
+  <SoundFile OldName="Magnet" NewName="" />
+  <SoundFile OldName="Mailbox" NewName="" />
+  <SoundFile OldName="Mask" NewName="" />
+  <SoundFile OldName="Match the Picture" NewName="match_picture" />
+  <SoundFile OldName="Milk" NewName="" />
+  <SoundFile OldName="Moon" NewName="" />
+  <SoundFile OldName="Mosquito" NewName="" />
+  <SoundFile OldName="Mug" NewName="" />
+  <SoundFile OldName="Mushroom" NewName="" />
+  <SoundFile OldName="Nice" NewName="nice" />
+  <SoundFile OldName="Octopus" NewName="" />
+  <SoundFile OldName="Ostrich" NewName="" />
+  <SoundFile OldName="Outstanding!" NewName="outstanding" />
+  <SoundFile OldName="Owl" NewName="" />
+  <SoundFile OldName="Oyster" NewName="" />
+  <SoundFile OldName="Palmtree" NewName="" />
+  <SoundFile OldName="Panda" NewName="" />
+  <SoundFile OldName="Paper-boat" NewName="" />
+  <SoundFile OldName="Parrot" NewName="" />
+  <SoundFile OldName="Peacock" NewName="" />
+  <SoundFile OldName="Penguin" NewName="" />
+  <SoundFile OldName="Perfect" NewName="perfect" />
+  <SoundFile OldName="Phone" NewName="" />
+  <SoundFile OldName="Pick a stamp" NewName="pick_a_stamp" />
+  <SoundFile OldName="Pick a sticker" NewName="take_a_sticker" />
+  <SoundFile OldName="Pig" NewName="" />
+  <SoundFile OldName="Pillow" NewName="" />
+  <SoundFile OldName="Pinwheel" NewName="" />
+  <SoundFile OldName="Pizza" NewName="" />
+  <SoundFile OldName="Pot" NewName="" />
+  <SoundFile OldName="Rabbit Hi" NewName="" />
+  <SoundFile OldName="Rabbit" NewName="" />
+  <SoundFile OldName="Racket" NewName="" />
+  <SoundFile OldName="Rainbow" NewName="" />
+  <SoundFile OldName="Ring" NewName="" />
+  <SoundFile OldName="Rocket" NewName="" />
+  <SoundFile OldName="Santa-cap" NewName="" />
+  <SoundFile OldName="select_puzzle" NewName="select_puzzle" />
+  <SoundFile OldName="Sheep" NewName="" />
+  <SoundFile OldName="Shell" NewName="" />
+  <SoundFile OldName="Shoe" NewName="" />
+  <SoundFile OldName="Snail" NewName="" />
+  <SoundFile OldName="solve the puzzle-mode-4" NewName="solve_puzzle" />
+  <SoundFile OldName="Squirrel" NewName="" />
+  <SoundFile OldName="Star" NewName="" />
+  <SoundFile OldName="Stroller" NewName="" />
+  <SoundFile OldName="Sun" NewName="" />
+  <SoundFile OldName="Superb" NewName="superb" />
+  <SoundFile OldName="T-shirt" NewName="" />
+  <SoundFile OldName="Teapot" NewName="" />
+  <SoundFile OldName="Teddy-bear" NewName="" />
+  <SoundFile OldName="That was awesome!" NewName="that_was_awesome" />
+  <SoundFile OldName="Tie" NewName="" />
+  <SoundFile OldName="Tiger" NewName="" />
+  <SoundFile OldName="Top" NewName="" />
+  <SoundFile OldName="Toy-horse" NewName="" />
+  <SoundFile OldName="Tree" NewName="" />
+  <SoundFile OldName="Trophy" NewName="" />
+  <SoundFile OldName="Turtle" NewName="" />
+  <SoundFile OldName="Umbrella" NewName="" />
+  <SoundFile OldName="Unicorn" NewName="" />
+  <SoundFile OldName="well done" NewName="well_done" />
+  <SoundFile OldName="Window" NewName="" />
+  <SoundFile OldName="Wonderful!" NewName="wonderful" />
+  <SoundFile OldName="Wow" NewName="wow" />
+  <SoundFile OldName="You Can Do It" NewName="you_can_do_it" />
+  <SoundFile OldName="You DId It" NewName="you_did_it" />
+  <SoundFile OldName="Zebra" NewName="" />
+</SoundsDetails>

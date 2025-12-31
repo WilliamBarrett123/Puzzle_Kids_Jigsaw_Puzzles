@@ -1,0 +1,1131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="txt_more_apps">अिधक ऐप</string>
+  <string name="txt_holdfor">दबा कए 3 सेकेंड धिर राखू</string>
+  <string name="txt_title_for_grown_ups">वयꀵक के िलये</string>
+  <string name="txt_userguide_for_grown_ups">एꀃसेस करबाक लेल नंबर दजꈁ कꈆ।</string>
+  <string name="txt_photofun">पिहल शꀥद</string>
+  <string name="txt_videofun">वीिडयो फन</string>
+  <string name="txt_musicfun">संगीत कꀁ</string>
+  <string name="txt_popfun">पॉप'न ꀣले</string>
+  <string name="txt_fireworkfun">आितशबाजी</string>
+  <string name="txt_balloonpop">िनयिमत गुꀥबारे</string>
+  <string name="txt_animalpop">एिनमल गुꀥबारे</string>
+  <string name="txt_smileypop">ꀵमाइली फेस</string>
+  <string name="txt_fruitsmash">ꀤꈆट ꀵमैश</string>
+  <string name="txt_phonemode">बेबी फोन</string>
+  <string name="txt_rhymesmode">राइꀧस गाओ</string>
+  <string name="txt_playrhymesmode">राइꀧस खेलू</string>
+  <string name="txt_animalsoundmode">जानवरक आवाज</string>
+  <string name="txt_digit_Zero">शूꀢय</string>
+  <string name="txt_digit_One">एक</string>
+  <string name="txt_digit_Two">दू</string>
+  <string name="txt_digit_Three">तीन</string>
+  <string name="txt_digit_Four">चैर</string>
+  <string name="txt_digit_Five">पांच</string>
+  <string name="txt_digit_Six">छो</string>
+  <string name="txt_digit_Seven">सात</string>
+  <string name="txt_digit_Eight">आठ</string>
+  <string name="txt_digit_Nine">नो</string>
+  <string name="txt_stickershowcase_toys">िखलौने</string>
+  <string name="txt_stickershowcase_stickers">िꀵटकर</string>
+  <string name="txt_stickershowcase_stamps">िटकट</string>
+  <string name="txt_stickershowcase_notoys">कोनो िखलौना निह</string>
+  <string name="txt_stickershowcase_nostickers">कोनो िꀵटकर निह</string>
+  <string name="txt_stickershowcase_nostamps">कोनो िटकट निह</string>
+  <string name="txt_pick_a_stamp">एकटा िटकट चुनू</string>
+  <string name="txt_collectsticker">िꀵटकर इकꈂा करब।</string>
+  <string name="txt_collectyourGift">उपहार इकꈂा करें</string>
+  <string name="text_settings">सेिटंꀅस</string>
+  <string name="title_selectLanguage">भाषा चुनें</string>
+  <string name="txt_selectlanguage">भाषा चुनें</string>
+  <string name="text_enjoying_the_game">खेल के मजा ल रहल छी?</string>
+  <string name="text_visit_google">समीꀁा करबाक लेल गूगल ꀣले ꀵटोर पर जाउ</string>
+  <string name="text_visit_ios">समीꀁा करबाक लेल ऐप ꀵटोर पर जाउ</string>
+  <string name="text_visit_ammzon">समीꀁा करबाक लेल अमेजन ऐप ꀵटोर पर जाउ</string>
+  <!--New-->
+  <string name="txt_rateUsReview_microsoft">समीꀁा करबाक लेल कृपया माइꀹोसॉꀤट ꀵटोर पर जाउ</string>
+  <string name="txt_rateUsReview_amazon">समीꀁा करबाक लेल अमेजन ऐप ꀵटोर पर जाउ</string>
+  <string name="txt_rateUsReview_ios">समीꀁा करबाक लेल ऐप ꀵटोर पर जाउ</string>
+  <string name="txt_rateUsReview_google">समीꀁा करबाक लेल गूगल ꀣले ꀵटोर पर जाउ</string>
+  <string name="txt_rateUsReview">समीꀁा करबाक लेल गूगल ꀣले ꀵटोर पर जाउ</string>
+  <string name="text_background_music">पृꀴठभूिम संगीत</string>
+  <string name="text_sound">ꀡविन</string>
+  <string name="text_learn_with">के साथ सीखें</string>
+  <string name="text_level">ꀵतर ###</string>
+  <string name="text_generate_report">िरपोटꈁ बनाउ</string>
+  <string name="text_view_report_card">िरपोटꈁ काडꈁ देखू</string>
+  <string name="text_visible_mode">दृꀳयमान मोड</string>
+  <string name="text_more_apps_button">अिधक ऐꀣस बटन देखाउ</string>
+  <string name="text_share">शेयर कꈆ।</string>
+  <string name="txt_report_card">िरपोटꈁ काडꈁ</string>
+  <string name="txt_number">सं.</string>
+  <string name="txt_options_answer">उꈄरक िवकꀰप</string>
+  <string name="txt_enable_skip">िꀵकप सꀁम कꈆ (अꀦयास मोड मे)</string>
+  <string name="txt_learn_till">तक सीखें (परीꀁा एवं अꀦयास मोड में)</string>
+  <string name="txt_print_worksheet">वकꈁशीट िꁙंट कꈆ</string>
+  <string name="txt_verbal_praise">मौिखक ꁙशंसा</string>
+  <string name="txt_date_time">ितिथ/समय</string>
+  <string name="txt_equation">समीकरण</string>
+  <string name="txt_mode">मोड</string>
+  <string name="txt_retry">फेर कोिशश कꈆ</string>
+  <string name="txt_no_report">कोनो िरपोटꈁ निह</string>
+  <string name="txt_yes">हँ</string>
+  <string name="txt_no">निह</string>
+  <string name="txt_delete_report">की अहां िनिꈗत छी जे अहां िरपोटꈁ काडꈁ कें सबटा डाटा िडलीट करय चाहय छी?</string>
+  <string name="txt_why_free">मुꀤत आ िबना िवꀂापन के िकएक?</string>
+  <string name="txt_supportus_by_share">शेयर क के हमरा सब के सहयोग कꈆ</string>
+  <string name="txt_press_again_exit">बाहर िनकलबाक लेल फेर दबाउ</string>
+  <string name="txt_kids">नेना सभ</string>
+  <string name="txt_forparents">अिभभावक के िलये</string>
+  <string name="txt_moreapps_by_Rvapps">RV AppStudios स बेसी ऐप</string>
+  <string name="txt_moreapps_for_kids">RV AppStudios ꈇारा बꀈचों के िलये गेम</string>
+  <string name="txt_moreapps_for_parent">RV AppStudios ꈇारा माता-िपता के िलये गेम</string>
+  <string name="txt_Select_Languages">भाषा चुनें</string>
+  <string name="txt_Select_Language">भाषा चुनें</string>
+  <string name="txtLearnWith">### संग सेहो सीखू</string>
+  <string name="txt_why_its_free">हमर कहानी</string>
+  <string name="txt_TitleLanguage">मैिथली</string>
+  <string name="txtOtherLanguages">भाषाएं</string>
+  <string name="txt_Report_a_Translation_error">अनुवादक गलतीक सूचना िदयौक</string>
+  <string name="txt_Report_a_Translation_error_msg">हमरा सब के अहाँक मदद चाही! हमरा सब लेल ई जꈆरी अिछ जे हमर ऐप बꀈचा सब के सही भाषा के ꁙयोग क िसखाबैत अिछ। अगर अहां के टेꀃꀵट आओर ऑिडयो मे कोनो ꁔुिट देखय लेल िमलय त नीचा देल गेल बॉꀃस के इꀵतेमाल किर हमरा सभ के िरपोटꈁ भेजु. अहां कें धꀢयवाद!</string>
+  <string name="txt_Report_a_Translation_error_placeholder">एतय ꁔुिट िरपोटꈁ कꈆ।</string>
+  <string name="txt_send">पठाउ</string>
+  <string name="txtReadyBundle">डाउनलोड िकछुए काल मे शुꈆ भ जाएत।</string>
+  <string name="txtDownloadingBundle">भाषा पैक डाउनलोड करब।</string>
+  <string name="txtDownloadBundleError">भाषा पैक डाउनलोड निह क' सकैत छी, कृपया बाद मे फेर सँ ꁙयास कꈆ.</string>
+  <string name="txt_Welldone">नीक केलहुं</string>
+  <string name="txt_GoodJob">शानदार!</string>
+  <string name="txt_ConnectionError">कनेꀃशन ꁔुिट</string>
+  <string name="txt_InstallNow">आब इंꀵटॉल कꈆ</string>
+  <string name="txt_PostSuccess">संदेश सफलतापूवꈁक पोꀵट कएल गेल</string>
+  <!--Multi Kids User-->
+  <string name="txtWelcome">ꀵवागत</string>
+  <string name="txtChildProfiles">बाल ꁙोफाइल</string>
+  <string name="txtBtnAdd">जोड़ू</string>
+  <string name="txtBtnAddChild">बꀈचा जोड़ू</string>
+  <string name="txtAddHelp">अपन ꁙꀘयेक बꀈचा कें लेल सेिटंꀅस कें सेव करय कें लेल ꁙोफाइल जोड़ूं।</string>
+  <string name="txtAddProfileName">बꀈचा के नाम</string>
+  <string name="txtEnterName">नाम दजꈁ कꈆ...</string>
+  <string name="txtDefaultName">बꀈचा 1</string>
+  <string name="txtMaxLimit">अिधकतम 20 ꁙोफाइल नाम</string>
+  <string name="txtEditProfile">ꁙोफाइल बदलू</string>
+  <string name="txtDeleteProfile">ꁙोफाइल मेटाउ</string>
+  <string name="txtDeleteProfileConfirm">की अहाँ िनिꈗत छी जे अहाँ ### के ꁙोफाइल हटाबय चाहैत छी?</string>
+  <string name="txtNo">निह</string>
+  <string name="txtYes">हँ</string>
+  <string name="txtNameDuplication">ई नाम पिहने सँ अिछ !</string>
+  <string name="txtUserChangeMsg">उपयोगकतꈁा सफलतापूवꈁक बदलल।</string>
+  <string name="txtWrongPswrdMsg">गलत जवाब, कृपया फेर कोिशश कꈆ।</string>
+  <string name="txtShareWithParents">अिभभावक, ꀵकूल, डेकेयर आिद के साथ साझा करें।</string>
+  <string name="txtBtnUpdate">अपडेट कꈆ</string>
+  <string name="txtNew">नया</string>
+  <string name="txtKidsGames">बꀈचोंं के गेꀧस</string>
+  <string name="txtParentsGames">अिभभावक के गेꀧस</string>
+  <string name="txt_Play_now">आब खेलू</string>
+  <string name="txt_DownloadNow">अखन डाउनलोड कꈆ</string>
+  <string name="txt_common">सामाꀢय</string>
+  <string name="txt_common_words">सामाꀢय शꀥद</string>
+  <string name="txt_Domestic_Animals">पालतू जानवर</string>
+  <string name="txt_Fruits">फल</string>
+  <string name="txt_Vegetables">सꀥजी</string>
+  <string name="txt_Wild_Animals">जंगली जानवर</string>
+  <string name="txt_birds">िचड़ै</string>
+  <string name="txt_Sea_Animals">समुꁖी जानवर</string>
+  <string name="txt_Toys">िखलौने</string>
+  <string name="txt_Cloths">वꀵꁔ</string>
+  <string name="txt_Food">खाꈈ</string>
+  <string name="txt_Flowers">फूल</string>
+  <string name="txt_Transport">पिरवहन</string>
+  <string name="txt_Numbers">संꀄया</string>
+  <string name="txt_Nature">ꁙकृित</string>
+  <string name="txt_At_The_House">घर मे</string>
+  <string name="txt_Instruments">संगीत वाꈈयंꁔ</string>
+  <string name="txt_InstrumentsTitle">वाꈈयंꁔ</string>
+  <!-- new added-->
+  <string name="txt_Learn_Rhymes">राइꀧस सीखें</string>
+  <!-- new added-->
+  <string name="txt_Mixed_Photos">िमिꁩत फोटो</string>
+  <string name="txt_Insects">कीड़ा-मकोड़ा</string>
+  <string name="txtShowIntroAtStart">शुꈆ मे चिरꁔ पिरचय देखाउ</string>
+  <string name="txt_anim_repepeate">एनीमेशन दोहराउ</string>
+  <string name="txt_fun_speed">पॉप एनीमेशन ꀵपीड</string>
+  <string name="txt_slow">धीमा</string>
+  <string name="txt_medium">मꀡयम</string>
+  <string name="txt_fast">तेज</string>
+  <string name="txt_download_photo_video">फोटो डाउनलोड कꈆ</string>
+  <string name="txt_customize_category">पिहल शꀥद सीमा अनुकूिलत कꈆ</string>
+  <string name="txt_customize_category_title">ꁩेणी अनुकूिलत करें</string>
+  <string name="txt_cat_on_enter">ꁙारंभ मे ꁩेणी देखाउ</string>
+  <string name="txt_vibration">वाइꁡेशन (बेबी फोन एवं आितशबाजी)</string>
+  <string name="txt_vibration1">वाइꁡेशन</string>
+  <string name="txt_download_complete">डाउनलोड सꀧपूणꈁ</string>
+  <string name="txt_download_detail">एकरा पूरा करय मे िकछु िमनट लािग सकैत अिछ. एꀧहर, अहाँ आन मोड चला सकैत छी।</string>
+  <string name="txt_ok">ठीक छैै</string>
+  <string name="txt_note">नोट</string>
+  <string name="txt_photo_bundle">फोटो बंडल डाउनलोड करब</string>
+  <string name="txt_download_video">वीिडयो डाउनलोड क रहल छी</string>
+  <string name="txt_downloading">डाउनलोड क रहल छी</string>
+  <string name="txt_mayTakeTime">एकरा पूरा करय मे िकछ िमनट लािग सकैत अिछ. इंतजार करैत काल अहां दोसर गेम मोड खेिल सकय छी।</string>
+  <string name="txt_Other_mayTakeTime">लगैत अिछ जेना डाउनलोिडंग पिहने स चिल रहल अिछ, कृपया िकछु समय बाद कोिशश कꈆ।</string>
+  <string name="txt_play_other_mode">अꀢय मोड खेलो</string>
+  <string name="txt_download_detail">एकरा पूरा करय मे िकछु िमनट लािग सकैत अिछ. एꀧहर, अहाँ आन मोड चला सकैत छी।</string>
+  <string name="txt_connection_lost">कनेꀃशन हेरा गेल</string>
+  <string name="txt_connectionlost_detail">इंटरनेट स जुड़बा मे समꀵया छल। कृपया अपन नेटवकꈁ सेिटंꀅस देखू।</string>
+  <string name="txt_note_detail">हम अपन ऐप मुꀤत मे उपलꀥध कराबैत छी, मुदा सवꈁर के रखरखाव मे पाइ लागत. एिह कारण स हमरा सब कए ꁉांसफर कए सीिमत करय पड़त। 24 घंटा मे वापस आिब कए फेर स डाउनलोड कꈆ।</string>
+  <string name="txt_photos">फोटो</string>
+  <string name="txt_videos">वीिडयो</string>
+  <string name="txt_download_photos">फोटो डाउनलोड कꈆ</string>
+  <string name="txt_video_coomingnsoon">आओर वीिडयो जिꀰदये आिब रहल अिछ !</string>
+  <string name="txt_photo_coomingnsoon">आओर फोटो जिꀰदये आिब रहल अिछ!</string>
+  <string name="txt_select_video">वीिडयो चुनू</string>
+  <string name="txt_download_more_video">मुꀤत मे आओर वीिडयो डाउनलोड कꈆ</string>
+  <string name="txt_select_category">ꁩेणी चुनू</string>
+  <string name="txt_select_all">सब चुनू</string>
+  <string name="txt_play">खेलू</string>
+  <string name="txt_new_update_avaibale">नव सामꁁी उपलꀥध अिछ</string>
+  <string name="txt_downloadfromsetting_detail">हमर िकꀕस ऐप एकटा # PassionProject अिछ। हमरऽ लꀷय छै िक बꀈचा िसनी लेली अꀠभुत मुꀤत शैिꀁक ऐप बनाबै के जेकरा म॑ कोनो िवꀂापन या पेवाल नै छै।</string>
+  <string name="txt_downloadfromsetting_parent">अिभभावक सेिटंꀅस ꀵꀹीन पर जा क नव, मुꀤत सामꁁी डाउनलोड कयर सकय छै।</string>
+  <string name="txt_download_limit_header">डाउनलोड सीमा पहुँिच गेल</string>
+  <string name="txt_download_limit_detail">डाउनलोड कएल गेल ꁩेणी सभकेँ खेलू आ िकछु िमनटमे वापस आिब जाउ</string>
+  <string name="txt_ply_with_souund">ई खेल ꀡविन के साथ खेलै लेली बनालऽ गेलऽ छै । एकरा बंद करएय सं अहां कें बꀈचा कें सीखएय पर असर पड़एय सकएय छै. की अहाँ िनिꈗत छी जे अहाँ ई काज करय चाहैत छी?</string>
+  <string name="txtDeleteRhymes">राइꀧस मेटाउ</string>
+  <string name="txtDeleteRhymesConfirm">की अहाँ िनिꈗत छी जे अहाँ चुनल राइꀧस मेटाबए चाहैत छी?</string>
+  <string name="txtRhymes">राइꀧस</string>
+  <string name="txtRhymesDeleteTitle">राइम मेटाउ</string>
+  <string name="txt_downloadRhymes_detail">डाउनलोड कएल गेल राइꀧस बजबा लेल तैयार अिछ।</string>
+  <string name="txt_connection_lost_error">कनेꀃशन ꁔुिट!</string>
+  <string name="txt_No_Rhymes">कोनो राइꀧस निह</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">भाषा बदलें</string>
+  <string name="txtInitHelpChangeLangDesc">### सीखैत काल अलग-अलग भाषा चुनब आ उपयोग करब।</string>
+  <string name="txtInitHelpOurMissionTitle">हमर लꀷय</string>
+  <string name="txtInitHelpOurMissionDesc">बꀈचा सब के लेल ऐप बनाना हमर #PassionProject अिछ आ हमर िमशन अिछ जे िबना िवꀂापन आ इन-ऐप खरीदारी के मुꀤत शैिꀁक ऐप बनाबी।</string>
+  <string name="txtInitHelpCustomSettingTitle">सेिटंꀅस अनुकूिलत कꈆ</string>
+  <string name="txtInitHelpCustomSettingDesc">अपन सेिटंꀅस कें ꀲयिꀃतगत बनाऊं तािक बेहतरीन सीखय कें अनुभव उपलꀥध करावा मे मदद िमल सकय।</string>
+  <string name="txtInitMoreHelpTitle">अहाँकेँ बुझल छल?</string>
+  <string name="txtInitMoreHelpDesc">हमरा सब लग आओर ꁠी िकꀕस लिनꈁंग ऐप अिछ ! सबटा ꁠी अिछ, कोनो िवꀂापन आ कोनो खरीदारी निह।</string>
+  <string name="txtInitHelpChangeLangMainTitle" ScaleFactor="1">पिहने मदद ꈉूटोिरयल पूरा कꈆ</string>
+  <string name="txtInitOurStoryDesc" ScaleFactor="1">हमरऽ िमशन छै िक मजेदार शैिꀁक बꀈचा ऐप क॑ दुिनया केरऽ सब िहꀵसा म॑ बꀈचा िसनी लेली मुꀤत म॑ सुलभ बनाबै के छै।</string>
+  <string name="txtInitOurStoryDescTitle" ScaleFactor="1">हमर कहानी देखू</string>
+  <!--Initial Help - END-->
+  <string name="txtloading" ScaleFactor="1">लोड हो रहल अिछ...</string>
+  <string name="txt_gamename" ScaleFactor="1">Baby Games - Piano, Baby Phone, First Words</string>
+  <string name="txt_gamenameiOS" ScaleFactor="1">Baby Games - Piano, Baby Phone, First Words</string>
+  <string name="txt_ResetDownloadData" ScaleFactor="1">हम अपन ꁩेणी के पुनगꈁिठत केने छी, आ िकछु िचꁔ के फेर सं डाउनलोड करय पिड़ सकैत अिछ.</string>
+  <string name="txt_MoreDownload">डाउनलोड अिधक</string>
+  <string name="txt_download_limit_detail_1">आओर राइꀧस डाउनलोड करय लेल िकछु िमनट मे वापस आिब जाउ</string>
+  <string name="txtBtnTab" ScaleFactor="1">टैब</string>
+  <string name="txtBtnBack" ScaleFactor="1">वापस</string>
+  <string name="txtBtnSelect" ScaleFactor="1">चुनू</string>
+  <string name="txtBtnDelete" ScaleFactor="1">मेटाउ</string>
+  <string name="txtBtnNavigate" ScaleFactor="1">नेिवगेट</string>
+  <string name="txtPressKeyToContinue" ScaleFactor="1">आगू बढ़बाक लेल कोनो बटन दबाउ...</string>
+  <string name="txtResolutionError" ScaleFactor="1">ꀵꀹीन िरजोꀰयूशन एिह खेल के लेल ꀢयूनतम आवꀳयकता स नीचा अिछ ।</string>
+  <string name="title_quitConfirm" ScaleFactor="1">खेल छोड़ू?</string>
+  <string name="msg_quitConfirm" ScaleFactor="1">की अहाँ िनिꈗत छी जे अहाँ छोड़य चाहैत छी?</string>
+  <string name="txtSupportUsByReview" ScaleFactor="1">ऐप के समीꀁा क हमरा सब के सहयोग कꈆ।</string>
+  <string name="txtRateUsBtn" ScaleFactor="1">हमरा मूꀰयांकन कꈆ</string>
+  <string name="txtLaterBtn" ScaleFactor="1">बाद मे</string>
+  <string name="txtHavingFun" ScaleFactor="1">मजा क रहल छी?</string>
+  <string name="txtEnjoyingTheApp" ScaleFactor="1">की अहाँ के ऐप के मजा आिब रहल अिछ?</string>
+  <string name="txtSupportKidsEdu" ScaleFactor="1">ऐप के समीꀁा क बꀈचा के िशꀁा के समथꈁन कꈆ !</string>
+  <string name="txtWatchInspirVideo" ScaleFactor="1">देखू मुꀤत बꀈचा ऐप के पाछु के ꁙेरणा!</string>
+  <!--  New Added -->
+  <string name="txt_Other_mayTakeTimeRhymes">एकरा पूरा करबा मे िकछु िमनट लािग सकैत अिछ। एꀧहर अहाँ आन तुकबंदीक संग आगू बिढ़ सकैत छी ।</string>
+  <string name="txtComingSoonCap" ScaleFactor="1">जिꀰदये आिब रहल अिछ</string>
+  <string name="txt_shopConfirmTitle">पुिꈓ करु</string>
+  <string name="txt_shopConfirmDetail">खरीदारी जारी रखबाक लेल अहाँ केँ कोनो बाहरी वेबसाइट पर पुनिनꈁदꈁेिशत कयल जायत.की अहाँ िनिꈗत छी जे अहाँ ओतय सँ जाय चाहैत छी?</string>
+  <string name="txtEarlyAccess" ScaleFactor="1">अलꈁी एꀃसेस</string>
+  <string name="txtNewGame" ScaleFactor="1">नया खेल</string>
+  <string name="txtShopOnAmazon" ScaleFactor="1">अमेजन पर खरीदारी कꈆ</string>
+  <string name="txtShopOnTspring" ScaleFactor="1">टीिꀵꁙंग पर खरीदारी कꈆ</string>
+  <string name="txtWiderSelection" ScaleFactor="1">ꀲयापक चयन, िवꈃꀲयापी िशिपंग</string>
+  <string name="txtFollowUs" ScaleFactor="1">हमरा सब के फॉलो कꈆ :</string>
+  <string name="txtTearmAndCondition" ScaleFactor="1">*िनयम एवं शतꈁ लागू..</string>
+  <string name="txtGiveAwayInsta" ScaleFactor="1">इंꀵटाꁁाम फॉलोअसꈁ के लेल िगवअवे*</string>
+  <string name="txtGiveAwayInsta_1" ScaleFactor="1">ऐप के उपयोग क अपन बꀈचा के टैग कꈆ, हम ओकरा इंꀵटाꁁाम पर िरपोꀵट क सकैत छी</string>
+  <!-- New Rate US Start -->
+  <string name="txtTellUs" ScaleFactor="1">एिह खेल के बारे मे अहां के की िवचार अिछ से बताउ?</string>
+  <string name="txtHowIsGame" ScaleFactor="1">खेल केहन अिछ?</string>
+  <string name="txtVeryBad" ScaleFactor="1">खराब</string>
+  <string name="txtVeryGood" ScaleFactor="1">बिढ़यां</string>
+  <string name="txtReviewAndSupport" ScaleFactor="1">हाँ, समीꀁा आ समथꈁन कꈆ</string>
+  <string name="txtReviewAndSupportDetail" ScaleFactor="1">की अहां ꀣले ꀵटोर मे ऐप के समीꀁा क सकय छी? एिह सं दोसर अिभभावक के एिह ऐप के बारे मे पता चलत।</string>
+  <string name="txtVisitGoogeStore" ScaleFactor="1">समीꀁा करबाक लेल गूगल ꀣले ꀵटोर पर जाउ</string>
+  <string name="txtEnjoyGame" ScaleFactor="1">खेल के आनंद िलय?</string>
+  <string name="txtThanksForFeedBack" ScaleFactor="1">ꁙितिꀹया के लेल धꀢयवाद!</string>
+  <!-- New Rate US END -->
+  <!-- New tag for Download limit for Rhymes download Start -->
+  <string name="txtDownloadLimitOver" ScaleFactor="1">डाउनलोड सीमा पहुँिच गेल! वापस आऊ:</string>
+  <string name="txtWasyToSupportUs" ScaleFactor="1">हमरा सब के समथꈁन के तरीका</string>
+  <string name="txtServerCost" ScaleFactor="1">राइꀧस डाउनलोड आ ऐप के रखरखाव में एकटा खचꈁा होइत छैक, जे हम सब खुशी-खुशी भुगतान करैत छी। की अहां दोसर अिभभावक के संग शेयर क बꀈचा तक पहुंचय के हमर िमशन मे सहयोग क सकय छी?</string>
+  <string name="txtGood" ScaleFactor="1">बिढ़यां</string>
+  <string name="txtShareWithFamilyLandscape" ScaleFactor="1">िमꁔ आ पिरवार के संग शेयर कꈆ!</string>
+  <string name="txtShareWithFamily" ScaleFactor="1">िमꁔ आ पिरवार के संग शेयर कꈆ!</string>
+  <string name="txtBtnShare" ScaleFactor="1">शेयर</string>
+  <string name="txtBetter" ScaleFactor="1">बेहतर</string>
+  <string name="txtShareWithSchoolLandscape" ScaleFactor="1">अहंक ꀵकूल के संग शेयर कꈆ!</string>
+  <string name="txtShareWithSchool" ScaleFactor="1">अहंक ꀵकूल के संग शेयर कꈆ!</string>
+  <string name="txtBest" ScaleFactor="1">बिढ़यां</string>
+  <string name="txtFollowUsDownloadLimit" ScaleFactor="1">हमरा सब के फॉलो कꈆ</string>
+  <string name="txtGiveAwayInstaLimitTxt" ScaleFactor="1">इंꀵटाꁁाम फॉलोअसꈁ के िलये िगव-अवे*</string>
+  <string name="txtTearmAndConditionLimit" ScaleFactor="1">*िनयम आ शतꈁ लागू अिछ।</string>
+  <string name="txtShuffleOn" ScaleFactor="1">फेरबदल : चालू</string>
+  <string name="txtShuffleOff" ScaleFactor="1">फेरबदल : बंद</string>
+  <string name="txtRepeatOn" ScaleFactor="1">दोहराउ : चालू</string>
+  <string name="txtRepeatOff" ScaleFactor="1">दोहराउ : बंद</string>
+  <string name="txtRepeatAllOn" ScaleFactor="1">सब दोहराउ : चालू</string>
+  <string name="txtRepeatAllOff" ScaleFactor="1">सब दोहराउ : बंद</string>
+  <string name="txtFavoriteOn" ScaleFactor="1">पसंदीदा में जोड़ा गया</string>
+  <string name="txtFavoriteOff" ScaleFactor="1">पसंदीदा स हटा देल गेल</string>
+  <string name="txtFavoriteRhymes" ScaleFactor="1">पसंदीदा राइꀧस</string>
+  <string name="txtFavoriteRhymesCenter" ScaleFactor="1">[KIDS-NAME]के पसंदीदा तुकबंदी एतय ꁙदिशꈁत होयत।</string>
+  <!-- New tag for Download limit for Rhymes download End -->
+  <string name="txtShareBottomScroll">हमर अꀢय बꀈचाक खेल आजमाउ। अꀢय अिभभावक के संग शेयर क हमरा सब के समथꈁन कꈆ। नवीनतम अपडेट के लेल INSTAGRAM @rvappstudios पर फॉलो कꈆ।</string>
+  <string name="txtInstrumentLock_Setting" ScaleFactor="1">लॉक बटन देखाउ (संगीत कꀁ)</string>
+  <string name="txtHoldToLockInstrument" ScaleFactor="1">होꀰड टू लॉक वाꈈयंꁔ</string>
+  <string name="txtHoldToUnLockInstrument" ScaleFactor="1">होꀰड टू अनलॉक वाꈈयंꁔ</string>
+  <string name="txtInstrumentUnlocked" ScaleFactor="1">वाꈈयंꁔ अनलॉक</string>
+  <string name="txtInstrumentLocked" ScaleFactor="1">वाꈈयंꁔ लॉक</string>
+  <string name="txtFeedback">ꁙितिꀹया</string>
+  <!-- New Settings -->
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">होम</string>
+  <string name="txt_menuoption_settings">सेिटंꀅस</string>
+  <string name="txt_menuoption_shop">ꀵटोर</string>
+  <string name="txt_menuoption_kidsapps">बꀈचों के ऐꀣस</string>
+  <string name="txt_menuoption_parentapps">अिभभावक ऐꀣस</string>
+  <string name="txt_menuoption_worksheets">वकꈁशीꀓस</string>
+  <string name="txt_messagefromdave">से संदेश</string>
+  <string name="txt_messagefromdave1">िववेक</string>
+  <string name="txt_getfeaturedon">पर फीचर कएल जाएत</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txt_tagus">आ हमर सभक कहािनक िहꀵसा बनू</string>
+  <string name="txt_heading_printables">िꁙंटेबꀰस</string>
+  <string name="txt_watchinspirationbehind">बꀈचा सब के ऐप के पाछु के ꁙेरणा देखू!</string>
+  <string name="txt_supportandrate">ऐप के समथꈁन आ मूꀰयांकन कꈆ</string>
+  <string name="txt_followusandhelp">हमरा सब के फॉलो कꈆ आ हमर संदेश के ꁙसार में मदद कꈆ</string>
+  <string name="txt_founderof">(RV AppStudios के संꀵथापक)</string>
+  <string name="txt_getfeatured">इंꀵटाꁁाम पर फीचर कएल गेल अिछ</string>
+  <string name="txt_takeaphoto-videoof">हमर ऐप कें उपयोग करयत या ꁙमाणपꁔ लेवय कें दौरान अपन बꀈचा कें फोटो/वीिडयो खींचूं।</string>
+  <string name="txt_sharetagusonInstagram">शेयर कꈆ आ हमरा सब के इंꀵटाꁁाम पर टैग कꈆ @rvappstudios पर फीचर के मौका के लेल।</string>
+  <string name="txt_watchkidsrhymes">नसꈁरी राइꀧस एवं शैिꀁक वीिडयो देखें।</string>
+  <string name="txt_appsforkidsby">RV AppStudios ꈇारा बꀈचों के िलये ऐꀣस</string>
+  <string name="txt_appsforparentsby">RV AppStudios ꈇारा अिभभावक के िलये ऐꀣस</string>
+  <string name="txt_worksheets">वकꈁशीꀓस</string>
+  <string name="txt_coloringpage">कलिरंग पेज</string>
+  <string name="txt_downloadmoreworksheet">हमर Pinterest पेज स आओर वकꈁशीट डाउनलोड कꈆ</string>
+  <string name="txt_FollowUs">सोशल मीिडया पर हमरा सब के फॉलो कꈆ</string>
+  <string name="txt_FollowUsDesc">हमर Instagram आ Pinterest पेज देखु</string>
+  <string name="txtOurStorySettings">हमरऽ ऐपऽ स॑ बꀈचा िसनी के गेम केरऽ १ करोड़ ४० लाख स॑ भी अिधक मािसक डाउनलोड के साथ, हꀧमं॑ बꀈचा िसनी के शैिꀁक ऐप केरऽ दुिनया केरऽ सबसें बड़ऽ डेवलपर बनी गेलऽ िछयै । आ हम सभ मुꀤत मे द' दैत छी।
+
+से िकयैक? जखन हम िपता बिन गेलहुँ तखन हमरा बुझल छल जे बेटी केँ पैघ होइत-होइत नीक सँ नीक िशꀁा आ अवसर देबाक लेल हम अपन पूरा ꁙयास करब। हमर मानब अिछ जे बहुतो अिभभावक अपन बꀈचा के अपना स बेसी अवसर या बेहतर िशꀁा देबय चाहैत छिथ।
+
+मुदा सब अिभभावक कें पास समय या ꀁमता निह छै की ओ अपन बꀈचाक कें होमवकꈁ मे मदद करय. आ हम अपन बेटी लेल नीक चाहैत छलहुँ, मुदा ई अꀢयाय अिछ जे दुिनया भिरक लाखों बꀈचा केँ बेिसक िशꀁा निह भेटैत छैक आ ने पढ़ब-िलखब सीखबाक ओतबे मौका भेटैत छैक।
+
+हमरा बुझायल जे एकटा ऐप डेवलपर के ꈆप में हमरा एिह पर िकछु करबाक मौका भेटल। - मुनाफा के लेल नै, बिꀰक दुिनया के हर कोना के बꀈचा सब के िगनती, शꀥद आ गिणत जेहन आवꀳयक कौशल के मजेदार तरीका स िसखाबय के काज शुꈆ करय लेल।
+
+यही कारण छै िक हम िकꀕस एजुकेशनल ऐꀣस शाखा शुꈆ करिलयै, जेकरऽ उꈡेꀳय मुꀤत ऐप बनाबै के छै जे बꀈचा िसनी क॑ गेम खेली क॑ ओकरऽ रचनाꀘमकता, ꀵमृित, आꈆ तािकꈁक सोच िवकिसत करै म॑ मदद करै छै ।
+
+एकरा हािसल करय लेल हमरा सभ के ऐप आओर गेम के बꀈचा सभ के लेल सुरिꀁत राखय के जꈆरत अिछ. अꀵतु हम अपन दोसर ऐप डेवलपमेंट िबजनेस सं िमलल मुनाफा के िनवेश किर बꀈचा सभ के लेल शत-ꁙितशत ꁠी ऐप बनेबाक फैसला केलहुं जािह मे कोनो िवꀂापन आओर कोनो इन-एप खरीदारी निह होए. - एिह ऐप सभक उꈡेꀳय माꁔ बꀈचा सभक िहतक लेल अिछ ।
+
+   हमर सबहक जुनून अिछ जे बꀈचा सभ के ꁙी-ꀵकूल लिनꈁंग ऐप के माꀡयम सं नीक शुरुआत करैत देखब. आ बꀈचा सब अपन समुदाय मे पिरवतꈁन के भिवꀴय के नेता बिन जाइत अिछ। हम अहाँक एकरा ꁙित जुनून के ꁙोꀘसािहत करैत छी !</string>
+  <string name="txtPrintableSmall">िꁙंटेबꀰस</string>
+  <string name="txtWatchUsYouTube">हमरा सब के YouTube पर देखु।</string>
+  <string name="txtOurStorySettingsNew">हमर कहानी</string>
+  <string name="txtRateApp">ऐप के मूꀰयांकन कꈆ</string>
+  <string name="txtSubscribeYT">YouTube पर सꀥसꀹाइब कꈆ</string>
+  <string name="txtCheckYTVideo">देखु बꀈचाक राइꀧस आ शैिꀁक वीिडयो</string>
+  <string name="txtWatchNowBtn">अखन देखू</string>
+  <string name="txtContinueBtn">जारी राखू</string>
+  <string name="txtYT_Banner">नसꈁरी राइꀧस एवं िकꀕस गीत, यूꈉूब पर देखु!</string>
+  <string name="txt_DownloadNowCap">अखन डाउनलोड कꈆ</string>
+  <string name="txt_Play_nowCap">आब खेलू</string>
+  <string name="txt_ConnectionErrorMsg1">कोनो इꀢटरनेट कनेꀃशन निह।</string>
+  <string name="txt_ConnectionErrorMsg2">कृपया बाद मे दोबारा ꁙयास कꈆ।</string>
+  <string name="txt_animals">एिनमꀰस</string>
+  <string name="txt_Download">डाउनलोड</string>
+  <string name="txt_SelectRhyme">राइꀧस चुनें</string>
+  <string name="txt_MoreRhymesCap">अिधक राइꀧस</string>
+  <string name="txt_Next">अिगला</string>
+  <string name="txt_Previous">पिहलुका</string>
+  <string name="txtDeleteRhymesSmall">राइꀧस मेटाउ</string>
+  <string name="txtContinue">जारी राखू</string>
+  <string name="txtContinueCaps">जारी राखू</string>
+  <string name="txtReadyBundle">डाउनलोड िकछुए काल मे शुꈆ भ जाएत।</string>
+  <string name="txtDownloadingBundle">भाषा पैक डाउनलोड करब।</string>
+  <string name="txt_kidscaps">नेना सभ</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios आब यूꈉूब पर</string>
+  <!-- YouTube NEW - END -->
+  <string name="txt_songsareinenglish">गीत अंꁁेजी मे अिछ।</string>
+  <string name="txtinspirationbehind">िकꀕस ऐꀣस के पीछे की ꁙेरणा</string>
+  <!-- New Tag -->
+  <string name="txt_downloadcat">डाउनलोड ꁩेणी</string>
+  <string name="txt_downloadcat_desc">एिह स अितिरꀃत ꁩेणी डाउनलोड भ जाएत। की अहाँ एकरा डाउनलोड करय चाहैत छी?</string>
+  <string name="txt_free">ꁠी</string>
+  <string name="txt_selectallmode">सब मोड चुनू</string>
+  <string name="txt_titleaudioissue">ऑिडयो समꀵया के समाधान के लेल एिह चरण के पालन कꈆ</string>
+  <string name="txt_soundandvibration">ꀡविन एवं वाइꁡेशन</string>
+  <string name="txt_soundandeffect">ꀡविन गुणवꈄा एवं ꁙभाव</string>
+  <string name="txt_dolbyatmos">डॉꀰबी एटमोस</string>
+  <string name="txt_dolbyatmos_1">गेिमंग के िलये डॉꀰबी एटमॉस</string>
+  <string name="txt_soundrestartgame">एकर बाद कृपया गेम िरꀵटाटꈁ कꈆ </string>
+  <!-- New Tag -->
+  <string name="txt_skip">छोिड़ देब</string>
+  <string name="txt_wait">रुकू</string>
+  <string name="txt_langdownloaded">भाषा डाउनलोड कएल गेल</string>
+  <string name="txtInternetIssue">धीमा इंटरनेट कनेꀃशन</string>
+  <string name="txt_OurKidsGames">हमर बꀈचा सब के खेल</string>
+  <string name="txt_SuggestedLanguages">सुझाओल गेल भाषा</string>
+  <string name="txt_VisitOurChannel">हमर चैनल पर जाउ</string>
+  <string name="txt_HideButtonsFromMenu">मुꀄय मेनू से बटन िछपाएँ</string>
+  <string name="txt_SelectParentGate">सेिटंग अनलॉक करबाक लेल िवकꀰप चुनू</string>
+  <string name="txt_VisibleMDstng">ꁙदिशꈁत करबाक लेल मोड चुनू</string>
+  <string name="txt_rateThanks">ꁙेम आ सहयोग के लेल धꀢयवाद। हमहूँ अहाँसँ ꁙेम करैत छी!</string>
+  <string name="txt_rateFeedback">धꀢयवाद, अहाँक िवचार सुनब नीक लागत। अपन ꁙितिꀹया हमरा सब के जꈆर िदयौ।</string>
+  <string name="txt_rateLetUsKnow">हमरा सब के बताऊ जे अहाँक बꀈचा के हमर ऐप केहन नीक लगैत अिछ।</string>
+  <string name="txt_rateHappySad">की अहाँ ऐप स खुश छी?</string>
+  <string name="txt_rateHappy">खुश</string>
+  <string name="txt_rateSad">दुखी</string>
+  <string name="txtRateDesc1">ꀣले ꀵटोर मे ऐप के िरꀲयू करय मे कोनो िदꀃकत अिछ? एिह सं दोसर अिभभावक के एिह ऐप के बारे मे जानय मे मदद िमलत।</string>
+  <string name="txtVeryBadCap">बहुत खराब</string>
+  <string name="txtGoodCap">अꀈछा</string>
+  <string name="txtRateAppBtn">हमरा रेट कꈆ</string>
+  <string name="txtRateHdr">हमरा रेट कꈆ</string>
+  <string name="txt_followusandshare">हमरा सब के फॉलो कꈆ आ शेयर कꈆ</string>
+  <string name="txt_textrhymesYT">शैꀁिणक गीत &amp; नसꈁरी राइꀧस</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">बꀈचा सब के लेल टी-शटꈁ</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">बꀈचों के िलये शैिꀁक पुꀵतकें</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">पिहल LUCAS &amp; FRIENDS पुꀵतक</string>
+  <string name="txtAllGamesFree" ScaleFactor="1">(सब खेल ꁠी अिछ आ कोनो िवꀂापन निह)</string>
+  <string name="txt_AllGamesAreFree">(सब खेल ꁠी अिछ आ कोनो िवꀂापन निह)</string>
+  <string name="txt_ContinueIn">### मे जारी राखू।</string>
+  <!-- NO NEED TO DO LOCALIZATION -->
+  <string name="txt_why_free_content1">Math Kids - Add, Subtract, Count, and Learn is a project born out of passion. Our goal is to reach kids across the world to give them a little extra educational advantage regardless of their location or schooling options.</string>
+  <string name="txt_why_free_content2">We want children to learn, which is why we built Math Kids as a full featured app with no third party ads or in-app purchases. It's easy to download and it doesn’t cost a thing, just tap and start the fun.</string>
+  <string name="txt_why_free_content3">Parents can do their part to help, as well. Share this app with friends, family, daycares, and preschools. Post about it on Facebook or Twitter. Even one mention can make a huge difference in a child's life.</string>
+  <string name="txt_why_free_content4">It's tough to find good, kid friendly games these days. We at RV AppStudios are parents ourselves, so we know this challenge firsthand. It’s our goal to keep making free educational apps for kids, but we need your help to spread the word. Together, we can make a difference!</string>
+  <string name="txt_why_free_content5">Thank you for caring about children's education! </string>
+  <string name="txt_why_free_content6">- RV AppStudios Management</string>
+  <!-- Why Its Free Banner Text -->
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">हमर कथा</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">OUR STORY</string>
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">Why Giving Back Is Important?</string>
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">How do we keep our kids' apps free?</string>
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">OUR IMPACT - 400+ Million Downloads Makes a Difference</string>
+  <string name="txtShareSpreadStory" ScaleFactor="1">Share Our Story, Help 
+Spread The Word!</string>
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think 
+about where you want them to be in 10, 20 or 30 
+years. What opportunities do you want them to have 
+in life? A good education? A position from where they 
+can make a positive difference for their families and 
+community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best 
+opportunities we as parents and communities can 
+give them. But not all parents have the time or ability 
+to help their children with their homework. And most 
+of us, as parents, can probably recognize the wish for 
+our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to 
+give my daughter the best education and the best 
+opportunities as she grows up. But at the same time, 
+I felt it was unfair that tens of millions of kids all over the 
+world, would not get the same opportunity for even a basic 
+education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps branch of &lt;b&gt;RV AppStudios&lt;/b&gt; to help children get an early 
+start learning essential skills like counting, spelling, 
+and math… And giving those apps away for &lt;b&gt;FREE!&lt;/b&gt;</string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and 
+having fun! So we develop entertaining &lt;b&gt;FREE&lt;/b&gt; kids’ 
+apps that lets children develop their creativity and test 
+their intelligence with fun jigsaw puzzles, challenging 
+memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming 
+available in all corners of the world. 
+That is our opportunity as app developers to reach 
+and make a positive difference for children 
+who do not have access to schools or books, 
+but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all 
+corners of the world an educational advantage, 
+but especially to teach those kids who otherwise 
+don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills creates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a 
+living doing what we love - developing gaming apps 
+(for adults). Now we want to give back to children 
+around the world by investing our company profits 
+into creating some of the most popular apps for 
+toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more 
+rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or in-app promotions. That’s why we keep our kids’ applications &lt;b&gt;100% AD FREE&lt;/b&gt; and with &lt;b&gt;No in-app&lt;/b&gt;&lt;b&gt;purchases.&lt;/b&gt; The only way we can make preschool learning apps available to all children, is by keeping it 100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us 
+how much their children have developed using our apps 
+and playing our games, it shows us that our tiny 
+contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back 
+and make a difference. Especially that the children 
+getting a head start through pre-school learning apps, 
+becomes the future leaders of change in their 
+communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 400 million people have downloaded 
+our mobile games and Free Kids’ Apps. &lt;b&gt;- Currently&lt;/b&gt;&lt;b&gt; that’s over 15 million downloads every month!&lt;/b&gt; More than 
+two-thirds (14 million) of those downloads come from 
+parents wanting to help their kids begin learning from 
+an early age, effectively reducing the risk of falling 
+behind as they start in school. It’s these millions of 
+children around the world getting a chance for a better 
+future that fuels our passion to continue!</string>
+  <!--  For Tall Devices START -->
+  <string name="txtWhyItsFreeBannerPage1Txt1Tall" ScaleFactor="1">Take a moment to look at your children and think about where you want them to be in 10, 20 or 30 years. What opportunities do you want them to have in life? A good education? A position from where they can make a positive difference for their families and community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2Tall" ScaleFactor="1">Our children are our future, and they deserve the best opportunities we as parents and communities can give them. But not all parents have the time or ability to help their children with their homework. And most of us, as parents, can probably recognize the wish for our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3Tall" ScaleFactor="1">When I became a parent, I knew I would do everything to give my daughter the best education and the best opportunities as she grows up. But at the same time, I felt it was unfair that tens of millions of kids all over the world, would not get the same opportunity for even a basic education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4Tall" ScaleFactor="1">That’s why I decided to launch the educational apps branch of &lt;b&gt;RV AppStudios&lt;/b&gt; to help children get an early start learning essential skills like counting, spelling, and math… And giving those apps away for &lt;b&gt;FREE!&lt;/b&gt;</string>
+  <string name="txtWhyItsFreeBannerPage1Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1Tall" ScaleFactor="1">Children are meant to learn by playing games and having fun! So we develop entertaining     &lt;b&gt;FREE&lt;/b&gt; kids’ apps that lets children develop their creativity and test their intelligence with fun jigsaw puzzles, challenging memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2Tall" ScaleFactor="1">Mobile devices and internet connection is becoming available in all corners of the world. That is our opportunity as app developers to reach and make a positive difference for children who do not have access to schools or books, but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3Tall" ScaleFactor="1">Our apps are developed to give preschoolers from all corners of the world an educational advantage, but especially to teach those kids who otherwise don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4Tall" ScaleFactor="1">Because getting an early start learning universal skills cre-ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1Tall" ScaleFactor="1">My team and I have been blessed to be able to make a living doing what we love - developing gaming apps (for adults). Now we want to give back to children around the world by investing our company profits into creating some of the most popular apps for toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1Tall" ScaleFactor="1">- We simply find making a difference much more rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2Tall" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or in-app promotions. That’s why we keep our kids’ applications &lt;b&gt;100% AD FREE&lt;/b&gt; and with &lt;b&gt;NO in-app purchases.&lt;/b&gt; The only way we can make preschool learning apps available to all children, is by keeping it 100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3Tall" ScaleFactor="1">Every time we read reviews from happy parents, telling us how much their children have developed using our apps and playing our games, it shows us that our tiny contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4Tall" ScaleFactor="1">We hope our efforts can inspire others to give back and make a difference. Especially that the children getting a head start through pre-school learning apps, becomes the future leaders of change in their communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1Tall" ScaleFactor="1">So far, more than 400 million people have downloaded our mobile games and Free Kids’ Apps. &lt;b&gt;- Currently that’s over 15 million downloads every month!&lt;/b&gt; More than two-thirds (12 million) of those downloads come from parents wanting to help their kids begin learning from an early age, effectively reducing the risk of falling behind as they start in school. It’s these millions of children around the world getting a chance for a better future that fuels our passion to continue!</string>
+  <!-- For Tall Devices END -->
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="Word_Search" ScaleFactor="1">Word Search</string>
+  <string name="Jigsaw_Puzzles_Clash" ScaleFactor="1">Jigsaw Puzzles</string>
+  <string name="Balloon_Paradise" ScaleFactor="1">Balloon Paradise</string>
+  <string name="Christmas_Cookie" ScaleFactor="1">Christmas Cookie</string>
+  <string name="Fruit_Cube_Blast" ScaleFactor="1">Fruit Cube Blast</string>
+  <string name="Gummy_Paradise" ScaleFactor="1">Gummy Paradise</string>
+  <string name="Ice_Cream_Paradise" ScaleFactor="1">Ice Cream Paradise</string>
+  <string name="Pastry_Pop_Blast" ScaleFactor="1">Pastry Pop Blast</string>
+  <string name="Find_The_Differences" ScaleFactor="1">Find The Differences</string>
+  <string name="4_Pics_1_Word" ScaleFactor="1">Pics - Guess the word</string>
+  <string name="2_Pics_1_Word" ScaleFactor="1">Word Pics - Word Games</string>
+  <string name="Cake_Blast" ScaleFactor="1">Cake Blast</string>
+  <string name="Jewel_Gem" ScaleFactor="1">Jewel Gem</string>
+  <string name="Jigsaw_Puzzles_Hexa" ScaleFactor="1">Jigsaw Puzzles Hexa</string>
+  <string name="Odd_One" ScaleFactor="1">Find The Difference</string>
+  <string name="Color_Hexa" ScaleFactor="1">Block Puzzle</string>
+  <string name="txtShareFamily1" ScaleFactor="1">Found a fantastic new app that's perfect for teaching kids some of the basics. Completely free, no ads or anything!</string>
+  <string name="txtShareFamily2" ScaleFactor="1">Hey! Just wanted to reach out and share one of my favorite apps with you. It's perfect for helping kids learn, and it's completely free! </string>
+  <string name="txtShareSchool1" ScaleFactor="1">I've been using this smart, safe, and completely free learning app with my kids. I think other parents (and teachers!) would enjoy using it, too. No ads and no purchases, just free educational content!</string>
+  <string name="txtShareSchool2" ScaleFactor="1">My kids love using this free educational app at home. No ads, no payments, just fun learning games. I thought some of the teachers and parents would like it, too!</string>
+  <!-- T-Shirts Shop - START -->
+  <string name="txtWaysToSupportUs" ScaleFactor="1">Ways to Support Us</string>
+  <string name="txtTshirtSizeHdr" ScaleFactor="1">T-shirt Sizes For Kids &amp; Parents</string>
+  <string name="txtTshirtSizeDesc" ScaleFactor="1">Reward your child with a t-shirt, and support us :)</string>
+  <string name="txtTshirtSupportPopup" ScaleFactor="1">The best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV &amp; newspapers).</string>
+  <string name="txtVisitStoreDesc" ScaleFactor="1">Visit the store for more awesome t-shirts.</string>
+  <string name="txtVisitStoreBtn" ScaleFactor="1">Visit Store</string>
+  <string name="txtBuyTshirtHdr" ScaleFactor="1">T-shirts for Parents and Kids</string>
+  <string name="txtBuyTshirtDesc" ScaleFactor="1">Why not reward your child by buying T-shirts and show that you love the characters.</string>
+  <string name="txtBuyTshirtBtn" ScaleFactor="1">Shop Now</string>
+  <string name="txtShopBtn" ScaleFactor="1">Shop</string>
+  <string name="txtShareCap" ScaleFactor="1">SHARE</string>
+  <!-- T-Shirts Shop - END -->
+  <string name="txtShareNow1">SUPPORT KIDS EDUCATION</string>
+  <string name="txtShareNow2">Please share and support kids education. Tell parents, teachers, schools and non-profits. Thank you!</string>
+  <string name="txtShareNow3">Your reviews and support inspire us to create more free kids apps.</string>
+  <string name="txtShareNow4">Support us in our goal of helping 1 billion kids!</string>
+  <string name="txtShareNow">Share Now</string>
+  <string name="txt_FBShareText">The best way for kids to learn addition, subtraction, counting and math! Download now.</string>
+  <string name="txt_WhatsappShareText">Math Kids is a free educational learning game that helps pre-K children learn to count, add, and subtract, all for FREE!</string>
+  <string name="txt_TwitterShareText">Math Kids is a fun and free way for kindergarten kids to learn counting and #math skills. Download now.</string>
+  <string name="txt_GmailSubject">Free educational game for kids - thought you would like it!</string>
+  <string name="txt_GmailShareText_1">Math Kids is a free educational learning game that helps pre-K children learn to count, add, and subtract.</string>
+  <string name="txt_GmailShareText_2">Best of all, Math Kids is absolutely free on iOS and Android, with no third party ads, paywalls, or other distractions.</string>
+  <string name="txt_GmailShareText_3">Download now and see just how much your child can learn.</string>
+  <string name="txt_GeneralShareText">Math Kids is the best way for kids to learn addition, subtraction, counting and math. Download now</string>
+  <!--New WhyFree-->
+  <string name="txtWhyFreeTitle1">FREE EDUCATION</string>
+  <string name="txtWhyFreeDesc1">Education is important for young minds. Unfortunately, many children in cities, towns, and remote areas around the world have poor access to quality learning materials. With this app, we can make a difference.</string>
+  <string name="txtWhyFreeTitle2">SHARING</string>
+  <string name="txtWhyFreeDesc2">Technology can help us reach children across the globe and give them a head start with free educational tools. You can help by sharing this app with other parents, daycares, non-profits, and friends. All it takes is a few seconds to change the lives of countless children.</string>
+  <string name="txtWhyFreeTitle3">GIFT OF LEARNING</string>
+  <string name="txtWhyFreeDesc3">We built our educational apps for one reason: to help kids learn. We're parents ourselves, and we know how difficult it is to find teaching materials that children enjoy. This app is our way of helping kids discover the joys of learning and empower them through education.</string>
+  <!--Quick Facts-->
+  <string name="txtQuickFacts">Quick Facts</string>
+  <string name="txtShareToSupport">Share if you support education</string>
+  <string name="txt1MUsers">1 MILLION MONTHLY APP USERS AND COUNTING</string>
+  <string name="txtQuickFact1">25,000,000 kids have never attended primary school.</string>
+  <string name="txtQuickFact2">131 million girls worldwide are out of school (2015).</string>
+  <string name="txtQuickFact3">274 million primary school children worldwide are not learning basic foundational skills necessary to lead productive and healthy lives.</string>
+  <string name="txtQuickFact4">Education is the most powerful weapon which you can use to change the world. - Nelson Mandela</string>
+  <string name="txtQuickFact5">150 million children ages 3 to 5 who do not have access to pre-primary education.</string>
+  <string name="txtQuickFact6">Education = the key to unlock the limitless potential.</string>
+  <!-- Pavan Joshi - screen shot PDF  -->
+  <string name="txt_dear_Parents">Dear parents,</string>
+  <string name="txt_dear_parent_txt1">Jigsaw Puzzles Clash is our latest game built for family-friendly entertainment. It includes hundreds of free puzzles, two jigsaw modes, custom puzzle creation, and both single and multiplayer options.</string>
+  <string name="txt_dear_parent_txt2">We have not included a link here because the game is not listed under Google Family. You can find it by searching for "Jigsaw Puzzles Clash" in the Google Play Store</string>
+  <string name="txt_dear_parent_txt3">We went out of our way to make sure the new game is a fun experience. It's free to download, too, so grab it and enjoy!</string>
+  <string name="txt_dear_parent_txt4">Thanks for your support!</string>
+  <string name="txtPassionProjectHeader">Our Mission</string>
+  <string name="txtPassionProjectDesc">Our kids apps are our #PassionProject and our mission is to create amazing free kids apps with no ads or paywall. If you support our cause, we would really appreciate your support by sharing app!</string>
+  <string name="txtPassionProjectShare">Share if you support education</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 12 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txtSelectLanguageInfo">Do you want to learn in ### or English?</string>
+  <string name="txt_Lang_EN">English</string>
+  <string name="txt_Lang_FR">Français 
+(French)</string>
+  <string name="txt_Lang_PT">Português 
+(Portuguese)</string>
+  <string name="txt_Lang_ES">Español 
+(Spanish)</string>
+  <string name="txt_Lang_RU">Русский (Russian)</string>
+  <string name="txt_Lang_NL">Nɛðərləndz 
+(Dutch)</string>
+  <string name="txt_Lang_IT">Italiano 
+(Italian)</string>
+  <string name="txt_Lang_DE">Deutsch 
+(German)</string>
+  <string name="txt_Lang_ZHSI">简体中文 
+(Chinese Simplified)</string>
+  <string name="txt_Lang_ZHTR">繁體中文 
+(Chinese Traditional)</string>
+  <string name="txt_Lang_HI">िहꀢदी(Hindi)</string>
+  <string name="txt_Lang_MR">मराठी (Marathi)</string>
+  <string name="txt_Lang_JA">日本語 
+(Japanese)</string>
+  <string name="txt_Lang_IN">Bahasa Indonesia 
+(Indonesian)</string>
+  <string name="txt_Lang_DA">Dansk 
+(Danish)</string>
+  <string name="txt_Lang_KO">한국어 
+(Korean)</string>
+  <string name="txt_Lang_NO">Norsk 
+(Norwegian)</string>
+  <string name="txt_Lang_FI">Suomi 
+(Finnish)</string>
+  <string name="txt_Lang_SV">Svenska 
+(Swedish)</string>
+  <string name="txt_Lang_TR">Türkçe (Turkish)</string>
+  <string name="txt_Lang_VI">Tiếng Việt 
+(Vietnamese)</string>
+  <string name="txt_Lang_CS">Čeština 
+(Czech)</string>
+  <string name="txt_Lang_MS">Bahasa Melayu 
+(Malay)</string>
+  <string name="txt_Lang_EL">Ελληνικά 
+(Greek)</string>
+  <string name="txt_Lang_PL">Polski 
+(Polish)</string>
+  <string name="txt_Lang_TH">ภาษาไทย 
+(Thai)</string>
+  <string name="txt_Lang_HU">magyar (Hungarian)</string>
+  <string name="txt_Lang_RO">Limba română 
+(Romanian)</string>
+  <string name="txt_Lang_AF">Afrikaans 
+(Afrikaans)</string>
+  <string name="txt_Lang_SW">Kiswahili (Swahili)</string>
+  <string name="txt_Lang_ZU">isiZulu 
+(Zulu)</string>
+  <string name="txt_Lang_RU">Русский (Russian)</string>
+  <string name="txt_Lang_TR">Türkçe (Turkish)</string>
+  <string name="txt_Lang_AR">ﺍﻟﻌﺮﺑﻴﺔ  (Arabic)</string>
+  <string name="txt_Lang_BG">български (Bulgarian)</string>
+  <string name="txt_Lang_CA">català (Catalan)</string>
+  <string name="txt_Lang_HR">hrvatski (Croatian)</string>
+  <string name="txt_Lang_FIL">Filipino (Pilipinas)</string>
+  <string name="txt_Lang_HU">magyar (Hungarian)</string>
+  <string name="txt_Lang_LT">lietuvių kalba (Lithuanian)</string>
+  <string name="txt_Lang_NE">नेपाली (Nepali)</string>
+  <string name="txt_Lang_FA">فارسی (Persian)</string>
+  <string name="txt_Lang_SR">српски (Serbian)</string>
+  <string name="txt_Lang_SK">slovenčina (Slovak)</string>
+  <string name="txt_Lang_SW">Kiswahili (Swahili)</string>
+  <string name="txt_Lang_UK">Українська (Ukrainian)</string>
+  <string name="txt_Lang_EU">Euskara (Basque)</string>
+  <string name="txt_Lang_ET">eesti keel (Estonian)</string>
+  <string name="txt_Lang_LV">latviešu valoda (Latvian)</string>
+  <string name="txt_Lang_SL">slovenščina (Slovenian)</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_Kezako" ScaleFactor="1">Word Spin: Word Games</string>
+  <string name="txt_Pieces" ScaleFactor="1">Puzzles: Jigsaw Puzzle Games</string>
+  <string name="Apple">Apple</string>
+  <string name="Ball">Ball</string>
+  <string name="Balloon">Balloon</string>
+  <string name="Banana">Banana</string>
+  <string name="Bath tub">Bathtub</string>
+  <string name="Bed">Bed</string>
+  <string name="Bib">Bib</string>
+  <string name="Bird">Bird</string>
+  <string name="Biscuit">Biscuit</string>
+  <string name="Book">Book</string>
+  <string name="Bottle">Bottle</string>
+  <string name="Bus">Bus</string>
+  <string name="Car">Car</string>
+  <string name="Carpet">Carpet</string>
+  <string name="Cat">Cat</string>
+  <string name="Chair">Chair</string>
+  <string name="Chocolate">Chocolate</string>
+  <string name="Clock">Clock</string>
+  <string name="Cloud">Cloud</string>
+  <string name="Comb">Comb</string>
+  <string name="Crib">Crib</string>
+  <string name="Cupcake">Cupcake</string>
+  <string name="Dog">Dog</string>
+  <string name="Doll">Doll</string>
+  <string name="Drum">Drum</string>
+  <string name="Egg">Egg</string>
+  <string name="Fan">Fan</string>
+  <string name="Fish">Fish</string>
+  <string name="Flower">Flower</string>
+  <string name="Glass">Glass</string>
+  <string name="Gloves">Gloves</string>
+  <string name="Hat">Hat</string>
+  <string name="Juice">Juice</string>
+  <string name="Lamp">Lamp</string>
+  <string name="Laptop">Laptop</string>
+  <string name="Milk">Milk</string>
+  <string name="Milk bottle">Milk Bottle</string>
+  <string name="Mobile">Mobile</string>
+  <string name="Mug">Mug</string>
+  <string name="Piano">Piano</string>
+  <string name="Pillow">Pillow</string>
+  <string name="Plate">Plate</string>
+  <string name="Potty tub">Potty Tub</string>
+  <string name="Rain">Rain</string>
+  <string name="Soap">Soap</string>
+  <string name="Socks">Socks</string>
+  <string name="Spoon">Spoon</string>
+  <string name="Stroller">Stroller</string>
+  <string name="T shirt">T-Shirt</string>
+  <string name="Table">Table</string>
+  <string name="Teddy bear">Teddy Bear</string>
+  <string name="Teether">Teether</string>
+  <string name="Tooth brush">Toothbrush</string>
+  <string name="Towel">Towel</string>
+  <string name="Tree">Tree</string>
+  <string name="TV">TV</string>
+  <string name="Xylophone">Xylophone</string>
+  <string name="Buffalo">Buffalo</string>
+  <string name="Camel">Camel</string>
+  <string name="Cow">Cow</string>
+  <string name="Donkey">Donkey</string>
+  <string name="Goat">Goat</string>
+  <string name="Horse">Horse</string>
+  <string name="Mouse">Mouse</string>
+  <string name="Ox">Ox</string>
+  <string name="Pig">Pig</string>
+  <string name="Rabbit">Rabbit</string>
+  <string name="Sheep">Sheep</string>
+  <string name="Squirrel">Squirrel</string>
+  <string name="Yak">Yak</string>
+  <string name="Bear">Bear</string>
+  <string name="Cheetah">Cheetah</string>
+  <string name="Deer">Deer</string>
+  <string name="Elephant">Elephant</string>
+  <string name="Fox">Fox</string>
+  <string name="Giraffe">Giraffe</string>
+  <string name="Gorilla">Gorilla</string>
+  <string name="Hamster">Hamster</string>
+  <string name="Hedgehog">Hedgehog</string>
+  <string name="Hippopotamus">Hippopotamus</string>
+  <string name="Kangaroo">Kangaroo</string>
+  <string name="Koala">Koala</string>
+  <string name="Lemur">Lemur</string>
+  <string name="Leopard">Leopard</string>
+  <string name="Lion">Lion</string>
+  <string name="Monkey">Monkey</string>
+  <string name="Panda">Panda</string>
+  <string name="Polar bear">Polar Bear</string>
+  <string name="Rat">Rat</string>
+  <string name="Rhinoceros">Rhinoceros</string>
+  <string name="Snake">Snake</string>
+  <string name="Tiger">Tiger</string>
+  <string name="Wolf">Wolf</string>
+  <string name="Zebra">Zebra</string>
+  <string name="Crab">Crab</string>
+  <string name="Crocodile">Crocodile</string>
+  <string name="Dolphin">Dolphin</string>
+  <string name="Jellyfish">Jellyfish</string>
+  <string name="Octopus">Octopus</string>
+  <string name="Puffer fish">Pufferfish</string>
+  <string name="Sea lion">Sea Lion</string>
+  <string name="Sea turtle">Sea Turtle</string>
+  <string name="Seahorse">Seahorse</string>
+  <string name="Seal">Seal</string>
+  <string name="Shark">Shark</string>
+  <string name="Shrimp">Shrimp</string>
+  <string name="Starfish">Starfish</string>
+  <string name="Walrus">Walrus</string>
+  <string name="Whale">Whale</string>
+  <string name="Goldfish">Goldfish</string>
+  <string name="Ant">Ant</string>
+  <string name="Beetle">Beetle</string>
+  <string name="Butterfly">Butterfly</string>
+  <string name="Caterpillar">Caterpillar</string>
+  <string name="Cockroach">Cockroach</string>
+  <string name="Cricket">Cricket</string>
+  <string name="Dragonfly">Dragonfly</string>
+  <string name="Frog">Frog</string>
+  <string name="Grasshopper">Grasshopper</string>
+  <string name="Honey bee">Bee</string>
+  <string name="Housefly">Housefly</string>
+  <string name="Ladybird">Ladybird</string>
+  <string name="Mosquito">Mosquito</string>
+  <string name="Snail">Snail</string>
+  <string name="Spider">Spider</string>
+  <string name="Bat">Bat</string>
+  <string name="Crow">Crow</string>
+  <string name="Cuckoo">Cuckoo</string>
+  <string name="Dove">Dove</string>
+  <string name="Duck">Duck</string>
+  <string name="Eagle">Eagle</string>
+  <string name="Flamingo">Flamingo</string>
+  <string name="Goose">Goose</string>
+  <string name="Hen">Hen</string>
+  <string name="Kingfisher">Kingfisher</string>
+  <string name="Kite">Kite</string>
+  <string name="Nightingale">Nightingale</string>
+  <string name="Ostrich">Ostrich</string>
+  <string name="Owl">Owl</string>
+  <string name="Parrot">Parrot</string>
+  <string name="Peacock">Peacock</string>
+  <string name="Peahen">Peahen</string>
+  <string name="Penguin">Penguin</string>
+  <string name="Pigeon">Pigeon</string>
+  <string name="Quail">Quail</string>
+  <string name="Robin">Robin</string>
+  <string name="Rooster">Rooster</string>
+  <string name="Sparrow">Sparrow</string>
+  <string name="Starling">Starling</string>
+  <string name="Swallow">Swallow</string>
+  <string name="Swan">Swan</string>
+  <string name="Toucan">Toucan</string>
+  <string name="Vulture">Vulture</string>
+  <string name="Waxwing">Waxwing</string>
+  <string name="Weaver bird">Weaver Bird</string>
+  <string name="Woodpecker">Woodpecker</string>
+  <string name="Apricot">Apricot</string>
+  <string name="Avocado">Avocado</string>
+  <string name="Blackberry">Blackberry</string>
+  <string name="Blueberry">Blueberry</string>
+  <string name="Cherry">Cherry</string>
+  <string name="Coconut">Coconut</string>
+  <string name="Dragon fruit">Dragon Fruit</string>
+  <string name="Grapes">Grapes</string>
+  <string name="Guava">Guava</string>
+  <string name="Kiwi">Kiwi</string>
+  <string name="Lemon">Lemon</string>
+  <string name="Lime">Lime</string>
+  <string name="Mango">Mango</string>
+  <string name="Orange">Orange</string>
+  <string name="Papaya">Papaya</string>
+  <string name="Peach">Peach</string>
+  <string name="Pear">Pear</string>
+  <string name="Pineapple">Pineapple</string>
+  <string name="Plum">Plum</string>
+  <string name="Pomegranate">Pomegranate</string>
+  <string name="Strawberry">Strawberry</string>
+  <string name="Watermelon">Watermelon</string>
+  <string name="Beet root">Beetroot</string>
+  <string name="Broccoli">Broccoli</string>
+  <string name="Cabbage">Cabbage</string>
+  <string name="Carrot">Carrot</string>
+  <string name="Cauliflower">Cauliflower</string>
+  <string name="Cucumber">Cucumber</string>
+  <string name="Eggplant">Eggplant</string>
+  <string name="Garlic">Garlic</string>
+  <string name="Ginger">Ginger</string>
+  <string name="Green bean">Green Bean</string>
+  <string name="Green chili">Green Chili</string>
+  <string name="Kale">Kale</string>
+  <string name="Lettuce">Lettuce</string>
+  <string name="Olives">Olives</string>
+  <string name="Onion">Onion</string>
+  <string name="Peas">Peas</string>
+  <string name="Potato">Potato</string>
+  <string name="Pumpkin">Pumpkin</string>
+  <string name="Red chili">Red Chili</string>
+  <string name="Red pepper">Red Pepper</string>
+  <string name="Spinach">Spinach</string>
+  <string name="Sweet corn">Sweet Corn</string>
+  <string name="Sweet potato">Sweet Potato</string>
+  <string name="Tomato">Tomato</string>
+  <string name="Yellow pepper">Yellow Pepper</string>
+  <string name="Bread">Bread</string>
+  <string name="Spaghetti">Spaghetti</string>
+  <string name="Bun">Bun</string>
+  <string name="Burger">Burger</string>
+  <string name="Butter">Butter</string>
+  <string name="Cake">Cake</string>
+  <string name="Candy">Candy</string>
+  <string name="Cheese">Cheese</string>
+  <string name="Cookie">Cookie</string>
+  <string name="Doughnut">Doughnut</string>
+  <string name="Ice">Ice</string>
+  <string name="Jam">Jam</string>
+  <string name="Pastry">Pastry</string>
+  <string name="Pie">Pie</string>
+  <string name="Pizza">Pizza</string>
+  <string name="Popcorn">Popcorn</string>
+  <string name="Rice">Rice</string>
+  <string name="Salad">Salad</string>
+  <string name="Sandwich">Sandwich</string>
+  <string name="Ice cream">Ice Cream</string>
+  <string name="Board">Board</string>
+  <string name="Bubble">Bubble</string>
+  <string name="Cap">Cap</string>
+  <string name="Diaper">Diaper</string>
+  <string name="Gift">Gift</string>
+  <string name="Globe">Globe</string>
+  <string name="Hammer">Hammer</string>
+  <string name="Hut">Hut</string>
+  <string name="Igloo">Igloo</string>
+  <string name="Joker">Joker</string>
+  <string name="Map">Map</string>
+  <string name="Net">Net</string>
+  <string name="Nut">Nut</string>
+  <string name="Paper">Paper</string>
+  <string name="Park">Park</string>
+  <string name="Piggy bank">Piggy Bank</string>
+  <string name="Pin">Pin</string>
+  <string name="Sandcastle">Sandcastle</string>
+  <string name="Slide">Slide</string>
+  <string name="Snow">Snow</string>
+  <string name="Swing">Swing</string>
+  <string name="Zip">Zip</string>
+  <string name="Backpack">Backpack</string>
+  <string name="Bag">Bag</string>
+  <string name="Bell">Bell</string>
+  <string name="Bin">Bin</string>
+  <string name="Blanket">Blanket</string>
+  <string name="Box">Box</string>
+  <string name="Bowl">Bowl</string>
+  <string name="Bulb">Bulb</string>
+  <string name="Can">Can</string>
+  <string name="Computer">Computer</string>
+  <string name="Cup">Cup</string>
+  <string name="Door">Door</string>
+  <string name="Flower pot">Flower Pot</string>
+  <string name="Fork">Fork</string>
+  <string name="House">House</string>
+  <string name="Jar">Jar</string>
+  <string name="Jug">Jug</string>
+  <string name="Key">Keys</string>
+  <string name="Knife">Knife</string>
+  <string name="Light">Light</string>
+  <string name="Lock">Lock</string>
+  <string name="Mattress">Mattress</string>
+  <string name="Mirror">Mirror</string>
+  <string name="Room">Room</string>
+  <string name="Shampoo">Shampoo</string>
+  <string name="Shower cap">Shower Cap</string>
+  <string name="Sofa">Sofa</string>
+  <string name="Spout cup">Spout Cup</string>
+  <string name="Toothpaste">Toothpaste</string>
+  <string name="Umbrella">Umbrella</string>
+  <string name="Vase">Vase</string>
+  <string name="Wardrobe">Wardrobe</string>
+  <string name="Window">Window</string>
+  <string name="Airplane">Airplane</string>
+  <string name="Ambulance">Ambulance</string>
+  <string name="Bicycle">Bicycle</string>
+  <string name="Boat">Boat</string>
+  <string name="Cable car">Cable Car</string>
+  <string name="Digger">Digger</string>
+  <string name="Fire engine">Fire Engine</string>
+  <string name="Fire truck">Fire Truck</string>
+  <string name="Helicopter">Helicopter</string>
+  <string name="Jeep">Jeep</string>
+  <string name="Motorcycle">Motorcycle</string>
+  <string name="Police car">Police Car</string>
+  <string name="Rickshaw">Rickshaw</string>
+  <string name="Scooter">Scooter</string>
+  <string name="Ship">Ship</string>
+  <string name="Skateboard">Skateboard</string>
+  <string name="Taxi">Taxi</string>
+  <string name="Tractor">Tractor</string>
+  <string name="Train">Train</string>
+  <string name="Truck">Truck</string>
+  <string name="Van">Van</string>
+  <string name="Wagon">Wagon</string>
+  <string name="Yacht">Yacht</string>
+  <string name="Rocket">Rocket</string>
+  <string name="Accordion">Accordion</string>
+  <string name="Bugle">Bugle</string>
+  <string name="Cornet">Cornet</string>
+  <string name="Cymbal">Cymbal</string>
+  <string name="Flute">Flute</string>
+  <string name="French horn">French Horn</string>
+  <string name="Guitar">Guitar</string>
+  <string name="Harp">Harp</string>
+  <string name="Maracas">Maracas</string>
+  <string name="Saxophone">Saxophone</string>
+  <string name="Tambourine">Tambourine</string>
+  <string name="Triangle bell">Triangle Bell</string>
+  <string name="Tuba">Tuba</string>
+  <string name="Violin">Violin</string>
+  <string name="Trumpet">Trumpet</string>
+  <string name="Bud">Bud</string>
+  <string name="Leaf">Leaf</string>
+  <string name="Rainbow">Rainbow</string>
+  <string name="River">River</string>
+  <string name="Sea">Sea</string>
+  <string name="Sky">Sky</string>
+  <string name="Star">Star</string>
+  <string name="Sun">Sun</string>
+  <string name="Daisy">Daisy</string>
+  <string name="Jasmine">Jasmine</string>
+  <string name="Lavender">Lavender</string>
+  <string name="Lily">Lily</string>
+  <string name="Lotus">Lotus</string>
+  <string name="Marigold">Marigold</string>
+  <string name="Orchid">Orchid</string>
+  <string name="Rose">Rose</string>
+  <string name="Sunflower">Sunflower</string>
+  <string name="Tulip">Tulip</string>
+  <string name="Blocks">Blocks</string>
+  <string name="Dart">Dart</string>
+  <string name="Dice">Dice</string>
+  <string name="Dice">Dice</string>
+  <string name="Pinwheel">Pinwheel</string>
+  <string name="Plane">Plane</string>
+  <string name="Racket">Racket</string>
+  <string name="Rattle">Rattle</string>
+  <string name="Ring">Ring</string>
+  <string name="Toy horse">Toy Horse</string>
+  <string name="Whistles">Whistle</string>
+  <string name="Wobble toy">Wobble Toy</string>
+  <string name="Boot">Boot</string>
+  <string name="Coat">Coat</string>
+  <string name="Dress">Dress</string>
+  <string name="Frock">Frock</string>
+  <string name="Pant">Pant</string>
+  <string name="Scarf">Scarf</string>
+  <string name="Shirt">Shirt</string>
+  <string name="Shoes">Shoes</string>
+  <string name="Skirt">Skirt</string>
+  <string name="Slipper">Slipper</string>
+  <string name="Sweater">Sweater</string>
+  <string name="Zero">शूꀢय</string>
+  <string name="One">एक</string>
+  <string name="Two">दू</string>
+  <string name="Three">तीन</string>
+  <string name="Four">चैर</string>
+  <string name="Five">पांच</string>
+  <string name="Six">छो</string>
+  <string name="Seven">सात</string>
+  <string name="Eight">आठ</string>
+  <string name="Nine">नो</string>
+  <string name="Ten">Ten</string>
+  <string name="Eleven">Eleven</string>
+  <string name="Twelve">Twelve</string>
+  <string name="Thirteen">Thirteen</string>
+  <string name="Fourteen">Fourteen</string>
+  <string name="Fifteen">Fifteen</string>
+  <string name="Sixteen">Sixteen</string>
+  <string name="Seventeen">Seventeen</string>
+  <string name="Eighteen">Eighteen</string>
+  <string name="Nineteen">Nineteen</string>
+  <string name="Twenty">Twenty</string>
+  <string name="title_IndianLanguages">भारतीय भाषाएँ</string>
+  <string name="title_OtherLanguages">अꀢय भाषाएँ</string>
+  <string name="txt_ContinueWithEnglish">Continue In English</string>
+  <string name="txt_EnglishWord">अंꁁेजी</string>
+  <!-- New Tags for Latest Shop,Onboarding -->
+  <string name="txtYouTube">YouTube</string>
+  <string name="Sendfeedback" ScaleFactor="1">ꁙितिꀹया भेजें</string>
+  <string name="txt_TranslationFeedback">अनुवाद सुझाव</string>
+  <string name="txt_TranslationFeedbackInfo">अनुवादक गलतीक सूचना िदयौक। कृपया कोनो संवेदनशील जानकारी साझा निह कꈆ।</string>
+  <string name="FindOurApp" ScaleFactor="1">हमारे ऐꀣस खोजने के िलए RV Appstudios िलखें</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios is on YouTube</string>
+  <string name="english_name">अंꁁेज़ी</string>
+  <string name="UseOurApps">बꀈचे हर महीने हमारे शैिꀁक ऐꀣस का उपयोग करते हैं।</string>
+  <string name="txt_OurImpact">हमर ꁙभाव</string>
+  <string name="txt_OurImpactDesc" ischangehindiplugin="0">RV AppStudios हमर मुꈅत िकꀕस ऐꀣस के साथ हर महीना &lt;color=#EB0000&gt;14,000,000&lt;/color&gt; सं बेिस बꀈचाक कें िशिꀁत करयत छै.</string>
+  <string name="Lucas_Room" ScaleFactor="1">लुकास कमरा</string>
+  <string name="Intro_Text" ScaleFactor="1">नवीनतम समाचार के लेल RVAppStudios.com पर जाऊ!</string>
+  <string name="GiphyStickers" ScaleFactor="1">एिनमेटेड GIFs &amp; Stickers आब उपलꀥध अिछ !</string>
+  <string name="GiphyTenor" ScaleFactor="1">अपन GIF कीबोडꈁ मे @RVAppStudios खोजू</string>
+  <string name="txtChristmasMode" ScaleFactor="1">वꀵतु खोजें</string>
+  <string name="Impact_together">ꁙभाव हम िमलकर बना सकते हैं</string>
+  <string name="For_Parents">माता-िपता के िलये</string>
+  <string name="Message_Parents">माता-िपता के िलये संदेश</string>
+  <string name="MessageForAdult1">हमरा सब मे स ꁙꀘयेक के एकटा अलग ꁙितभा अिछ। हम ऐप बनबैत छी। अहाँ एकटा गजब के िशꀁक, डॉꀃटर, कलाकार आिद भ सकैत छी जेना हम जे हमरा नीक लगैत अिछ से मुꀤत में शेयर क रहल छी, आशा अिछ जे हम अहाँ के अपन हुनर साझा करय लेल ꁙेिरत करब। दोसर के मदद करला सं अहां के नीक लागैत अिछ आओर दोसर के ꁙेरणा िमलैत अिछ. हम सब िमल क जे ꁙभाव डाल सकैत छी तािह पर िवचार कꈆ! Lucas &amp; Friends उꈡेꀳय लोक मे नीक केँ ꁙेिरत करब अिछ। अपने सब अपन तरीका स दोसर के वापस द क हमरा सब के सहयोग करी।
+</string>
+  <string name="txtSelectBoat">नाव चुनें</string>
+  <string name="OurImpactKids1">बꀈचा हमर ऐप के इꀵतेमाल केलक अिछ</string>
+  <string name="OurImpactKids">१ अरब</string>
+  <string name="Storage_low">पयꈁाꀣत भंडारणक जगह निह</string>
+  <string name="txtLanguages">भाषाएँ</string>
+  <string name="Books_Tshirts">पुꀵतकें एवं &amp; टी-शटꈁ</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends : सीखब मजेदार आ सुलभ बनेबाक एकटा िमशन ! मुꀤत शैिꀁक ऐप, कोनो िवꀂापन निह, किहयो कोनो शुꀰक निह – बस बꀈचा सभक लेल शुꈐ, आनꀢददायक सीखब।</string>
+  <string name="FunGames">मजेदार गेम</string>
+  <string name="RateUsNew">की अहाँ सब के हमर सबहक खेल के मजा आिब रहल अिछ? अहां के समीꀁा हमर िमशन आओर ꁠी ऐप के दोसर अिभभावक तक पहुंचाबय मे मदद करैत अिछ.</string>
+  <string name="txtShopingCartMode" ScaleFactor="1">सुपरमाकꈁेट</string>
+  <string name="txtUserChangeMsg1">बꀈचाक ꁙोफाइल सफलतापूवꈁक बदिल गेल।</string>
+  <!-- New Tags for Apparel -->
+  <string name="Apparel_Accessories">पिरधान आ सहायक</string>
+  <string name="best_Seller">बेꀵट सेलर</string>
+  <string name="we_Inspire">हम लोक मे नीक के ꁙेिरत करैत छी</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends िबना िवꀂापन या ऐप में खरीदारी के पैशन ꁙोजेꀃट के ꈆप में मुꀤत शैिꀁक िकꀕस ऐप के साथ शुꈆ करलकै. हम दुिनया मे नीक करबाक, वापस देबाक, आ ꁙभाव बनेबाक आकांꀁा रखैत छी। हमर शैिꀁक ऐप स &lt;color=#ff0018&gt;&lt;size=55&gt;1 अरब&lt;/size&gt;&lt;/color&gt; स बेसी बꀈचा सीखल अिछ। &lt;color=#FF6400&gt;हम सब किहयो कꀰपना नै केने रही जे एक िदन िकꀕस ꁡांड बना क िखलौना बेचब !&lt;/color&gt;</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends : सीखब मजेदार आ सुलभ बनेबाक एकटा िमशन ! मुꀤत शैिꀁक ऐप, कोनो िवꀂापन निह, किहयो कोनो शुꀰक निह – बस बꀈचा सभक लेल शुꈐ, आनꀢददायक सीखब।</string>
+  <string name="we_Inspire_msg1">हमरा सब के ꁙेिरत करय लेल आ सहयोग के लेल धꀢयवाद।</string>
+  <string name="txtBrandTrust">भरोसे योꀅय ꁡांड</string>
+  <string name="txtMission">सराह योꀅय उꈡेꀳय</string>
+  <string name="help_us">हमरा सभक मदद कꈆ</string>
+  <string name="movement_heading">Lucas &amp; Friends – हमर आंदोलन स जुड़ू</string>
+  <string name="movement_title_1">अिभभावक ꁙेिरत करब, बꀈचा सब के सशꀃत करब, हमेशा के लेल ꁡांड के िनमꈁाण करब</string>
+  <string name="movement_descri_1">हम किहयो ꁡांड बनेबाक योजना निह बनेलहुं — हम बस चाहैत छलहुं जे हर जगह बꀈचा सब लेल मुꀤत, उꀈच गुणवꈄा वाला सीखय वाला ऐप बनाबी. कोनो िवꀂापन निह। कोनो पेवाल निह। बस दयालुता, रचनाꀘमकता, आ ꁙेम। जे दान केरऽ छोटऽ काम के ꈆप म॑ शुꈆ होलऽ छेलै, वू अब॑ बहुत बड़ऽ चीज म॑ बदली गेलऽ छै — एगो वैिꈃक आंदोलन जे १९२ देशऽ म॑ एक अरब स॑ भी अिधक बꀈचा तलक पहुँची गेलऽ छै ।</string>
+  <string name="movement_title_2">दयालुता पर िनिमꈁत आꀢदोलन</string>
+  <string name="movement_descri_2">Lucas &amp; Friends केरऽ शुरुआत एगो पैशन ꁙोजेꀃट के ꈆप म॑ अिभभावकऽ ꈇारा करलऽ गेलऽ छेलै जेकरऽ मानना ​​छेलै िक सीखना हर बꀈचा लेली आनꀢददायक आꈆ सुलभ होना चािहयऽ । ई आंदोलन क॑ शिꀃतशाली बनाबै वाला चीज खाली हमरऽ ऐप या िखलौना नै छै — ई वू पिरवार छै जे हमरा साथ साझा करै छै, िसखाबै छै, आꈆ बढ़ै छै । हम सब िमल क’ वािणꀐय निह, दयालुता स’ संचािलत ꁡांड बनेलहुं अिछ.</string>
+  <string name="movement_title_3">हमर िमशन</string>
+  <string name="movement_descri_3">सब बꀈचा के लेल मुꀤत में सीखय के लेल, हमेशा के लेल। हम जे कोनो िखलौना, िकताब, आ कहानी बनबैत छी, ओिह िमशन के ईंधन दैत अिछ। हम जेकरा हम ‘फोरएवर िकꀕस ꁡांड’ कहैत छी ओकर िनमꈁाण क’ रहल छी — जे अिभभावक कें ꁙेिरत करय छै, बꀈचाक कें खुश करय छै, आ हर उꀘपाद कें साथ वापस दै छै.</string>
+  <string name="movement_title_4">अहाँ कोना मदद क सकैत छी</string>
+  <string name="movement_descri_4_1">अपन ꀵथानीय ꀵटोर सं कहब जे Lucas &amp; Friends के िखलौना ल क चलय</string>
+  <string name="movement_descri_4_2">ꀵꁉीिमंग सेवा के बताउ जे अहां Lucas &amp; Friends के शो देखय चाहय छी</string>
+  <string name="movement_descri_4_3">सोशल मीिडया पर हमर िमशन शेयर कꈆ आ @rvappstudios के फॉलो कꈆ</string>
+  <string name="movement_descri_4_4">Lucas &amp; Friends कें िखलौना या िकताब खरीदूं — हर खरीदारी मुꀤत मे सीखएय मे मदद करएयत छै</string>
+  <string name="movement_title_5">हम सब िमल क नवका देब मꀵत बना सकैत छी</string>
+  <string name="movement_descri_5">हमरा लोकिनक मानब अिछ जे नीक करब सफलताक नव पिरभाषा हेबाक चाही। Lucas &amp; Friends एकर जीिवत ꁙमाण अिछ जे उदारता वैिꈃक आंदोलन के िचंगारी पैदा क सकैत अिछ. एकटा एहन भिवꀴय के आकार देबय में हमरा सब सं जुड़ू जतय हर बꀈचा ꁙेम, हंसी, आ कꀰपना के माꀡयम सं सीखय.</string>
+  <string name="movement_title_6">कथाक िहꀵसा बनू</string>
+  <string name="movement_descri_6">Lucas &amp; Friends एकटा िकꀕस ꁡांड स’ बेसी अिछ — ई अिभभावक, िशꀁक, आ सपना देखिनहार के एकटा समुदाय अिछ जे एकटा उꀐजवल कािꀰह के िनमꈁाण करैत अिछ. जखन अहाँ हमरा सभक संग दैत छी त' अहाँ एकटा एहन कथाक िहꀵसा बिन जाइत छी जे आगामी पीढ़ी केँ ꁙेिरत करत। आउ, एहन दुिनया बनाबी जतय वापस देब बढ़बाक सबसँ सुꀢदर तरीका हो.</string>
+  <string name="onboarding1_1">1 अरब बꀈचा। 192 देश। 17 ऐꀣस।</string>
+  <string name="onboarding1_2">जे किहयो एक हजार बꀈचा क मदद करबाक सपना छल ओ आब एकटा एहन आंदोलन बिन गेल अिछ जे एक अरब स बेसी बꀈचा क िदल कए छूिब गेल अिछ।</string>
+  <string name="onboarding1_3">हर महीना लुकास एंड ꁠेंꀕस सं 3 करोड़ सं बेिस बꀈचा सीखय छै, आ इ सबटा पूरा तरह सं िबना िवꀂापन कें भ जायत छै.</string>
+  <string name="onboarding1_4">हम सब िमल क दुिनया के सबस िꁙय लिनꈁंग ꁡांड के िनमꈁाण क रहल छी।</string>
+  <string name="onboarding2_1">ꁙेमसँ बनल कथा, दयासँ संचािलत</string>
+  <string name="onboarding2_2">हम सब किहयो कंपनी बनेबाक सपना निह देखने रही। हम सब बस िकछु नीक करय चाहैत छलहुं। एकटा छोट सन उपकारक काज एकटा सुꀢदर याꁔाक शुरुआत केलक । अिभभावक सब हमर सबहक ऐप शेयर केलिन, िशꀁक सब सपोटꈁ केलिन, आ बꀈचा सब छोट शहर स पैघ शहर तक सीखय लागल।</string>
+  <string name="onboarding2_3">लुकास एंड ꁠेंꀕस एिह लेल बढ़ल जे लोक नीक मे िवꈃास करैत छल।</string>
+  <string name="onboarding3_1">धꀢयवाद अिभभावक लोकिन</string>
+  <string name="onboarding3_2">अहाँ ओिह याꁔाक िहꀵसा छी जे पाइ वा मुनाफा पर निह, ꁙेम आ बाँटय पर बनल अिछ।</string>
+  <string name="onboarding3_3">जखन अहां हमर ऐप शेयर करय छी, कोनों दोꀵत कें बताय छी, या लुकास एंड ꁠेंꀕस कें िखलौना खरीदय छी, तखन अहां दुिनया भर कें बꀈचाक कें लेल मुꀤत सीखय मे मदद करय छी.</string>
+  <string name="onboarding3_4">हम सब िमल क एकटा एहन ꁡांड बना रहल छी जे हमेशा लेल चलत आ सािबत करत जे नीक काज सचमुच दुिनया कए बदिल सकैत अिछ।</string>
+</resources>

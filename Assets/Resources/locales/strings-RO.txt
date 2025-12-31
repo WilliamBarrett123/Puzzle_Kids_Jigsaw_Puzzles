@@ -1,0 +1,595 @@
+<resources>
+  <string name="txt_MoreAppsBtn">Mai multe aplicații</string>
+  <string name="txt_BackExit">Apasă din nou pentru a ieși</string>
+  <string name="txt_HoldFor3Sec">Ține apăsat 3 secunde</string>
+  <string name="txt_MOREAPPS">Mai multe aplicații</string>
+  <string name="txt_forGrownUp">PENTRU ADULȚI</string>
+  <string name="txt_txt_Inst">Pentru acces, introduceți numerele</string>
+  <string name="Zero">Zero</string>
+  <string name="One">Unu</string>
+  <string name="Two">Doi</string>
+  <string name="Three">Trei</string>
+  <string name="Four">Patru</string>
+  <string name="Five">Cinci</string>
+  <string name="Six">Șase</string>
+  <string name="Seven">Șapte</string>
+  <string name="Eight">Opt</string>
+  <string name="Nine">Nouă</string>
+  <string name="txt_Settng_Title">Setări</string>
+  <string name="txt_rateUs">Îți place jocul?</string>
+  <string name="txt_rateUsReview_microsoft">Accesează magazinul pentru evaluare</string>
+  <!-- Please Visit Microsoft Store To Review -->
+  <string name="txt_rateUsReview_amazon">Accesează magazinul pentru evaluare</string>
+  <!-- Please Visit Amazon Appstore To Review -->
+  <string name="txt_rateUsReview_ios">Accesează magazinul pentru evaluare</string>
+  <!-- Please Visit App Store To Review -->
+  <string name="txt_rateUsReview_google">Accesează magazinul pentru evaluare</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="txt_rateUsReview">Accesează magazinul pentru evaluare</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="title_selectLanguage">Selectează limba</string>
+  <string name="txt_SELECTLANGUAGEPOPUP">Selectează limba</string>
+  <string name="txt_BGMusic">Muzică de fundal</string>
+  <string name="txt_Sound">Sunet</string>
+  <string name="txt_GenerateJigsawReport">Generați raportul</string>
+  <string name="txt_ViewReportcard">Afișați carnetul de note</string>
+  <string name="txt_VisibleMode">Modul vizibil</string>
+  <string name="txt_ShowMoreappBtn">Ascundeți „Butonul Mai multe aplicații” din meniul principal</string>
+  <string name="txt_Share">Distribuie</string>
+  <string name="txt_WhyItsFree">POVESTEA NOASTRĂ</string>
+  <string name="txt_JigsawReportCardTitle">Carnet de note</string>
+  <string name="txt_No">Nr.</string>
+  <string name="txt_Date-Time">Data/ora</string>
+  <string name="txt_NoReport">Niciun raport</string>
+  <string name="txt_VisibleModeSettingsTitle">Setări pentru modul vizibil</string>
+  <string name="txt_Play_now">Joacă acum</string>
+  <string name="txt_collectsticker">COLECȚIONEAZĂ STICKERE</string>
+  <string name="txt_collectGift">IA-ȚI PREMIUL</string>
+  <string name="txt_pick_a_stamp">ALEGE O ȘTAMPILĂ</string>
+  <string name="txt_stickershowcase_toys">JUCĂRII</string>
+  <string name="txt_stickershowcase_stickers">STICKERE</string>
+  <string name="txt_stickershowcase_stamps">ȘTAMPILE</string>
+  <string name="txt_delete_report">Sigur vrei să ștergi toate datele din carnetul de note?</string>
+  <string name="txt_yes">DA</string>
+  <string name="txt_no">NU</string>
+  <string name="txtOtherLanguages">Alte limbi</string>
+  <string name="txt_Report_a_Translation_error">Raportează eroarea de traducere</string>
+  <string name="txt_send">TRIMITERE</string>
+  <string name="txtReadyBundle">Descărcarea începe imediat.</string>
+  <string name="txtDownloadingBundle">Se descarcă pachetul de limbi.</string>
+  <string name="txtDownloadBundleError">Nu se poate descărca pachetul de limbi. Încercați din nou mai târziu.</string>
+  <string name="txt_ConnectionError">Eroare de conectare</string>
+  <string name="txt_InstallNow">Instalează acum</string>
+  <string name="txt_PostSuccess">Mesajul a fost postat cu succes</string>
+  <!--Multi Kids User-->
+  <string name="txtChildProfiles">Profilul copilului</string>
+  <string name="txtBtnAdd">ADĂUGAȚI UN COPIL</string>
+  <string name="txtAddHelp">Adăugați profiluri pentru a salva setările și rapoartele pentru fiecare copil.</string>
+  <!--Add multiple children plus save settings for each child and view customized reports for each child.-->
+  <string name="txtAddProfileName">Numele copilului</string>
+  <string name="txtEnterName">Introdu numele...</string>
+  <!-- EDIT: Child 1 -->
+  <string name="txtMaxLimit">Cel mult 20 de nume</string>
+  <string name="txtEditProfile">Editare profil</string>
+  <string name="txtDeleteProfile">Ștergere profil</string>
+  <string name="txtDeleteProfileConfirm">Sigur vreți să ștergeți profilul copilului ###'?</string>
+  <string name="txtNo">NU</string>
+  <string name="txtYes">DA</string>
+  <string name="txtNameDuplication">Acest nume există deja!</string>
+  <string name="txtUserChangeMsg">Profil modificat cu succes.</string>
+  <string name="txtShareWithParents">Distribuie și părinților, școlilor, grădinițelor și altora</string>
+  <string name="txtBtnUpdate">Actualizare</string>
+  <string name="txtNew">Nou</string>
+  <string name="txt_DownloadNow">Descarcă acum</string>
+  <string name="text_showhint">Afișează indiciul în timpul învățării</string>
+  <string name="txtChangeLanguageHere_English">Schimbă aici limba preferată.</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">Schimbă limba</string>
+  <string name="txtInitHelpChangeLangDesc">Alege dintre ### limbi diferite pe care să o folosești când înveți.</string>
+  <string name="txtInitHelpCustomSettingTitle">Personalizează setările</string>
+  <string name="txtInitHelpCustomSettingDesc">Personalizează-ți setările pentru a beneficia de cea mai bună experiență de învățare posibilă.</string>
+  <!--We have other free kids' learning apps! They're all FREE, with no ads and no purchases.-->
+  <!--Initial Help - END-->
+  <string name="txt_connection_lost">Conexiune pierdută</string>
+  <string name="txt_connectionlost_detail">A apărut o problemă în timpul conectării la internet. Te rugăm să verifici setările rețelei.</string>
+  <string name="txtNote">Notă</string>
+  <string name="txtBtnOK">OK</string>
+  <string name="txtSelectLanguage">Selectează limba</string>
+  <string name="txtSelectLanguageInfo">Vrei să înveți în română sau în engleză?</string>
+  <string name="txtShowIntroAtStart">Afișează prezentarea personalului la început</string>
+  <string name="txt_new_update_avaibale">Descarcă puzzle-uri suplimentare</string>
+  <string name="txt_downloadfromsetting_detail">Avem și alte aplicații educative gratuite pentru copii! Sunt GRATUITE, fără reclame și achiziții.</string>
+  <string name="txt_free">GRATUIT</string>
+  <string name="txtSettingsButton">Setări</string>
+  <string ScaleFactor="1" name="txtInitHelpChangeLangMainTitle">Finalizați mai întâi tutorialul despre ajutor</string>
+  <string ScaleFactor="1" name="txtloading">Se încarcă...</string>
+  <string ScaleFactor="1" name="title_quitConfirm">PĂRĂSEȘTI JOCUL?</string>
+  <string ScaleFactor="1" name="msg_quitConfirm">Sigur vrei să părăsești aplicația?</string>
+  <string ScaleFactor="1" name="txtBtnBack">ÎNAPOI</string>
+  <string ScaleFactor="1" name="txtBtnSelect">Selectează</string>
+  <string ScaleFactor="1" name="txtBtnDelete">Șterge</string>
+  <string ScaleFactor="1" name="txtBtnNavigate">NAVIGARE</string>
+  <string ScaleFactor="1" name="txtBtnTab">TAB</string>
+  <string ScaleFactor="1" name="txtPressKeyToContinue">Apasă orice tastă pentru a continua...</string>
+  <string name="txtResolutionError">Rezoluția ecranului este mai mică decât cerințele minime pentru acest joc.</string>
+  <string ScaleFactor="1" name="txtSupportUsByReview">Susține-ne revizuind aplicația.</string>
+  <string ScaleFactor="1" name="txtRateUsBtn">Evaluează-ne</string>
+  <string ScaleFactor="1" name="txtLaterBtn">Mai târziu</string>
+  <string ScaleFactor="1" name="txtWatchInspirVideo">Urmăriți inspirația din spatele aplicațiilor pentru copii</string>
+  <string ScaleFactor="1" name="txtWhyFreeSmall">De ce gratuit și fără reclame?</string>
+  <!-- T-Shirts Shop - START -->
+  <string ScaleFactor="1" name="txtWaysToSupportUs">Cum ne puteți sprijini</string>
+  <string ScaleFactor="1" name="txtTshirtSizeHdr">Mărimi de tricou pentru copii și părinți</string>
+  <string ScaleFactor="1" name="txtTshirtSizeDesc">Recompensați copilul cu un tricou și sprijiniți-ne.</string>
+  <!-- Reward your child with a t-shirt, and support us -->
+  <string ScaleFactor="1" name="txtTshirtSupportPopup">Cel mai bun mod de a ne sprijini este să distribuiți jocurile noastre pentru copii la școală, prieteni, rețele de socializare și presă (TV și ziare).</string>
+  <!-- The best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV &amp; newspapers). -->
+  <string ScaleFactor="1" name="txtVisitStoreDesc">Accesați magazinul pentru mai multe tricouri.</string>
+  <string ScaleFactor="1" name="txtVisitStoreBtn">Vizitează magazinul</string>
+  <string ScaleFactor="1" name="txtShopBtn">CUMPĂRĂ</string>
+  <string ScaleFactor="1" name="txtShareCap">Distribuie</string>
+  <!-- T-Shirts Shop - END -->
+  <!-- <string name="txtEarlyAccess" ScaleFactor="1" comment="This text informs user that they .">EARLY ACCESS</string> -->
+  <string ScaleFactor="1" name="txtNewGame">Joc nou</string>
+  <string ScaleFactor="1" name="txtFollowUs">Urmăriți-ne</string>
+  <string ScaleFactor="1" name="txtTearmAndCondition">*Se aplică Termeni și condiții..</string>
+  <!-- New Rate US Start -->
+  <!-- New Rate US Start -->
+  <string ScaleFactor="1" name="txtTellUs">Ce părere ai despre joc?</string>
+  <string ScaleFactor="1" name="txtHowIsGame">Cum este jocul?</string>
+  <string ScaleFactor="1" name="txtVeryBad">Foarte slab</string>
+  <string ScaleFactor="1" name="txtVeryGood">FOARTE BINE</string>
+  <string ScaleFactor="1" name="txtReviewAndSupport">Da, evaluează și sprijină-ne</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail">Ați putea să evaluați aplicația în Play Store? Astfel pot afla și alți părinți informații despre aplicație.</string>
+  <string ScaleFactor="1" name="txtVisitGoogeStore">Accesează magazinul pentru evaluare</string>
+  <string ScaleFactor="1" name="txtEnjoyGame">Îți place jocul?</string>
+  <string ScaleFactor="1" name="txtThanksForFeedBack">Mulțumim pentru feedback</string>
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_microsoft">Ați putea să evaluați aplicația în Play Store? Astfel pot afla și alți părinți informații despre aplicație.</string>
+  <!-- EDIT: Do you mind reviewing the app in the Microsoft Store? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_amazon">Ați putea să evaluați aplicația în Play Store? Astfel pot afla și alți părinți informații despre aplicație.</string>
+  <!-- EDIT: Do you mind reviewing the app in the Amazon Appstore? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_ios">Ați putea să evaluați aplicația în Play Store? Astfel pot afla și alți părinți informații despre aplicație.</string>
+  <!-- EDIT: Do you mind reviewing the app in the App Store? &#13;&#10; This will help other parent learn about the app. -->
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtGiveAwayInsta">Cadou pentru urmăritorii de pe Instagram*</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta_1">Etichetați-vă copilul utilizând aplicația și putem reposta imaginea pe Instagram.</string>
+  <string name="txtContinue">Continuă</string>
+  <string name="txtinspirationbehind">Inspirația din spatele aplicațiilor pentru copii</string>
+  <!-- Download, print, and practice free worksheets for kids to make learning fun. -->
+  <!-- New Settings -->
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">Pagina principală</string>
+  <string name="txt_menuoption_settings">Setări</string>
+  <string name="txt_menuoption_shop">Cumpără</string>
+  <string name="txt_menuoption_kidsapps">Aplicații pentru copii</string>
+  <string name="txt_menuoption_parentapps">Aplicații pentru părinți</string>
+  <string name="txt_menuoption_worksheets">Fișe de lucru</string>
+  <string name="txt_messagefromdave">MESAJ DE LA</string>
+  <string name="txt_getfeaturedon">CUM SĂ APARI PE</string>
+  <string name="txt_tagus">Etichetează @RVAppStudios și devino parte din povestea noastră</string>
+  <!-- Tag @RVAppStudios and be a part of our stories -->
+  <string name="txt_founderof">(Fondatorul RV AppStudios)</string>
+  <string name="txt_takeaphoto-videoof">Faceți o poză/videoclip cu copilul folosindu-ne aplicația sau primind certificatul.</string>
+  <string name="txt_sharetagusonInstagram">Distribuiți și etichetați-ne pe Instagram @RVAppStudios pentru a avea posibilitatea de a vă prezenta.</string>
+  <string name="txt_appsforkidsby">Aplicații pentru copii de la RV AppStudios</string>
+  <string name="txt_appsforparentsby">Aplicații pentru părinți de la RV AppStudios</string>
+  <string name="txt_worksheets">FIȘE DE LUCRU</string>
+  <string name="txt_coloringpage">PAGINĂ DE COLORAT</string>
+  <string name="txt_downloadmoreworksheet">Descarcă mai multe fișe de pe pagina noastră de Pinterest</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txtOurStorySettings">Datorită celor 14 milioane de descărcări lunare ale jocurilor noastre incluse în aplicațiile noastre gratuite pentru copii, am devenit unul dintre cei mai mari dezvoltatori internaționali ai Aplicațiilor educative pentru copii. "Și continuăm să facem acest lucru complet GRATUIT".
+
+  "De ce?" - Atunci când am devenit părinte, știam că aș face totul pentru ca fiica mea să aibă parte de cea mai bună educație și de cele mai bune oportunități pe măsură ce crește. Cred că numeroși părinți își doresc să le ofere copiilor mai multe oportunități sau o educație mai bună decât a lor.
+
+  Dar nu toți părinții au timpul sau capacitatea de a-și ajuta copiii la teme. Și, oricât de mult mi-am dorit tot ce este mai bun pentru fiica mea, mă gândeam că nu este corect ca zeci de milioane de copii din întreaga lume să nu beneficieze de aceeași oportunitate de a primi o educație de bază similară sau de a învăța să scrie și să citească.
+
+  Mi-am dat seama că, în calitate de dezvoltator de aplicații, am avut ocazia de a face ceva în această direcție. - "Nu pentru profit", ci pentru a le oferi copiilor din orice colț al lumii abilitățile esențiale de învățare timpurie, cum ar fi socotitul, ortografia și matematica, într-un mod distractiv.
+
+  Pentru aceasta, aplicațiile și jocurile trebuiau să rămână sigure pentru copii. Așadar, am decis să investesc profitul din cealaltă activitate de dezvoltare a aplicațiilor pentru a crea aplicații "100% GRATUITE" pentru copii, "FĂRĂ RECLAME" și "FĂRĂ achiziții din aplicație."- Singurii care aveau să beneficieze de pe urma acestor aplicații sunt copiii.</string>
+  <string name="txtWatchUsYouTube">Urmăriți-ne pe YouTube</string>
+  <string name="txtRateApp">Fă o evaluare acum</string>
+  <!-- Check out our kids' rhymes and educational videos -->
+  <string name="txtContinueBtn">Continuă</string>
+  <!-- <string name="txtYT_Banner">Nursery Rhymes &amp; Kids Songs, Watch Us on YouTube!</string> -->
+  <string name="txt_DownloadNowCap">DESCARCĂ ACUM</string>
+  <string name="txt_Play_nowCap">JOACĂ ACUM</string>
+  <string name="txt_ConnectionErrorMsg1">Conexiunea la Internet a eșuat</string>
+  <!-- EDIT: No Internet Connection. -->
+  <string name="txt_ConnectionErrorMsg2">Nu vă puteți conecta, vă rugăm să încercați mai târziu!</string>
+  <!-- EDIT: Remove - Unable To Connect and only Please Try Again Later. -->
+  <!-- NEW FOR PUZZLE KIDS  -->
+  <!--Mode Name-->
+  <string name="txt_DragPictures">Trage imaginile</string>
+  <string name="txt_ShapePuzzle">Puzzle cu forme</string>
+  <string name="txt_PictureMystery">Imagine misterioasă</string>
+  <string name="txt_JigsawPuzzle">Puzzle</string>
+  <!---->
+  <string name="txt_MagneticEffect">Efect magnetic pentru îmbinarea pieselor</string>
+  <string name="txt_JigsawModeSettings">Setări pentru modul puzzle</string>
+  <string name="txt_GenerateJigsawReport">Generați raportul</string>
+  <string name="txt_SelectfromPlayMode">Modul selectare din joc</string>
+  <string name="txt_Pieces">Piese</string>
+  <string name="txt_PuzzleAssist">Ajutor pentru puzzle</string>
+  <string name="txt_ShowImginBg">Afișare imagine în fundal</string>
+  <string name="txt_ShowTimer">Afișare cronometru</string>
+  <string name="txt_HideLines">Ascundere linii</string>
+  <string name="txt_SelectJigsawStyle">Selectare stil de puzzle</string>
+  <string name="txt_DearParents">Dragi părinți,</string>
+  <string name="txt_MainContaintAssistMode">Am adăugat o nouă funcție pe care credem că o veți îndrăgi atât dvs., cât și copiii! Asistentul puzzle nu rezolvă puzzle-urile pentru copii, ci îi ajută și îi învață cum să le rezolve. Cel mai bine este întotdeauna să se înceapă cu piesele din exterior și să se continue spre centru. Cu Asistentul puzzle activat, mai întâi se afișează piesele din exterior, oferindu-le copiilor experiența reală de a rezolva un puzzle într-un mod sistematic. Înainte să vă dați seama, vor fi pregătiți să rezolve puzzle-uri mai mari de 36 de piese, singuri-singurei!</string>
+  <string name="txt_ThanksGiving">Vă mulțumim că învățați cu noi,,</string>
+  <string name="txt_SelectJigsawStyle">Selectare stil de puzzle</string>
+  <string name="txt_Picture">IMAGINE</string>
+  <string name="txt_Duration">Durată</string>
+  <string name="txt_Play_now">Joacă acum</string>
+  <string name="txt_no_of_puzzle_pieces">Număr de piese de puzzle</string>
+  <string name="txt_showimage">Afișare imagine:</string>
+  <string name="txt_hidelines">Ascundere linii:</string>
+  <string name="txt_select_puzzle">SELECTARE PUZZLE</string>
+  <string name="txt_for_moreOptions_Holdfor2Seconds">Pentru mai multe opțiuni, menține 2 secunde</string>
+  <string name="txt_help_report_share">Copilul dvs. se descurcă excelent! Distribuiți-i rezultatele și prietenilor dvs.</string>
+  <string name="txtPhoto_Puzzle">Puzzle cu poză</string>
+  <string name="txtWith_Audio">cu sonor</string>
+  <string name="txtPhotoWithAudio">Puzzle cu poză cu sonor</string>
+  <string name="txt_download_limit_header">Limită depășită!</string>
+  <!--Download Limit Reached-->
+  <string name="txt_download_limit_detail">Joacă acum categoriile descărcate și revino peste câteva minute
+</string>
+  <!--Come back after-->
+  <!--Parents can download new photos by going to the settings screen-->
+  <string name="txtDownload_Photo_Bundle">Descarcă setul de poze</string>
+  <string name="txtPack">Setul ###</string>
+  <string name="txtDownload_Puzzle_Pack">Se descarcă setul cu puzzle-uri</string>
+  <string name="txt_mayTakeTime">Se descarcă pozele. Fă alte puzzle-uri în timp ce aștepți.</string>
+  <string name="txt_play_other_mode">
+Joacă
+alt mod
+  </string>
+  <string name="txt_Other_mayTakeTime">Se efectuează descărcarea.</string>
+  <!--It seems like downloading is already running, please try after some time.-->
+  <string name="txt_download_complete">Descărcare finalizată</string>
+  <string name="txt_download_detail">Accesează noi puzzle-uri din meniul principal.</string>
+  <!--Your new puzzles have been downloaded! Access them from the main menu.-->
+  <string name="txtMore_Picture">În curând</string>
+  <!--More pictures are coming soon!-->
+  <string name="txt_downloadfromsetting_parent">Părinții pot descărca acum puzzle-uri noi dacă accesează ecranul cu setări.</string>
+  <string ScaleFactor="1" name="txtChangePieces">Schimbare piese</string>
+  <string name="txtFeedback">Păreri</string>
+  <string name="txtPrintableSmall">Imprimabile</string>
+  <string name="txtOurStorySettingsNew">POVESTEA NOASTRĂ</string>
+  <string ScaleFactor="1" name="txt_gamename">Puzzle pentru copii: puzzle-uri</string>
+  <string ScaleFactor="1" name="txt_gamenameiOS">Puzzle pentru copii: puzzle-uri</string>
+  <!-- **************************** -->
+  <!-- NO NEED TO DO LOCALIZATION -->
+  <string name="txt_TitleLanguage">Limba română</string>
+  <string name="txtShareNow1">SUPPORT KIDS EDUCATION</string>
+  <string name="txtShareNow2">Please share and support kids education. Tell parents, teachers, schools and non-profits. Thank you!</string>
+  <string name="txtShareNow4">Support us in our goal of helping 1 billion kids!</string>
+  <string name="txtShareNow">Share Now</string>
+  <!-- <string name="txtEnglish_EN">English</string> -->
+  <!-- <string name="txtGerman_DE">Deutsch</string> -->
+  <!-- <string name="txtSpanish_ES">español</string> -->
+  <!-- <string name="txtFrench_FR">Français</string> -->
+  <!-- <string name="txtHindi_HI"> िहदी</string> -->
+  <!-- <string name="txtItalian_IT">Italiano</string> -->
+  <!-- <string name="txtJapanese_JA">日本語</string> -->
+  <!-- <string name="txtKorean_KO">한국어</string> -->
+  <!-- <string name="txtMarathi_MR">मराठी</string> -->
+  <!-- <string name="txtPanjabi_PA">ਪੰਜਾਬੀ</string> -->
+  <!-- <string name="txtPortuguese_PT">Português</string> -->
+  <!-- <string name="txtRussian_RU">русском</string> -->
+  <!-- <string name="txtTurkish_TR">Türkçe</string> -->
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think
+about where you want them to be in 10, 20 or 30
+years. What opportunities do you want them to have
+in life? A good education? A position from where they
+can make a positive difference for their families and
+community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best
+opportunities we as parents and communities can
+give them. But not all parents have the time or ability
+to help their children with their homework. And most
+of us, as parents, can probably recognize the wish for
+our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to
+give my daughter the best education and the best
+opportunities as she grows up. But at the same time,
+I felt it was unfair that tens of millions of kids all over the
+world, would not get the same opportunity for even a basic
+education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps
+branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early
+start learning essential skills like counting, spelling,
+and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and
+having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’
+apps that lets children develop their creativity and test
+their intelligence with fun jigsaw puzzles, challenging
+memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming
+available in all corners of the world.
+That is our opportunity as app developers to reach
+and make a positive difference for children
+who do not have access to schools or books,
+but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all
+corners of the world an educational advantage,
+but especially to teach those kids who otherwise
+don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills creates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a
+living doing what we love - developing gaming apps
+(for adults). Now we want to give back to children
+around the world by investing our company profits
+into creating some of the most popular apps for
+toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more
+rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or
+in-app promotions. That’s why we keep our kids’
+applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>No in-app</b>]]><![CDATA[<b>purchases.</b>]]> The only way we can make preschool
+learning apps available to all children, is by keeping it
+100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us
+how much their children have developed using our apps
+and playing our games, it shows us that our tiny
+contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back
+and make a difference. Especially that the children
+getting a head start through pre-school learning apps,
+becomes the future leaders of change in their
+communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 250 million people have downloaded
+  our mobile games and Free Kids’ Apps. &lt;b&gt;- Currently&lt;/b&gt;&lt;b&gt; that’s over 15 million downloads every month!&lt;/b&gt; More than
+  two-thirds (14 million) of those downloads come from
+  parents wanting to help their kids begin learning from
+  an early age, effectively reducing the risk of falling
+  behind as they start in school. It’s these millions of
+  children around the world getting a chance for a better
+  future that fuels our passion to continue!</string>
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 14 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txt_messagefromdave1">Dave</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txt_Ant">Ant</string>
+  <string name="txt_Bat">Bat</string>
+  <string name="txt_Bee">Bee</string>
+  <string name="txt_Bear">Bear</string>
+  <string name="txt_Bird">Bird</string>
+  <string name="txt_Buffalo">Buffalo</string>
+  <string name="txt_Bug">Bug</string>
+  <string name="txt_Butterfly">Butterfly</string>
+  <string name="txt_Camel">Camel</string>
+  <string name="txt_Cat">Cat</string>
+  <string name="txt_Caterpillar">Caterpillar</string>
+  <string name="txt_Chameleon">Chameleon</string>
+  <string name="txt_Cheetah">Cheetah</string>
+  <string name="txt_Chimpanzee">Chimpanzee</string>
+  <string name="txt_Cockroach">Cockroach</string>
+  <string name="txt_Cow">Cow</string>
+  <string name="txt_Crab">Crab</string>
+  <string name="txt_Crocodile">Crocodile</string>
+  <string name="txt_Crow">Crow</string>
+  <string name="txt_Deer">Deer</string>
+  <string name="txt_Dinosaur">Dinosaur</string>
+  <string name="txt_Dog">Dog</string>
+  <string name="txt_Dolphin">Dolphin</string>
+  <string name="txt_Donkey">Donkey</string>
+  <string name="txt_Duck">Duck</string>
+  <string name="txt_Eagle">Eagle</string>
+  <string name="txt_Elephant">Elephant</string>
+  <string name="txt_Fish">Fish</string>
+  <string name="txt_Fox">Fox</string>
+  <string name="txt_Frog">Frog</string>
+  <string name="txt_Giraffe">Giraffe</string>
+  <string name="txt_Goat">Goat</string>
+  <string name="txt_Goldfish">Goldfish</string>
+  <string name="txt_Gorilla">Gorilla</string>
+  <string name="txt_Grasshopper">Grasshopper</string>
+  <string name="txt_Hamster">Hamster</string>
+  <string name="txt_Hedgehog">Hedgehog</string>
+  <string name="txt_Chicken">Chicken</string>
+  <string name="txt_Hippopotamus">Hippopotamus</string>
+  <string name="txt_Horse">Horse</string>
+  <string name="txt_Kangaroo">Kangaroo</string>
+  <string name="txt_Koala">Koala</string>
+  <string name="txt_Lemur">Lemur</string>
+  <string name="txt_Lion">Lion</string>
+  <string name="txt_Mosquito">Mosquito</string>
+  <string name="txt_Octopus">Octopus</string>
+  <string name="txt_Ostrich">Ostrich</string>
+  <string name="txt_Owl">Owl</string>
+  <string name="txt_Oyster">Oyster</string>
+  <string name="txt_Panda">Panda</string>
+  <string name="txt_Parrot">Parrot</string>
+  <string name="txt_Peacock">Peacock</string>
+  <string name="txt_Penguin">Penguin</string>
+  <string name="txt_Pig">Pig</string>
+  <string name="txt_Rabbit">Rabbit</string>
+  <string name="txt_Sheep">Sheep</string>
+  <string name="txt_Squirrel">Squirrel</string>
+  <string name="txt_Tiger">Tiger</string>
+  <string name="txt_Turtle">Turtle</string>
+  <string name="txt_Zebra">Zebra</string>
+  <string name="txt_LearnWith">Also Learn with Hindi</string>
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">POVESTEA NOASTRĂ</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">POVESTEA NOASTRĂ</string>
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">DE CE ESTE IMPORTANT SĂ DAI ÎNAPOI?</string>
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">CUM MENȚINEM GRATUITE APLICAȚIILE NOASTRE PENTRU COPII?</string>
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">IMPACTUL NOSTRU - peste 300 milioane de descărcări fac diferența</string>
+  <string name="txtShareSpreadStory" ScaleFactor="1">Share Our Story, Help 
+Spread The Word!</string>
+  <!--  -->
+  <string name="txt_SelectDifficulty" ScaleFactor="1">Selectați Dificultate:</string>
+  <string name="txt_Easy" ScaleFactor="1">Ușor</string>
+  <string name="txt_Medium" ScaleFactor="1">Medie</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">KIDS</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios acum pe YouTube</string>
+  <string name="txt_textrhymesYT">Poezioare și cântece pentru copii</string>
+  <!-- YouTube NEW - END -->
+  <string name="txt_Cartoons" ScaleFactor="1">Desene animate</string>
+  <string name="txt_Animals" ScaleFactor="1">Animalele</string>
+  <string name="txt_Princess" ScaleFactor="1">Prinţesă</string>
+  <string name="txt_Mermaid" ScaleFactor="1">Sirenă</string>
+  <string name="txt_Funny" ScaleFactor="1">Amuzant</string>
+  <string name="txt_Play" ScaleFactor="1">Joaca</string>
+  <string name="txt_Underwater" ScaleFactor="1">Subacvatic</string>
+  <string name="txt_Fruits" ScaleFactor="1">Fructe</string>
+  <string name="txt_Food" ScaleFactor="1">Alimente</string>
+  <string name="txt_Nature" ScaleFactor="1">Natură</string>
+  <string name="txt_Transportation" ScaleFactor="1">Transport</string>
+  <string name="txt_Birds" ScaleFactor="1">Păsări</string>
+  <string name="txt_Delicious" ScaleFactor="1">Delicios</string>
+  <string name="txt_Mixed" ScaleFactor="1">Amestecat</string>
+  <string name="Kids_Games" ScaleFactor="1">Kids Games: For Toddlers 3-5</string>
+  <string name="txt_wait">Așteaptă</string>
+  <string name="txt_langdownloaded">Descărcare finalizată</string>
+  <string name="txtInternetIssue">Problemă la conectarea la internet</string>
+  <string name="title_IndianLanguages">Indian Languages</string>
+  <string name="title_OtherLanguages">ALTE LIMBI</string>
+  <string name="txt_ContinueIn">Continuă cu Limba ###</string>
+  <string name="txt_EnglishWord">English</string>
+  <string name="txt_OurKidsGames">JOCURILE NOASTRE</string>
+  <string name="txt_SuggestedLanguages">Limbi sugerate</string>
+  <string name="txt_VisitOurChannel">VIZITAȚI CANALUL NOSTRU</string>
+  <string name="txt_followusandshare">URMĂRIȚI-NE ȘI AJUTAȚI-NE</string>
+  <string name="txt_ShowOurStoryBtn">Ascundeți „Butonul Povestea noastră” din meniul principal</string>
+  <string name="txt_ShowShopBtn">Ascundeți „Butonul Magazin” din meniul principal</string>
+  <string name="txtShopTitleWithWorkbook" ScaleFactor="1">TRICOURI &amp; CĂRȚI EDUCATIVE PENTRU COPII</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">TRICOURI PENTRU COPII</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">CĂRȚI EDUCATIVE PENTRU COPII</string>
+  <string name="txtShopTitleWithWorkbook2" ScaleFactor="1">LUCAS &amp; FRIENDS TRICOURI &amp; CĂRȚI EDUCAȚIONALE</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">PRIMUL LUCAS &amp; FRIENDS CARTE</string>
+  <string name="txt_OurImpact">IMPACTUL NOSTRU</string>
+  <string name="txt_OurImpactDesc">RV AppStudios educă peste &lt;color=#EB0000&gt;14,000,000&lt;/color&gt; de copii lunar cu aplicațiile noastre gratuite pentru copii.</string>
+  <string name="txt_KidsApp">APLICAȚIE PENTRU COPII</string>
+  <string name="txt_Countries">ȚĂRI</string>
+  <string name="txt_NoOfKidsUseApp">175,000,000 DE COPII VOR UTILIZA APLICAȚIILE NOASTRE</string>
+  <string name="txt_Hello">Bună ziua</string>
+  <string name="txt_SettingDesc">You can customize game settings</string>
+  <string name="txt_RvAppStudios">RV AppStudios</string>
+  <string name="txt_LucasAndFriends"><![CDATA[Lucas & Friends]]></string>
+  <string name="txt_ShopDesc2">Noul design de tricou adăugat săptămânal!</string>
+  <string name="txt_LucasAndFriendsShopTitle"><![CDATA[LUCAS & FRIENDS T-SHIRTS]]></string>
+  <string name="txt_AllGamesAreFree">(Toate jocurile sunt gratuite și fără reclame)</string>
+  <string name="txt_TranslationFeedback">Traducere feedback</string>
+  <string name="txt_TranslationFeedbackInfo">Raportează eroarea de traducere. Nu ne trimiteți informații sensibile.</string>
+  <string name="txt_HideButtons">Ascunde butoanele</string>
+  <string name="txt_HideButtonsFromMenu">Ascunde butoanele din meniul principal</string>
+  <string name="txt_SelectParentGate">Selectați Opțiuni pentru a debloca setarea</string>
+  <string name="txt_VisibleMDstng">Selectați Moduri de afișat</string>
+  <string name="txt_rateThanks">Mulțumim pentru apreciere și sprijin! Și noi te iubim!</string>
+  <string name="txt_rateFeedback">Mulțumim, am dori să știm opinia ta. Dă-ne un feedback.</string>
+  <string name="txt_rateLetUsKnow">Spuneți-ne dacă îi place copilului aplicația.</string>
+  <string name="txt_rateHappySad">Ești mulțumit de aplicație?</string>
+  <string name="txt_rateHappy">FERICIT</string>
+  <string name="txt_rateSad">TRIST</string>
+  <string name="txtRateDesc1">Ați putea să evaluați aplicația în Play Store? Astfel pot afla și alți părinți informații despre aplicație.</string>
+  <string name="txtVeryBadCap">FOARTE PUȚIN</string>
+  <string name="txtGoodCap">BINE</string>
+  <string name="txtRateAppBtn">Evaluați-ne</string>
+  <string name="txtRateHdr">EVALUAȚI-NE</string>
+  <string name="FindOurApp" ScaleFactor="1">Căutați RV Appstudios pentru a găsi aplicațiile noastre</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios este pe YouTube</string>
+  <string name="english_name">Engleză</string>
+  <string name="UseOurApps">Copiii folosesc aplicațiile noastre educaționale în fiecare lună.</string>
+  <string name="Sendfeedback" ScaleFactor="1">Trimiteți feedback</string>
+  <string name="txt_Transport">Transporta</string>
+  <string name="txt_birds">Păsări</string>
+  <string name="txt_Toys">Jucării</string>
+  <string name="txt_Dessert">Desertul</string>
+  <string name="Lucas_Room" ScaleFactor="1">Camera Lucas</string>
+  <string name="GiphyTenor" ScaleFactor="1">Căutați @RVAppStudios pe tastatura GIF</string>
+  <string name="GiphyStickers" ScaleFactor="1">GIF-uri și autocolante animate acum disponibile!</string>
+  <string name="Intro_Text" ScaleFactor="1">Vizitați RVAppStudios.com pentru cele mai recente știri!</string>
+  <string name="Unicorn" ScaleFactor="1">Inorog</string>
+  <string name="About_Us">DESPRE NOI</string>
+  <string name="txt_FunPuzzle">Puzzle distractiv</string>
+  <string name="txt_ModeinReport">Mod</string>
+  <string name="LucasFriendPuzzle">Prietenilor</string>
+  <string name="Character_Puzzle">Cei mai buni prieteni</string>
+  <string name="Message_Parents">Mesaj Pentru Părinți</string>
+  <string name="For_Parents">Pentru Părinți</string>
+  <string name="Impact_together">Impactul Pe Care Îl Putem Face Împreună</string>
+  <string name="MessageForAdult1">Fiecare dintre noi deține un talent unic. Eu creez aplicații. Poate că ești un profesor uimitor,  un doctor, un artist etc. Pin faptul că împărtășesc gratuit ceea ce îmi place să fac, sper să te inspir și pe tine să îți împărtășești abilitățile. Faptul că îi ajuți pe ceilalți te face să te simți bine și îi inspiri și pe ei. Gândește-te la impactul pe care îl putem avea împreună! Lucas &amp; Friends își propune să evidențieze binele din oameni. Te rugăm să ne sprijini ajutându-i pe ceilalți așa cum poți tu. </string>
+  <string name="OurImpactKids1">de copii au folosit până acum aplicațiile noastre</string>
+  <string name="OurImpactKids">1 Miliard</string>
+  <string name="we_Inspire">Noi inspirăm binele în oameni</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends a început cu aplicații gratuite educaționale pentru copii ca un proiect din pasiune, fără reclame sau achiziționări din cadrul aplicației. Noi dorim să aducem binele în lume, să dăm înapoi și să creăm un impact. Peste &lt;color=#ff0018&gt;&lt;size=45&gt;1 Miliard&lt;/size&gt;&lt;/color&gt; 
+ de copii au învățat până acum prin intermediul aplicațiilor noastre educaționale. &lt;color=#FF6400&gt;Noi nu ne-am imaginat vreodată că într-o bună zi vom crea o marcă pentru copii și că vom vinde jucării!&lt;/color&gt;</string>
+  <string name="we_Inspire_msg1">Mulțumim pentru inspirație și pentru sprijinul tău.</string>
+  <string name="txtLanguages">Limbi</string>
+  <string name="Books_Tshirts">Cărți &amp; Tricouri</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: misiunea de a face învățatul amuzant &amp; accesibil! Aplicații educative, fără reclame, întotdeauna fără costuri - doar învățare simplă si cu bucurie pentru copii.</string>
+  <string name="txtdontshow">Nu se va afișa din nou</string>
+  <string name="txt_downloading">SE DESCARCĂ</string>
+  <string name="txt_download_photo_video">Descarcă poze</string>
+  <string name="text_generate_report">Generați raportul</string>
+  <string name="text_view_report_card">Afișați carnetul de note</string>
+  <string name="txt_report_card">Carnet de note</string>
+  <string name="Slide_Puzzle">Glisați &amp; potriviți</string>
+  <string name="Storage_low">На устройстве недостаточно места</string>
+  <string name="RateUsNew">Îți place jocul nostru? Recenzia dvs. ajută la răspândirea misiunii noastre și a aplicațiilor gratuite către alți părinți.</string>
+  <string name="txtUserChangeMsg1">Profilul copilului s-a schimbat cu succes.</string>
+  <string name="Apparel_Accessories">HAINE ȘI ACCESORII</string>
+  <string name="best_Seller">Cel Mai Vândut</string>
+  <string name="txtBrandTrust">MARCA POȚI ÎNCREDE</string>
+  <string name="txtMission">O Misiune Poți Aprecia</string>
+  <string name="help_us">Ajutați-ne</string>
+  <string name="movement_heading">Lucas &amp; Friends – Alătură-te mișcării noastre</string>
+  <string name="movement_title_1">Inspirăm părinții, dăm putere copiilor, construim un brand pentru totdeauna</string>
+  <string name="movement_descri_1">Nu am plănuit niciodată să creăm un brand — am vrut doar să realizăm aplicații educaționale gratuite și de înaltă calitate pentru copiii din întreaga lume. Fără reclame. Fără plăți ascunse. Doar bunătate, creativitate și iubire. Ceea ce a început ca un mic gest de generozitate a devenit acum o mișcare globală care ajunge la peste un miliard de copii din 192 de țări.</string>
+  <string name="movement_title_2">O mișcare construită pe bunătate</string>
+  <string name="movement_descri_2">Lucas &amp; Friends s-a născut din pasiunea unor părinți care credeau că învățarea trebuie să fie plină de bucurie și accesibilă fiecărui copil. Adevărata putere a acestei mișcări nu stă doar în aplicațiile sau jucăriile noastre, ci în familiile care împărtășesc, învață și cresc alături de noi. Împreună am creat un brand condus de bunătate, nu de comerț.</string>
+  <string name="movement_title_3">Misiunea noastră</string>
+  <string name="movement_descri_3">Să păstrăm învățarea gratuită pentru toți copiii, pentru totdeauna. Fiecare jucărie, carte și poveste pe care o creăm sprijină această misiune. Construim ceea ce numim „Brandul copiilor pentru totdeauna” — un brand care inspiră părinții, bucură copiii și oferă înapoi cu fiecare produs.</string>
+  <string name="movement_title_4">Cum poți ajuta</string>
+  <string name="movement_descri_4_1">Roagă magazinele locale să vândă jucăriile Lucas &amp; Friends</string>
+  <string name="movement_descri_4_2">Spune platformelor de streaming preferate că vrei să vezi emisiunile Lucas &amp; Friends</string>
+  <string name="movement_descri_4_3">Distribuie misiunea noastră pe rețelele sociale și urmărește @rvappstudios</string>
+  <string name="movement_descri_4_4">Cumpără o jucărie sau o carte Lucas &amp; Friends — fiecare achiziție ajută la menținerea învățării gratuite pentru toți copiii</string>
+  <string name="movement_title_5">Împreună, să facem din a dărui noul simbol al succesului</string>
+  <string name="movement_descri_5">Credem că adevăratul succes vine din a face bine. Lucas &amp; Friends este dovada vie că generozitatea poate aprinde o mișcare globală. Alătură-te nouă pentru a crea un viitor în care fiecare copil învață cu dragoste, râsete și imaginație.</string>
+  <string name="movement_title_6">Fii parte din această poveste</string>
+  <string name="movement_descri_6">Lucas &amp; Friends este mai mult decât un brand pentru copii — este o comunitate de părinți, profesori și visători care construiesc un mâine mai luminos. Sprijinindu-ne, devii parte dintr-o poveste care va inspira generații. Să construim împreună o lume în care a dărui este cel mai frumos mod de a crește.</string>
+  <string name="onboarding1_1">1 Miliard de Copii. 192 de Țări. 17 Aplicații.</string>
+  <string name="onboarding1_2">Ceea ce a început ca un mic vis de a ajuta 1.000 de copii s-a transformat într-o mișcare care a atins peste un miliard de vieți.</string>
+  <string name="onboarding1_3">În fiecare lună, peste 30 de milioane de copii învață cu Lucas &amp; Friends, complet fără reclame.</string>
+  <string name="onboarding1_4">Împreună, construim cel mai iubit brand educațional din lume.</string>
+  <string name="onboarding2_1">Construit cu Dragoste, Susținut de Bunătate</string>
+  <string name="onboarding2_2">Nu ne-am propus niciodată să construim o companie, am vrut doar să facem bine. Un mic gest de bunătate s-a transformat într-o călătorie frumoasă. Părinții au distribuit aplicațiile noastre, profesorii s-au alăturat, iar copiii au început să învețe, din sate mici până în marile orașe ale lumii.</string>
+  <string name="onboarding2_3">Lucas &amp; Friends a crescut pentru că oamenii au crezut în puterea binelui.</string>
+  <string name="onboarding3_1">Mulțumim, Dragi Părinți</string>
+  <string name="onboarding3_2">Faceți parte din ceva extraordinar, o mișcare construită nu pe reclame sau profit, ci pe iubire și dorința de a dărui.</string>
+  <string name="onboarding3_3">Când distribuiți aplicațiile noastre, spuneți unui prieten sau cumpărați o jucărie Lucas &amp; Friends, ajutați copiii din întreaga lume să învețe gratuit.</string>
+  <string name="onboarding3_4">Împreună, construim un brand care va dăinui mereu, dovada că bunătatea poate schimba lumea.</string>
+</resources>

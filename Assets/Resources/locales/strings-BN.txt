@@ -1,0 +1,782 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Puzzle Kids -->
+  <string name="txt_MoreAppsBtn">আেরা অꈆাপ</string>
+  <string name="txt_BackExit">ꁙꈓান করেত আবার িটপুন</string>
+  <string name="txt_HoldFor3Sec">3 েসেকꈕ ধের রাখুন</string>
+  <string name="txt_MOREAPPS">আেরা অꈆাপ</string>
+  <string name="txt_forGrownUp">ꁙাꈈবয়ꈗেদর জনꈆ</string>
+  <string name="txt_txt_Inst">অꈆােꈘস করেত, নꀧবর িলখুন</string>
+  <string name="Zero">শূনꈆ</string>
+  <string name="One">এক</string>
+  <string name="Two">দুই</string>
+  <string name="Three">িতন</string>
+  <string name="Four">চার</string>
+  <string name="Five">পাঁচ</string>
+  <string name="Six">ছয়</string>
+  <string name="Seven">সাত</string>
+  <string name="Eight">আট</string>
+  <string name="Nine">নয়</string>
+  <string name="txt_Settng_Title">েসিটংস</string>
+  <string name="txt_rateUs">েখলািট উপেভাগ করেছন?</string>
+  <string name="txt_rateUsReview_microsoft">পযꈇােলাচনা করেত েদাকােন যান</string>
+  <!-- Please Visit Microsoft Store To Review -->
+  <string name="txt_rateUsReview_amazon">পযꈇােলাচনা করেত েদাকােন যান</string>
+  <!-- Please Visit Amazon Appstore To Review -->
+  <string name="txt_rateUsReview_ios">পযꈇােলাচনা করেত েদাকােন যান</string>
+  <!-- Please Visit App Store To Review -->
+  <string name="txt_rateUsReview_google">পযꈇােলাচনা করেত েদাকােন যান</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="txt_rateUsReview">পযꈇােলাচনা করেত েদাকােন যান</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="title_selectLanguage">ভাষা িনবꈇাচন কꈄন</string>
+  <string name="txt_SELECTLANGUAGEPOPUP">ভাষা িনবꈇাচন কꈄন</string>
+  <string name="txt_BGMusic">বꈆাকꁀাউꈕ সꈹীত</string>
+  <string name="txt_Sound">শꀥদ</string>
+  <string name="txt_GenerateJigsawReport">ꁙিতেবদন ৈতির কꈄন</string>
+  <string name="txt_ViewReportcard">িরেপাটꈇ কাডꈇ েদখুন</string>
+  <string name="txt_VisibleMode">দৃশꈆমান েমাড</string>
+  <string name="txt_ShowMoreappBtn">ꁙধান েমনু েথেক "আেরা অꈆাপস েবাতাম" লুকান</string>
+  <string name="txt_Share">েশয়ার কꈄন</string>
+  <string name="txt_WhyItsFree">আমােদর গꀰপ</string>
+  <string name="txt_JigsawReportCardTitle">িরেপাটꈇ কাডꈇ</string>
+  <string name="txt_No">নং.</string>
+  <string name="txt_Date-Time">তািরখ/সময়</string>
+  <string name="txt_NoReport">েকান িরেপাটꈇ েনই</string>
+  <string name="txt_VisibleModeSettingsTitle">দৃশꈆমান েমাড েসিটংস</string>
+  <!-- <string name="txt_TitleKids">Games by RV AppStudios for Kids</string> -->
+  <!-- <string name="txt_TitleParents">Games for Parents by RV AppStudios</string> -->
+  <string name="txt_Kids">বাꀈচােদর</string>
+  <string name="txt_Parents">িপতামাতা</string>
+  <string name="txt_Play_now">এখন েখলুন</string>
+  <string name="txt_Share_ItsFree">েশয়ার কꈄন</string>
+  <string name="txt_collectsticker">িꈁকার সংꁀহ কꈄন</string>
+  <string name="txt_collectGift">উপহার সংꁀহ কꈄন</string>
+  <string name="txt_pick_a_stamp">একিট ꈁꈆাꀧপ বাছুন</string>
+  <string name="txt_stickershowcase_toys">েখলনাꈐিল</string>
+  <string name="txt_stickershowcase_stickers">িꈁকারꈐিল</string>
+  <string name="txt_stickershowcase_stamps">ꈁꈆাꀧপꈐিল</string>
+  <string name="txt_delete_report">আপিন িক িনꈀꀲচত েয আপিন সমꈤ িরেপাটꈇ কাডꈇ-এর েডটা মুেছ েফলেত চান?</string>
+  <string name="txt_yes">হꈆাঁ</string>
+  <string name="txt_no">না</string>
+  <string name="txtOtherLanguages">অনꈆানꈆ ভাষাসমূহ</string>
+  <!-- June 3 -->
+  <!-- <string name="txt_Report_a_Translation_error" comment="This text informs user to report any translation error that they find in the game.">Report Translation Error</string> -->
+  <!-- <string name ="txt_Report_a_Translation_error_msg" comment="This text describes in detail the importance of reporting any error found in the translation so that RV AppStudios can make correction and teach children using the accurate language.">We need your help! It's important to us that our apps teach children using accurate language. If you notice any errors in the text, use the box below to send us a report. Thank you!</string> -->
+  <!-- <string name="txt_Report_a_Translation_error_placeholder" comment="This text informs the user that he/she can write their report regarding the errors over here.">Report errors here.</string> -->
+  <!-- <string name="txt_send" comment="This is a button text which sends the report about error in translation when the user taps on it.">SEND</string> -->
+  <string name="txtReadyBundle">ডাউনেলাড শীꁁই ꈧꈄ হেব।</string>
+  <string name="txtDownloadingBundle">ভাষা পꈆাক ডাউনেলাড করা হেꈠ।</string>
+  <string name="txtDownloadBundleError">ভাষা পꈆাক ডাউনেলাড করেত পারেবন না। পের আবার েচꈩা কꈄন।</string>
+  <string name="txt_Welldone">দাꈄণ কেরেছন!</string>
+  <string name="txt_GoodJob">ভােলা কাজ</string>
+  <string name="txt_ConnectionError">সংেযাগ ꁔুিট</string>
+  <string name="txt_InstallNow">এখন ইꀢসটল কꈄন</string>
+  <string name="txt_PostSuccess">বাতꈇা সফলভােব েপাꈁ করা হেয়েছ</string>
+  <!--Multi Kids User-->
+  <string name="txtWelcome">ꈑাগত</string>
+  <string name="txtChildProfiles">চাইꀰড েꁙাফাইল</string>
+  <string name="txtBtnAdd">িশꈧ েযাগ কꈄন</string>
+  <string name="txtAddHelp">আপনার ꁙিতিট সꈨােনর জনꈆ েসিটংস এবং ꁙিতেবদন সংরꀁণ করেত েꁙাফাইল েযাগ কꈄন।</string>
+  <!--Add multiple children plus save settings for each child and view customized reports for each child.-->
+  <string name="txtAddProfileName">িশꈧর নাম িলখুন</string>
+  <string name="txtEnterName">নাম ꁙেবশ কꈄন...</string>
+  <string name="txtDefaultName">িশꈧ 1</string>
+  <!-- EDIT: Child 1 -->
+  <string name="txtMaxLimit">সবꈇািধক 20িট নাম</string>
+  <string name="txtEditProfile">জীবন বৃꈵাꈨ সꀧপাদনা</string>
+  <string name="txtDeleteProfile">েꁙাফাইল মুছুন</string>
+  <string name="txtDeleteProfileConfirm">আপিন িক িনꈀꀲচত েয আপিন ### এর েꁙাফাইল মুেছ েফলেত চান?</string>
+  <string name="txtNo">না</string>
+  <string name="txtYes">হꈆাঁ</string>
+  <string name="txtNameDuplication">এই নাম ইিতমেধꈆই িবদꈆমান!</string>
+  <string name="txtUserChangeMsg">েꁙাফাইল সফলভােব পিরবꈀতꈇত হেয়েছ।</string>
+  <string name="txtWrongPswrdMsg">ভুল, আবার েচꈩা কꈄন।</string>
+  <string name="txtShareWithParents">অিভভাবক, ꈗুল, েড েকয়ার এবং আরও অেনক িকছুর সােথ েশয়ার কꈄন</string>
+  <string name="txtBtnUpdate">আপেডট কꈄন</string>
+  <string name="txtNew">নতুন</string>
+  <string name="txtKidsGames">েছােটােদর েখলাꈐিল</string>
+  <string name="txtParentsGames">িপতামাতার েগম</string>
+  <string name="txt_DownloadNow">এখনই ডাউনেলাড কꈄন</string>
+  <string name="txtShareSupport">িশꀁােক সমথꈇন করেল েশয়ার কꈄন</string>
+  <string name="text_showhint">েশখার সময় ইিꈹত েদখান</string>
+  <string name="txtChangeLanguageHere_English">Change preferred language here.</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">ভাষা পিরবতꈇন কꈄন</string>
+  <string name="txtInitHelpChangeLangDesc">েশখার সময় বꈆবহার করার জনꈆ ###িট িভꈣ ভাষা েথেক েবেছ িনন।</string>
+  <!-- June 3 -->
+  <!-- <string name="txtInitHelpOurMissionTitle" comment="This is the heading text that informs user about our mission to create free learning apps for kids.">Our Mission</string> -->
+  <!-- <string name="txtInitHelpOurMissionDesc" comment="This text informs user in detail about our mission to create free learning apps for kids.">Making kids apps is our #PassionProject and our mission is to create Free educational apps without ads and in-app purchases.</string> -->
+  <string name="txtInitHelpCustomSettingTitle">েসিটংস কাꈁমাইজ কꈄন</string>
+  <string name="txtInitHelpCustomSettingDesc">সꈒাবꈆ েসরা িশꀁেণর অিভꀂতা ꁙদান করেত আপনার েসিটংস বꈆিꈡগতকৃত কꈄন।</string>
+  <!-- <string name="txtInitMoreHelpTitle" comment="This is aheading text to ask the question.">Did You Know?</string> -->
+  <!-- <string name="txtInitMoreHelpDesc" comment="This is an information text to inform user that we have other learning apps for kids. They're all FREE, with no ads and no in-app purchases. Please see the attached image for reference. (txtInitMoreHelpTitlePNG)">We've other free kids' learning apps! They're FREE, without ads and purchases.</string> -->
+  <!-- We have other free kids' learning apps! They're all FREE, with no ads and no purchases.-->
+  <!--Initial Help - END-->
+  <string name="txt_connection_lost">সংেযাগ িবিꈠꈣ</string>
+  <string name="txt_connectionlost_detail">ইꀢটারেনট সংেযােগ সমসꈆা। েনটওয়াকꈇ েসিটংস েচক কꈄন.</string>
+  <string name="txtNote">িবঃꁖঃ</string>
+  <string name="txtBtnOK">িঠক আেছ</string>
+  <string name="txtSelectLanguage">ভাষা িনবꈇাচন কꈄন</string>
+  <!-- <string name="txtSelectLanguageInfo" comment="IMP NOTE: PLEASE WRITE YOUR LANGUAGE NAME INSTEAD OF ###. This is a text to inform the user about the language selection. Please see the attached image for reference. (txtSelectLanguage.png) HERE INSTEAD OF ### PLEASE WRITE YOUR LANGUAGE NAME. FOR EXAMPLE, IF YOUR LANGUAGE IS FRENCH THEN: DO YOU WANT TO LEARN IN FRENCH OR ENGLISH?">Do you want to learn in ### or English?</string> -->
+  <string name="txtShowIntroAtStart">ꈧꈄেত কꈆােরꀃটার ইেꀢꁉা েদখান</string>
+  <string name="txt_new_update_avaibale">অিতিরꈡ ধাঁধা ডাউনেলাড কꈄন</string>
+  <string name="txt_downloadfromsetting_detail">আমােদর অনꈆানꈆ িবনামূেলꈆ বাꀈচােদর েশখার অꈆাপ আেছ! এꈐিল িবনামূেলꈆ, িবꀂাপন এবং েকনাকাটা ছাড়াই৷</string>
+  <string name="txt_free">িবনামূেলꈆ</string>
+  <string name="txtSettingsButton">েসিটংস</string>
+  <string ScaleFactor="1" name="txtInitHelpChangeLangMainTitle">ꁙথেম সাহাযꈆ িটউেটািরয়াল সꀧপূণꈇ কꈄন</string>
+  <string ScaleFactor="1" name="txtInitOurStoryDesc">আমােদর লꀁꈆ হল মজাদার িশꀁামূলক বাꀈচােদর অꈆাপꈐিলেক িবনামূেলꈆ িবেꀲবর সমꈤ অংেশ িশꈧেদর জনꈆ অꈆােꈘসেযাগꈆ কের েতালা।</string>
+  <string ScaleFactor="1" name="txtInitOurStoryDescTitle">আমােদর গꀰপ েচক আউট কꈄন</string>
+  <string ScaleFactor="1" name="txtloading">েলাড হেꈠ...</string>
+  <string ScaleFactor="1" name="title_quitConfirm">েখলা বꈳ করেত চান?</string>
+  <string ScaleFactor="1" name="msg_quitConfirm">আপিন িক িনꈀꀲচত েয আপিন পিরতꈆাগ করেত চান?</string>
+  <string ScaleFactor="1" name="txtBtnBack">েপছেন</string>
+  <string ScaleFactor="1" name="txtBtnSelect">িনবꈇাচন কꈄন</string>
+  <string ScaleFactor="1" name="txtBtnDelete">মুেছ েফলুন</string>
+  <string ScaleFactor="1" name="txtBtnNavigate">েনিভেগট কꈄন</string>
+  <string ScaleFactor="1" name="txtBtnTab">টꈆাব</string>
+  <string ScaleFactor="1" name="txtPressKeyToContinue">চালু রাখবার জনꈆ েযেকােনা েবাতাম চাপুন...</string>
+  <string name="txtResolutionError">ꈉীন েরেজািলউশন এই েখলার জনꈆ নꈆূনতম ꁙেয়াজনীয়তার েচেয় েছাট।</string>
+  <string ScaleFactor="1" name="txtSupportUsByReview">অꈆাপিট পযꈇােলাচনা কের আমােদর সমথꈇন কꈄন।</string>
+  <string ScaleFactor="1" name="txtRateUsBtn">আমােদর বꈆাপাের আপনার মতামত িদন</string>
+  <string ScaleFactor="1" name="txtLaterBtn">পের</string>
+  <string ScaleFactor="1" name="txtHavingFun">মজা করেছন?</string>
+  <string ScaleFactor="1" name="txtEnjoyingTheApp">আপিন অꈆাপ উপেভাগ করেছন?</string>
+  <string ScaleFactor="1" name="txtSupportKidsEdu">বাꀈচােদর িশꀁায় সহায়তা কꈄন</string>
+  <string ScaleFactor="1" name="txtWatchInspirVideo">বাꀈচােদর অꈆােপর িপছেন অনুেꁙরণা েদখুন!</string>
+  <string ScaleFactor="1" name="txtWhyFreeSmall">েকন িবনামূেলꈆ এবং িবꀂাপন ছাড়া?</string>
+  <!-- EDIT: make it small -->
+  <!-- <string name="txtComingSoonCap" ScaleFactor="1" comment="This is a lable text.">Coming Soon</string> -->
+  <!-- EDIT: make it uppercase -->
+  <!-- June 3 -->
+  <!-- T-Shirts Shop - START -->
+  <string name="txtWaysToSupportUs" ScaleFactor="1" comment="This is a text to inform user about the support us options. Please try to make text small as possible. Please see the attached image for reference. (K-1.png)">আমােদর সমথꈇন করার উপায়</string>
+  <!-- <string name="txtTshirtSizeHdr" ScaleFactor="1" comment="This is a heading text to inform user that T-shitrs are for both parents and kids. Please see the attached image for reference. (K-2.png)">T-shirt Sizes For Kids &amp; Parents</string> -->
+  <!-- <string name="txtTshirtSizeDesc" ScaleFactor="1" comment="This is a text to inform users (parents) that reward your child with a t-shirt, and support us. Please see the attached image for reference. (K-2.png)">Reward your child with t-shirt, and support us.</string>
+    <string name="txtTshirtSupportPopup" ScaleFactor="1" comment="This is a popup text to inform users that the best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV and newspapers).">Best free way to support us is to share our kids' games with schools, friends, social media, and press (TV &amp; newspapers).</string>
+    <string name="txtVisitStoreDesc" ScaleFactor="1" comment="This is a text to inform user that visit our store for more awesome T-shirts. Please see the attached image for reference. (K-2.png)">Visit store for more t-shirts.</string> -->
+  <!-- <string name="txtVisitStoreBtn" ScaleFactor="1" comment="This is a button text. Please see the attached image for reference. (K-2.png)">Visit Store</string> -->
+  <!-- <string name="txtBuyTshirtHdr" ScaleFactor="1" comment="This is a header text to inform user about the T-shirts. Please try to make text small as possible. Please see the attached image for reference. (K-3.png)">T-shirts for Parents and Kids</string> -->
+  <!-- <string name="txtBuyTshirtDesc" ScaleFactor="1" comment="This is a text to inform user to buy the tshirts for kids and show that they love the game's characters. Please try to make text small as possible. Please see the attached image for reference. (K-3.png)">Why not reward your child by buying T-shirts and show that you love characters.</string> -->
+  <!-- <string name="txtBuyTshirtBtn" ScaleFactor="1" comment="This is a button text to buy t-shirs. Please see the attached image for reference. (K-3.png)">Buy Now</string> -->
+  <!-- <string name="txtShopBtn" ScaleFactor="1">SHOP</string> -->
+  <!-- <string name="txtShareCap" ScaleFactor="1">SHARE</string> -->
+  <!-- T-Shirts Shop - END -->
+  <!-- <string name="txt_shopConfirmTitle">CONFIRM</string> -->
+  <!-- <string name="txt_shopConfirmDetail">You'll be redirected to website to continue. Are you sure you want to leave?</string> -->
+  <!-- <string name="txtEarlyAccess" ScaleFactor="1" comment="This text informs user that they .">EARLY ACCESS</string> -->
+  <!-- <string name="txtNewGame" ScaleFactor="1">NEW GAME</string> -->
+  <!-- <string name="txtShopOnAmazon" ScaleFactor="1">SHOP ON AMAZON</string> -->
+  <!--  EDIT: AMAZON -->
+  <!-- <string name="txtShopOnTspring" ScaleFactor="1">SHOP ON TEESPRING</string> -->
+  <!-- EDIT: TEESPRING -->
+  <string ScaleFactor="1" name="txtFollowUs">আমােদর অনুসরণ কꈄন</string>
+  <string ScaleFactor="1" name="txtTearmAndCondition">*শতꈇাবলী এবং শতꈇ ꁙেযাজꈆ..</string>
+  <!-- New Rate US Start -->
+  <!-- New Rate US Start -->
+  <string ScaleFactor="1" name="txtTellUs">আপিন েখলা সꀧপেকꈇ িক মেন কেরন আমােদর বলুন?</string>
+  <string ScaleFactor="1" name="txtHowIsGame">েখলািট েকমন?</string>
+  <string ScaleFactor="1" name="txtVeryBad">খুব খারাপ</string>
+  <string ScaleFactor="1" name="txtVeryGood">খুব ভােলা</string>
+  <string ScaleFactor="1" name="txtReviewAndSupport">হꈆাঁ, পযꈇােলাচনা &amp; আমােদর সমথꈇন</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail">আপিন িক েꈅ েꈁাের অꈆাপিট পযꈇােলাচনা করেত আপিꈵ করেছন? এিট অনꈆানꈆ অিভভাবকেদর অꈆাপ সꀧপেকꈇ জানেত সাহাযꈆ করেব।</string>
+  <string ScaleFactor="1" name="txtVisitGoogeStore">পযꈇােলাচনা করেত েদাকােন যান</string>
+  <string ScaleFactor="1" name="txtEnjoyGame">েখলা উপেভাগ করেছন?</string>
+  <string ScaleFactor="1" name="txtThanksForFeedBack">ꁙিতিꀸয়ার জনꈆ ধনꈆবাদ</string>
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_microsoft">আপিন িক েꈅ েꈁাের অꈆাপিট পযꈇােলাচনা করেত আপিꈵ করেছন? এিট অনꈆানꈆ অিভভাবকেদর অꈆাপ সꀧপেকꈇ জানেত সাহাযꈆ করেব।</string>
+  <!-- EDIT: Do you mind reviewing the app in the Microsoft Store? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_amazon">আপিন িক েꈅ েꈁাের অꈆাপিট পযꈇােলাচনা করেত আপিꈵ করেছন? এিট অনꈆানꈆ অিভভাবকেদর অꈆাপ সꀧপেকꈇ জানেত সাহাযꈆ করেব।</string>
+  <!-- EDIT: Do you mind reviewing the app in the Amazon Appstore? &#13;&#10; This will help other parent learn about the app. -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_ios">আপিন িক েꈅ েꈁাের অꈆাপিট পযꈇােলাচনা করেত আপিꈵ করেছন? এিট অনꈆানꈆ অিভভাবকেদর অꈆাপ সꀧপেকꈇ জানেত সাহাযꈆ করেব।</string>
+  <!-- EDIT: Do you mind reviewing the app in the App Store? &#13;&#10; This will help other parent learn about the app. -->
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtGiveAwayInsta">Instagram অনুসরণকারীেদর জনꈆ উপহার*</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta_1">অꈆাপিট বꈆবহার কের আপনার সꈨানেক টꈆাগ কꈄন যা আমরা ইনꈁাꁀােম পুনরায় েপাꈁ করেত পাির।</string>
+  <string name="txtContinue">চািলেয় যান</string>
+  <string name="txtinspirationbehind">বাꀈচােদর অꈆােপর িপছেন অনুেꁙরণা</string>
+  <string name="txtWorksheetAndColoringPages">ওয়াকꈇশীট &amp; রিঙন পাতা</string>
+  <string name="txtTapToGetWorkAndColoring">বাꀈচােদর জনꈆ ওয়াকꈇশীট ডাউনেলাড, িꁙꀢট এবং অনুশীলন কꈄন।</string>
+  <!-- Download, print, and practice free worksheets for kids to make learning fun. -->
+  <string name="txtPrintableWorksheet">মুꁖণেযাগꈆ ওয়াকꈇশীট</string>
+  <string name="txtGreatWayTolearn">েশখার দাꈄণ উপায় &amp; অনুশীলন করা</string>
+  <!-- <string name="txtChangeLanguageHere_EN" comment="This is a button text.">Change preferred language here.</string> -->
+  <string comment="This is a text to message by the founder of the company to the users. Please see the attached image for reference. (settings-kids.PNG)" name="txt_messagefromdave">েেথক বাতꈇা</string>
+  <!-- New Settings -->
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">েহাম</string>
+  <string name="txt_menuoption_settings">েসিটংস</string>
+  <string name="txt_menuoption_shop">েদাকান</string>
+  <string name="txt_menuoption_kidsapps">বাꀈচােদর অꈆাপ</string>
+  <string name="txt_menuoption_parentapps">িপতামাতার অꈆাপস</string>
+  <string name="txt_menuoption_worksheets">ওয়াকꈇশীট</string>
+  <!-- <string name="txt_messagefromdave" comment="This is a text to message by the founder of the company to the users. Please see the attached image for reference. (settings-kids.PNG)">MESSAGE FROM </string> -->
+  <string name="txt_getfeaturedon">ইনꈁাꁀােম ৈবিশꈩꈆযুꈡ হন</string>
+  <string name="txt_tagus">@RVAppStudios টꈆাগ কꈄন এবং আমােদর গেꀰপর অংশ েহান</string>
+  <!-- Tag @RVAppStudios and be a part of our stories -->
+  <string name="txt_heading_printables">মুꁖণেযাগꈆ</string>
+  <string name="txt_watchinspirationbehind">বাꀈচােদর অꈆােপর িপছেন অনুেꁙরণা েদখুন!</string>
+  <string name="txt_supportandrate">সমথꈇন এবং েরট অꈆাপ</string>
+  <string name="txt_followusandhelp">Instagram-এ ৈবিশꈩꈆযুꈡ হন</string>
+  <string comment="PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE. Please see the attached image for reference. (settings-kids.PNG)" name="txt_founderof">(RV AppStudios-এর ꁙিতꀳঠাতা)</string>
+  <string name="txt_getfeatured">Instagram-এ ৈবিশꈩꈆযুꈡ হন</string>
+  <string name="txt_takeaphoto-videoof">আমােদর অꈆাপ বꈆবহার কের বা শংসাপꁔ ꁀহণ কের িশꈧর ছিব/িভিডও তুলুন।</string>
+  <string name="txt_sharetagusonInstagram">েশয়ার কꈄন &amp; ৈবিশꈩꈆযুꈡ হওয়ার সুেযােগর জনꈆ আমােদর Instagram @RVAppStudios-এ টꈆাগ কꈄন৷</string>
+  <string name="txt_watchkidsrhymes">বাꀈচােদর ছড়া েদখুন &amp; িশꀁামূলক িভিডও</string>
+  <string name="txt_appsforkidsby">RV AppStudios-এর বাꀈচােদর েগম</string>
+  <string name="txt_appsforparentsby">RV AppStudios ꈱারা িপতামাতার েগম</string>
+  <string name="txt_worksheets">ওয়াকꈇশীট</string>
+  <string name="txt_coloringpage">রিঙন পৃꀳঠা</string>
+  <string name="txt_downloadmoreworksheet">আমােদর Pinterest পৃꀳঠা েথেক আরও ওয়াকꈇশীট ডাউনেলাড কꈄন</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txt_FollowUs">েসাশꈆাল িমিডয়ােত আমােদর অনুসরণ কꈄন</string>
+  <string name="txt_FollowUsDesc">আমােদর Instagram এবং YouTube পৃꀳঠা েদখুন</string>
+  <!-- New our story: may 30 -->
+  <string name="txtDearParentsTeachers">িꁙয় িপতামাতা এবং িশꀁকরা</string>
+  <string name="txtOurStorySettings">    িꁙত মোস 30,000,000 িটরও েিবশ িশꈧ আমোদর িশꀁামূলক অꈆাপ বꈆবহার েকর, আমরা িশেꈧদর িশꀁামূলক অꈆোপর িেবꀲবর বৃহꈵম িবকাশকারী েহꈀয়ছ। এবং আমরা িএট সꀧপূণꈇ িবনামেূলꈆর জনꈆ চিােলয় যিাꈠ।
+
+    েকন? — যখন িআম একজন িঅভভাবক হলাম, তখন িআম জানতাম েয আমার েেময় বড় হওয়ার সোথ সোথ তোক েসবꈇাꈵম িশꀁা এবং েসরা সেুযাগ েদওয়ার জনꈆ িআম সিবকছু করব। িআম িবꀲবাস িকর েয েঅনক িঅভভাবক তোদর সꈨােনদর িেনেজদর েেচয় েিবশ সেুযাগ বা আরও ভাল িশꀁা েদওয়ার আকাꀇꀁোক ꈑীকার েকর।
+
+    িকꈨু সব বাবা-মোয়রই তোদর সꈨােনদর বাꈀড়র কোজ সাহাযꈆ করার সময় বা ꀁমতা থোক না। এবং িআম আমার িেনজর েেময়র জনꈆ যতটা ভাল েেচꈀয়ছলাম, আমার েমন েহꈀয়ছল এটা অনꈆাযꈆ েয সারা িেবꀲবর লꀁ লꀁ িশꈧ এমিনক ꁙািথমক িশꀁার জনꈆও একই সেুযাগ পোব না বা পেড়ত এবং িলেখত িশেখব না।
+
+    িআম উপিলꉀ েকিরছ েয একজন অꈆাপ িবকাশকারী িহসোব, আমার িএট সেꀧপকꈇ িকছু করার সেুযাগ িছল। — লোভর জনꈆ নয়, বরং িেবꀲবর িিবভꈣ ꁙোꈨর িশেꈧদেরক এিকট িেবনাদনমূলক উপোয় গণনা, বানান এবং িগেণতর েমতা েꁙয়াজনীয় দꀁতা েশখার ꁙািথমক সূচনা িেদত।
+
+    তাই িআম RV AppStudios-এর িশেꈧদর িশꀁামূলক অꈆাপ শাখা চালু েকিরছ যোত িবনামেূলꈆ অꈆাপ ৈিতর করা যায় যোত বাꀈচোদর েগম েখলার মােধꈆম তোদর সৃজনশীলতা, ꈔিৃতিশꈡ এবং ৈযিাꈡক িচꈨাভাবনা িবকোশ সহায়তা করা যায়।
+
+    িএট অজꈇন কেরত, আমোদর বাꀈচোদর জনꈆ অꈆাপ এবং েগমিꈐেলক িনরাপদ রােখত েহব। তাই িআম আমোদর অনꈆানꈆ অꈆাপ েেডভলেপমꀢট বꈆবসা েেথক লাভ িিবেনয়াগ করার িসꈴাꈨ িেনꈀয়ছ যোত েকানও িবꀂাপন ছাড়াই 100% িবনামেূলꈆ বাꀈচোদর অꈆিােꈅকশন ৈিতর করা যায় এবং অꈆাপ-মধꈆꈓ েকনাকাটাও করা যায় না। — ꈧধুমাꁔ যারা এই অꈆাপস েেথক উপকৃত েহব তারা হল িশꈧ।
+
+    িꁙ-ꈗুল লাꈀনꈇং অꈆোপর মােধꈆম বাꀈচারা তোদর সꀧꁙদোয়র িপরবেতꈇনর িভবষꈆৎ েনতা েহয় উেঠত েদখাই আমোদর েআবগ। এবং আমরা িএট ঘেটত আমোদর েআবগ িেনেজদর অথꈇায়ন! </string>
+  <!-- EDIT: replace company name -->
+  <!-- <string name="txtOurStorySettings">With 12 million monthly downloads of our games coming from our free kids' apps, we have become one of the world's largest developers of Children's Educational Apps. "And we continue to do it completely for FREE."</string> -->
+  <!--  EDIT: ### to 10-->
+  <!-- <string name="txtOurStorySettings2">"Why?" -When I became a parent, I knew I would do everything to give my daughter the best education and the best opportunities as she grows up. I believe many parents recognize the longing to give their kids more opportunities or better education than they had themselves.</string> -->
+  <!-- <string name="txtOurStorySettings3">But not all parents have the time or ability to help their children with their homework. And as much as I wanted the best for my own daughter, I felt it was unfair that tens of millions of kids all over the world would not get same opportunity for even basic education or learn to read and write.</string> -->
+  <!-- <string name="txtOurStorySettings4">I realized that as an app developer, I had opportunity to do something about it. -"Not for profit", but to give children from all corners of the world early start learning essential skills like counting, spelling, and math in entertaining way.</string> -->
+  <!-- <string name="txtOurStorySettings5">So I launched children's educational app branch of "RV AppStudios" with purpose to produce FREE apps helping children develop their creativity, memory and logical thinking by playing games.</string> -->
+  <!-- <string name="txtOurStorySettings6">To achieve that, we needed to keep the apps and games safe for the kids. So I decided to invest profits from our other app development business to make "100% FREE" kids' applications with "NO ADS" and "NO in-app purchases." -The only ones who should benefit from these apps are the children.</string> -->
+  <!-- <string name="txtOurStorySettings7">Our passion is to see children getting head start through pre-school learning apps, becoming the future leaders of change in their communities. And we finance our passion ourselves to make it happen!</string> -->
+  <!--  EDIT: combine above all 1 to 7 -->
+  <string name="txtWatchUsYouTube">ইউিটউেব আমােদর েদখুন</string>
+  <string name="txtRateApp">এখনই েরট িদন</string>
+  <string name="txtSubscribeYT">YouTube-এ সাবꈉাইব কꈄন</string>
+  <string name="txtCheckYTVideo">বাꀈচােদর ছড়া এবং িশꀁামূলক িভিডও েদখুন</string>
+  <!-- Check out our kids' rhymes and educational videos -->
+  <string name="txtWatchNowBtn">এখনই েদখুন</string>
+  <string name="txtContinueBtn">চািলেয় যান</string>
+  <!-- <string name="txtYT_Banner">Nursery Rhymes &amp; Kids Songs, Watch Us on YouTube!</string> -->
+  <string name="txt_DownloadNowCap">এখনই ডাউনেলাড কꈄন</string>
+  <string name="txt_Play_nowCap">এখন েখলুন</string>
+  <string name="txt_ConnectionErrorMsg1">ইꀢটারেনট সংেযাগ বꈆথꈇ হেয়েছ৷</string>
+  <!-- EDIT: No Internet Connection. -->
+  <string name="txt_ConnectionErrorMsg2">অনুꁀহ কের পের আবার েচꈩা কꈄন!</string>
+  <!-- EDIT: Remove - Unable To Connect and only Please Try Again Later. -->
+  <!-- NEW FOR PUZZLE KIDS  -->
+  <!--Mode Name-->
+  <string name="txt_DragPictures">িচꁔꈐিল েটেন আনুন</string>
+  <string name="txt_ShapePuzzle">আকৃিতর ধাঁধা</string>
+  <string name="txt_PictureMystery">ছিব রহসꈆ</string>
+  <string name="txt_JigsawPuzzle">িজগস ধাঁধা</string>
+  <!---->
+  <string name="txt_MagneticEffect">চুꀧবকীয় ꁙভাব টুকরা েযাগদান</string>
+  <string name="txt_JigsawModeSettings">িজগস েমাড েসিটংস</string>
+  <string name="txt_SelectfromPlayMode">েꈅ েমাড েথেক িনবꈇাচন কꈄন</string>
+  <string name="txt_Pieces">টুকেরাꈐিল</string>
+  <string name="txt_PuzzleAssist">ধাঁধা সহায়তা</string>
+  <string name="txt_ShowImginBg">পটভূিমেত িচꁔ েদখান</string>
+  <string name="txt_ShowTimer">টাইমার েদখান</string>
+  <string name="txt_HideLines">লাইন লুকান</string>
+  <string name="txt_hidelines">লাইন লুকান:</string>
+  <string name="txt_SelectJigsawStyle">িজগস ৈশলী িনবꈇাচন কꈄন</string>
+  <string name="txt_DearParents">িꁙয় অিভভাবকগণ,</string>
+  <string name="txt_MainContaintAssistMode">আমরা নতুন ৈবিশꈩꈆ েযাগ কেরিছ আমরা মেন কির আপিন এবং আপনার সꈨানেদর পছꀢদ হেব! ধাঁধা সহায়তা বাꀈচােদর জনꈆ ধাঁধা সমাধান কের না, এিট তােদর কীভােব একিট ধাঁধা সমাধান করেত হয় তা েশখােত সহায়তা কের। বাইেরর অংশꈐিল িদেয় ꈧꈄ করা এবং আপনার পেথ কাজ করা সবꈇদা ভাল৷ পাজল অꈆািসꈁ সিꀸয় করা হেল, বাইেরর টুকেরাꈐিল ꁙথেম ꁙদꈀশꈇত হেব, বাꀈচােদর পꈴিতগত উপােয় ধাঁধাꈐিল সꀧপূণꈇ করার অিভꀂতা েদেব৷ আপিন এিট জানার আেগ, তারা িনেজরাই বড় 36 টুকেরা ধাঁধা সমাধান করেত ꁙꈤুত হেব!</string>
+  <string name="txt_ThanksGiving">আমােদর সােথ েশখার জনꈆ ধনꈆবাদ,</string>
+  <string name="txt_Picture">িচꁔ</string>
+  <string name="txt_Duration">সময়সীমা</string>
+  <string name="txtDownload">ডাউনেলাড কꈄন</string>
+  <string name="txt_install_now">এখন ইꀢসটল কꈄন</string>
+  <string name="txt_no_of_puzzle_pieces">ধাঁধার টুকেরা সংখꈆা</string>
+  <string name="txt_showimage">িচꁔ েদখান:</string>
+  <string name="txt_select_puzzle">ধাঁধা িনবꈇাচন কꈄন</string>
+  <string name="txt_for_moreOptions_Holdfor2Seconds">আরও িবকেꀰপর জনꈆ 2 েসেকꈕ ধের রাখুন</string>
+  <string name="txt_help_report_share">আপনার সꈨান দাꈄণ করেছ! আপনার বꈳুেদর সােথ ফলাফল েশয়ার কꈄন।</string>
+  <string name="txtPhoto_Puzzle">িচেꁔরা</string>
+  <string name="txtWith_Audio">ধাঁধা</string>
+  <string name="txtPhotoWithAudio">িচেꁔর ধাঁধা</string>
+  <!-- EDIT: above -->
+  <string name="txtPhoto_Bundle">অিডও সহ</string>
+  <string name="txt_download_limit_header">িচেꁔর বািꈕল!</string>
+  <!--Download Limit Reached-->
+  <string name="txt_download_limit_detail">ডাউনেলাড করা পাজলꈐিল েখলুন এবং কেয়ক িমিনেটর মেধꈆ িফের আসুন</string>
+  <!--Come back after-->
+  <string name="txtDownload_Settings">েসিটংস ꈉীন েথেক িচꁔ ডাউনেলাড কꈄন।</string>
+  <!--Parents can download new photos by going to the settings screen-->
+  <string name="txtDownload_Photo_Bundle">িচꁔ বািꈕল ডাউনেলাড কꈄন</string>
+  <string name="txtPack">পꈆাক ###</string>
+  <string name="txtDownload_Puzzle_Pack">ধাঁধার পꈆাক ডাউনেলাড করা হেꈠ</string>
+  <string name="txt_mayTakeTime">িচꁔ ডাউনেলাড হেꈠ। অেপꀁা করার সময় অনꈆানꈆ ধাঁধা েখলুন।</string>
+  <string name="txt_play_other_mode">অনꈆ
+েমােড েখলুন</string>
+  <string name="txt_play_other_puzzles">অনꈆ
+ধাঁধা েখলুন</string>
+  <string name="txt_Other_mayTakeTime">ডাউনেলাড চলেছ।</string>
+  <!--It seems like downloading is already running, please try after some time.-->
+  <string name="txt_download_complete">ডাউনেলাড েশষ</string>
+  <string name="txt_download_detail">ꁙধান েমনু েথেক নতুন ধাঁধা অꈆােꈘস কꈄন।</string>
+  <!--Your new puzzles have been downloaded! Access them from the main menu.-->
+  <string name="txtMore_Picture">শীꁁই আসেছ</string>
+  <!--More pictures are coming soon!-->
+  <string name="txt_downloadfromsetting_parent">অিভভাবকরা েসিটংস ꈉীেন িগেয় নতুন পাজল ডাউনেলাড করেত পােরন।</string>
+  <string ScaleFactor="1" name="txtChangePieces">টুকেরা পিরবতꈇন</string>
+  <string name="txtFeedback">ꁙিতিꀸয়া</string>
+  <string name="txtPrintableSmall">মুꁖণেযাগꈆ</string>
+  <string name="txtOurStorySettingsNew">আমােদর গꀰপ</string>
+  <string ScaleFactor="1" name="txt_gamename">বাꀈচােদর ধাঁধা: িজগস ধাঁধা</string>
+  <string ScaleFactor="1" name="txt_gamenameiOS">বাꀈচােদর ধাঁধা: িজগস ধাঁধা</string>
+  <string ScaleFactor="1" name="txt_SelectDifficulty">অসুিবধা িনবꈇাচন কꈄন:</string>
+  <string ScaleFactor="1" name="txt_Easy">সহজ</string>
+  <string ScaleFactor="1" name="txt_Medium">মধꈆম</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">বাꀈচােদর</string>
+  <string name="txt_rvappstudiosYT">RV AppStudios এখন YouTube-এ৷</string>
+  <string name="txt_textrhymesYT">িশꀁামূলক গান &amp; নাসꈇাির রাইমস</string>
+  <!-- YouTube NEW - END -->
+  <string ScaleFactor="1" name="txt_Cartoons">কাটꈇুনꈐিল</string>
+  <string ScaleFactor="1" name="txt_Animals">ꁙাণীꈐিল</string>
+  <string ScaleFactor="1" name="txt_Princess">রাজকুমারী</string>
+  <string ScaleFactor="1" name="txt_Mermaid">মৎসকনꈆা</string>
+  <string ScaleFactor="1" name="txt_Funny">হাসꈆকর</string>
+  <string ScaleFactor="1" name="txt_Play">েখলা</string>
+  <string ScaleFactor="1" name="txt_Underwater">জেলর িনেচ</string>
+  <string ScaleFactor="1" name="txt_Fruits">ফলꈐিল</string>
+  <string ScaleFactor="1" name="txt_Food">খাদꈆ</string>
+  <string ScaleFactor="1" name="txt_Nature">ꁙকৃিত</string>
+  <string ScaleFactor="1" name="txt_Transportation">পিরবহন</string>
+  <string ScaleFactor="1" name="txt_Birds">পািখꈐিল</string>
+  <string ScaleFactor="1" name="txt_Delicious">সুꈑাদু</string>
+  <string ScaleFactor="1" name="txt_Mixed">িমꁨ</string>
+  <!-- Report Translation Error : june 3 -->
+  <string name="txt_TranslationFeedback">অনুবােদর ꁙিতিꀸয়া</string>
+  <string name="txt_TranslationFeedbackInfo">একিট অনুবাদ ꁔুিট িরেপাটꈇ কꈄন। অনুꁀহ কের েকােনা সংেবদনশীল তথꈆ েশয়ার করেবন না।</string>
+  <string name="txt_send">পাঠান</string>
+  <string name="txt_TranslationFeedbackHelp">অনুবাদ উꈣত করেত আমােদর সাহাযꈆ কꈄন। আপিন ভুল খুঁেজ েপেল এখােন িরেপাটꈇ কꈄন।</string>
+  <!-- **************************** -->
+  <!-- NO NEED TO DO LOCALIZATION -->
+  <string name="txt_gummy_desc" ScaleFactor="1">Gummy Paradise is a fun and colorful drag and connect puzzle adventure that lets you explore a world filled with candy!</string>
+  <string name="txt_fruitblast_desc" ScaleFactor="1">Fruit Cube Blast is a fun puzzle game you can enjoy for FREE! Fresh fruit flavors are just a few taps away! Download now and start playing!</string>
+  <string name="txt_fruitblast_desc_1" ScaleFactor="1">Fruit Cube Blast is a fun puzzle game you can enjoy for FREE! Fresh fruit flavors are just a few taps away! Download now and start playing!</string>
+  <string name="txt_TitleLanguage">বাংলা</string>
+  <string name="txt_WhYFREE_Title">Why Free and without Ads?</string>
+  <string name="txt_txt1_ItsFree">Puzzle Kids - Jigsaw Puzzles is a project born out of passion. Our goal is to reach kids across the world to give them a little extra educational advantage regardless of their location or schooling options.</string>
+  <string name="txt_txt2_ItsFree">We want children to learn, which is why we built Puzzle Kids as a full featured app with no third party ads or in-app purchases. It’s easy to download and it doesn’t cost a thing, just tap and start the fun.</string>
+  <string name="txt_txt3_ItsFree"> Parents can do their part to help, as well. Share this app with friends, family, daycares, and preschools. Post about it on Facebook or Twitter. Even one mention can make a huge difference in a child’s life.</string>
+  <string name="txt_txt4_ItsFree">It’s tough to find good, kid friendly games these days. We at RV AppStudios are parents ourselves, so we know this challenge firsthand. It’s our goal to keep making free educational apps for kids, but we need your help to spread the word. Together, we can make a difference!</string>
+  <string name="txt_txt5_ItsFree">Thank you for caring about Children's education!</string>
+  <string name="txt_txt6_ItsFree">- RV AppStudios Management</string>
+  <string name="txt_ABC_Name">ABC Kids - Tracing &amp; Phonics</string>
+  <string name="txt_ABC_Desc">Fun phonics &amp; alphabet tracing game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_Spell_Name">ABC Spelling - Spell &amp; Phonics</string>
+  <string name="txt_Spell_Desc">Best free spelling and phonics game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_123_Name">123 Numbers - Count &amp; Tracing</string>
+  <string name="txt_123_Desc">Fun free way for toddlers &amp; preschoolers to learn numbers, counting, &amp; tracing.</string>
+  <string name="txt_Math_Name">Math Kids - Add, Subtract, Count, and Learn</string>
+  <string name="txt_Math_Desc">Fun free way for preschoolers to learn addition, subtraction, counting and math!</string>
+  <string name="txt_Color_Name">Colors &amp; Shapes - Kids Learn Color and Shape</string>
+  <string name="txt_Color_Desc">A free game for kids that teaches colors and shapes through fun learning games!</string>
+  <string name="txt_Puzzle_Name">Puzzle Kids - Animals Shapes and Jigsaw Puzzles</string>
+  <string name="txt_Puzzle_Desc">A fun, free, and educational jigsaw puzzle game for kids and preschoolers.</string>
+  <string name="txt_English">English</string>
+  <string name="txt_Hindi">हदी</string>
+  <string name="txt_Marathi">मराठी</string>
+  <string name="txt_Spanish">Español</string>
+  <string name="txt_French">Français</string>
+  <string name="txt_Germany">Deutsch</string>
+  <string name="txt_Portuguese">Português</string>
+  <string name="txt_Russian">русский</string>
+  <string name="txt_Punjabi">ਪੰਜਾਬੀ</string>
+  <string name="txt_Italian">Italiano</string>
+  <string name="txt_Turkish">Türkçe</string>
+  <string name="txt_Japanese">日本語</string>
+  <string name="txt_Korean">한국어</string>
+  <string name="txtShareNow1">SUPPORT KIDS EDUCATION</string>
+  <string name="txtShareNow2">Please share and support kids education. Tell parents, teachers, schools and non-profits. Thank you!</string>
+  <string name="txtShareNow3">Your reviews and support inspire us to create more free kids apps.</string>
+  <string name="txtShareNow4">Support us in our goal of helping 1 billion kids!</string>
+  <string name="txtShareNow">Share Now</string>
+  <string name="txtWhyFreeTitle1">FREE EDUCATION</string>
+  <string name="txtWhyFreeDesc1">Education is important for young minds. Unfortunately, many children in cities, towns, and remote areas around the world have poor access to quality learning materials. With this app, we can make a difference.</string>
+  <string name="txtWhyFreeTitle2">SHARING</string>
+  <string name="txtWhyFreeDesc2">Technology can help us reach children across the globe and give them a head start with free educational tools. You can help by sharing this app with other parents, daycares, non-profits, and friends. All it takes is a few seconds to change the lives of countless children.</string>
+  <string name="txtWhyFreeTitle3">GIFT OF LEARNING</string>
+  <string name="txtWhyFreeDesc3">We built our educational apps for one reason: to help kids learn. We're parents ourselves, and we know how difficult it is to find teaching materials that children enjoy. This app is our way of helping kids discover the joys of learning and empower them through education.</string>
+  <string name="txtQuickFacts">Quick Facts</string>
+  <string name="txtShareToSupport">Share if you support education</string>
+  <string name="txt1MUsers">1 MILLION MONTHLY APP USERS AND COUNTING</string>
+  <string name="txtQuickFact1">25,000,000 kids have never attended primary school.</string>
+  <string name="txtQuickFact2">131 million girls worldwide are out of school (2015).</string>
+  <string name="txtQuickFact3">274 million primary school children worldwide are not learning basic foundational skills necessary to lead productive and healthy lives.</string>
+  <string name="txtQuickFact4">Education is the most powerful weapon which you can use to change the world. - Nelson Mandela</string>
+  <string name="txtQuickFact5">150 million children ages 3 to 5 who do not have access to pre-primary education.</string>
+  <string name="txtQuickFact6">Education = the key to unlock the limitless potential.</string>
+  <string name="txtChangeLanguageHere_English">Change preferred language here.</string>
+  <string name="txtChangeLanguageHere_German">Spiele in deiner Sprache.</string>
+  <string name="txtChangeLanguageHere_Spanish">Juega en tu idioma.</string>
+  <string name="txtChangeLanguageHere_French">Jouez dans votre langue</string>
+  <string name="txtChangeLanguageHere_Hindi">पसंदीदा भाषा यहां से बदलें।</string>
+  <string name="txtChangeLanguageHere_Italian">Gioca nella tua lingua.</string>
+  <string name="txtChangeLanguageHere_Japanese">自分の言語でプレイ。</string>
+  <string name="txtChangeLanguageHere_Korean">모국어로 플레이.</string>
+  <string name="txtChangeLanguageHere_Marathi">पसंदीची भाषा येथून बदला.</string>
+  <string name="txtChangeLanguageHere_Punjabi">ਇੱਥੇ ਪ੍ਰਚਲਿਤ ਭਾਸ਼ਾ ਬਦਲੋ.</string>
+  <string name="txtChangeLanguageHere_Portuguese">Jogue no Seu Idioma.</string>
+  <string name="txtChangeLanguageHere_Russian">Играйте на своем языке.</string>
+  <string name="txtChangeLanguageHere_Turkish">Kendi Dilinde Oyna.</string>
+  <!-- <string name="txtEnglish_EN">English</string> -->
+  <!-- <string name="txtGerman_DE">Deutsch</string> -->
+  <!-- <string name="txtSpanish_ES">español</string> -->
+  <!-- <string name="txtFrench_FR">Français</string> -->
+  <!-- <string name="txtHindi_HI"> िहदी</string> -->
+  <!-- <string name="txtItalian_IT">Italiano</string> -->
+  <!-- <string name="txtJapanese_JA">日本語</string> -->
+  <!-- <string name="txtKorean_KO">한국어</string> -->
+  <!-- <string name="txtMarathi_MR">मराठी</string> -->
+  <!-- <string name="txtPanjabi_PA">ਪੰਜਾਬੀ</string> -->
+  <!-- <string name="txtPortuguese_PT">Português</string> -->
+  <!-- <string name="txtRussian_RU">русском</string> -->
+  <!-- <string name="txtTurkish_TR">Türkçe</string> -->
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think
+  about where you want them to be in 10, 20 or 30
+  years. What opportunities do you want them to have
+  in life? A good education? A position from where they
+  can make a positive difference for their families and
+  community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best
+  opportunities we as parents and communities can
+  give them. But not all parents have the time or ability
+  to help their children with their homework. And most
+  of us, as parents, can probably recognize the wish for
+  our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to
+  give my daughter the best education and the best
+  opportunities as she grows up. But at the same time,
+  I felt it was unfair that tens of millions of kids all over the
+  world, would not get the same opportunity for even a basic
+  education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps
+  branch of &lt;b&gt;RV AppStudios&lt;/b&gt; to help children get an early
+  start learning essential skills like counting, spelling,
+  and math… And giving those apps away for &lt;b&gt;FREE!&lt;/b&gt;</string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and
+  having fun! So we develop entertaining &lt;b&gt;FREE&lt;/b&gt; kids’
+  apps that lets children develop their creativity and test
+  their intelligence with fun jigsaw puzzles, challenging
+  memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming
+  available in all corners of the world.
+  That is our opportunity as app developers to reach
+  and make a positive difference for children
+  who do not have access to schools or books,
+  but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all
+  corners of the world an educational advantage,
+  but especially to teach those kids who otherwise
+  don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills creates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a
+  living doing what we love - developing gaming apps
+  (for adults). Now we want to give back to children
+  around the world by investing our company profits
+  into creating some of the most popular apps for
+  toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more
+  rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or
+  in-app promotions. That’s why we keep our kids’
+  applications &lt;b&gt;100% AD FREE&lt;/b&gt; and with &lt;b&gt;No in-app&lt;/b&gt;&lt;b&gt;purchases.&lt;/b&gt; The only way we can make preschool
+  learning apps available to all children, is by keeping it
+  100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us
+  how much their children have developed using our apps
+  and playing our games, it shows us that our tiny
+  contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back
+  and make a difference. Especially that the children
+  getting a head start through pre-school learning apps,
+  becomes the future leaders of change in their
+  communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 250 million people have downloaded
+our mobile games and Free Kids’ Apps.     &lt;b&gt;- Currently&lt;/b&gt;&lt;b&gt; that’s over 15 million downloads every month!&lt;/b&gt; More than
+two-thirds (14 million) of those downloads come from
+parents wanting to help their kids begin learning from
+an early age, effectively reducing the risk of falling
+behind as they start in school. It’s these millions of
+children around the world getting a chance for a better
+future that fuels our passion to continue!</string>
+  <string name="txtWhyItsFreeBannerPage1Txt1Tall" ScaleFactor="1">Take a moment to look at your children and think about where you want them to be in 10, 20 or 30 years. What opportunities do you want them to have in life? A good education? A position from where they can make a positive difference for their families and community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2Tall" ScaleFactor="1">Our children are our future, and they deserve the best opportunities we as parents and communities can give them. But not all parents have the time or ability to help their children with their homework. And most of us, as parents, can probably recognize the wish for our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3Tall" ScaleFactor="1">When I became a parent, I knew I would do everything to give my daughter the best education and the best opportunities as she grows up. But at the same time, I felt it was unfair that tens of millions of kids all over the world, would not get the same opportunity for even a basic education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4Tall" ScaleFactor="1">That’s why I decided to launch the educational apps branch of &lt;b&gt;RV AppStudios&lt;/b&gt; to help children get an early start learning essential skills like counting, spelling, and math… And giving those apps away for &lt;b&gt;FREE!&lt;/b&gt;</string>
+  <string name="txtWhyItsFreeBannerPage1Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1Tall" ScaleFactor="1">Children are meant to learn by playing games and having fun! So we develop entertaining &lt;b&gt;FREE&lt;/b&gt; kids’ apps that lets children develop their creativity and test their intelligence with fun jigsaw puzzles, challenging memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2Tall" ScaleFactor="1">Mobile devices and internet connection is becoming available in all corners of the world. That is our opportunity as app developers to reach and make a positive difference for children who do not have access to schools or books, but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3Tall" ScaleFactor="1">Our apps are developed to give preschoolers from all corners of the world an educational advantage, but especially to teach those kids who otherwise don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4Tall" ScaleFactor="1">Because getting an early start learning universal skills creates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1Tall" ScaleFactor="1">My team and I have been blessed to be able to make a living doing what we love - developing gaming apps (for adults). Now we want to give back to children around the world by investing our company profits into creating some of the most popular apps for toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1Tall" ScaleFactor="1">- We simply find making a difference much more rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2Tall" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or in-app promotions. That’s why we keep our kids’ applications &lt;b&gt;100% AD FREE&lt;/b&gt; and with &lt;b&gt;NO in-app purchases.&lt;/b&gt; The only way we can make preschool learning apps available to all children, is by keeping it 100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3Tall" ScaleFactor="1">Every time we read reviews from happy parents, telling us how much their children have developed using our apps and playing our games, it shows us that our tiny contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4Tall" ScaleFactor="1">We hope our efforts can inspire others to give back and make a difference. Especially that the children getting a head start through pre-school learning apps, becomes the future leaders of change in their communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1Tall" ScaleFactor="1">So far, more than 400 million people have downloaded our mobile games and Free Kids’ Apps. &lt;b&gt;- Currently that’s over 15 million downloads every month!&lt;/b&gt; More than two-thirds (14 million) of those downloads come from parents wanting to help their kids begin learning from an early age, effectively reducing the risk of falling behind as they start in school. It’s these millions of children around the world getting a chance for a better future that fuels our passion to continue!</string>
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="Word_Search" ScaleFactor="1">Word Search</string>
+  <string name="Jigsaw_Puzzles_Clash" ScaleFactor="1">Jigsaw Puzzles</string>
+  <string name="Balloon_Paradise" ScaleFactor="1">Balloon Paradise</string>
+  <string name="Christmas_Cookie" ScaleFactor="1">Christmas Cookie</string>
+  <string name="Fruit_Cube_Blast" ScaleFactor="1">Fruit Cube Blast</string>
+  <string name="Gummy_Paradise" ScaleFactor="1">Gummy Paradise</string>
+  <string name="Ice_Cream_Paradise" ScaleFactor="1">Ice Cream Paradise</string>
+  <string name="Pastry_Pop_Blast" ScaleFactor="1">Pastry Pop Blast</string>
+  <string name="Find_The_Differences" ScaleFactor="1">Find The Differences</string>
+  <string name="4_Pics_1_Word" ScaleFactor="1">Pics - Guess the word</string>
+  <string name="2_Pics_1_Word" ScaleFactor="1">Word Pics - Word Games</string>
+  <string name="Cake_Blast" ScaleFactor="1">Cake Blast</string>
+  <string name="Jewel_Gem" ScaleFactor="1">Jewel Gem</string>
+  <string name="Jigsaw_Puzzles_Hexa" ScaleFactor="1">Jigsaw Puzzles Hexa</string>
+  <string name="Odd_One" ScaleFactor="1">Find The Difference</string>
+  <string name="Color_Hexa" ScaleFactor="1">Block Puzzle</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txt_EnglishWithEng">English</string>
+  <string name="txt_FrenchWithEng">français (French)</string>
+  <string name="txt_GermanyWithEng">Deutsch (German)</string>
+  <string name="txt_HindiWithEng">हदी (Hindi)</string>
+  <string name="txt_MarathiWithEng">मराठी (Marathi)</string>
+  <string name="txt_PortugueseWithEng">Português (Portuguese)</string>
+  <string name="txt_RussianWithEng">Русский (Russian)</string>
+  <string name="txt_SpanishWithEng">español (Spanish)</string>
+  <string name="txtDearParents">Dear Parents,</string>
+  <string name="txtParentsInfoNote1">Jigsaw Puzzles Clash is our latest game built for family-friendly entertainment. It includes hundreds of free puzzles, two jigsaw modes, custom puzzle creation, and both single and multiplayer options.</string>
+  <string name="txtParentsInfoNote2">We have not included a link here because the game is not listed under Google Family. You can find it by searching for "Jigsaw Puzzles Clash" in the Google Play Store.</string>
+  <string name="txtParentsInfoNote3">We went out of our way to make sure the new game is a fun experience. It's free to download, too, so grab it and enjoy!</string>
+  <string name="txtThanksForSupport">Thanks for your support!</string>
+  <string name="txtTeamName">RV AppStudios Team</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 14 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txt_messagefromdave1">িভেভক </string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txt_Ant">Ant</string>
+  <string name="txt_Bat">Bat</string>
+  <string name="txt_Bee">Bee</string>
+  <string name="txt_Bear">Bear</string>
+  <string name="txt_Bird">Bird</string>
+  <string name="txt_Buffalo">Buffalo</string>
+  <string name="txt_Bug">Bug</string>
+  <string name="txt_Butterfly">Butterfly</string>
+  <string name="txt_Camel">Camel</string>
+  <string name="txt_Cat">Cat</string>
+  <string name="txt_Caterpillar">Caterpillar</string>
+  <string name="txt_Chameleon">Chameleon</string>
+  <string name="txt_Cheetah">Cheetah</string>
+  <string name="txt_Chimpanzee">Chimpanzee</string>
+  <string name="txt_Cockroach">Cockroach</string>
+  <string name="txt_Cow">Cow</string>
+  <string name="txt_Crab">Crab</string>
+  <string name="txt_Crocodile">Crocodile</string>
+  <string name="txt_Crow">Crow</string>
+  <string name="txt_Deer">Deer</string>
+  <string name="txt_Dinosaur">Dinosaur</string>
+  <string name="txt_Dog">Dog</string>
+  <string name="txt_Dolphin">Dolphin</string>
+  <string name="txt_Donkey">Donkey</string>
+  <string name="txt_Duck">Duck</string>
+  <string name="txt_Eagle">Eagle</string>
+  <string name="txt_Elephant">Elephant</string>
+  <string name="txt_Fish">Fish</string>
+  <string name="txt_Fox">Fox</string>
+  <string name="txt_Frog">Frog</string>
+  <string name="txt_Giraffe">Giraffe</string>
+  <string name="txt_Goat">Goat</string>
+  <string name="txt_Goldfish">Goldfish</string>
+  <string name="txt_Gorilla">Gorilla</string>
+  <string name="txt_Grasshopper">Grasshopper</string>
+  <string name="txt_Hamster">Hamster</string>
+  <string name="txt_Hedgehog">Hedgehog</string>
+  <string name="txt_Chicken">Chicken</string>
+  <string name="txt_Hippopotamus">Hippopotamus</string>
+  <string name="txt_Horse">Horse</string>
+  <string name="txt_Kangaroo">Kangaroo</string>
+  <string name="txt_Koala">Koala</string>
+  <string name="txt_Lemur">Lemur</string>
+  <string name="txt_Lion">Lion</string>
+  <string name="txt_Mosquito">Mosquito</string>
+  <string name="txt_Octopus">Octopus</string>
+  <string name="txt_Ostrich">Ostrich</string>
+  <string name="txt_Owl">Owl</string>
+  <string name="txt_Oyster">Oyster</string>
+  <string name="txt_Panda">Panda</string>
+  <string name="txt_Parrot">Parrot</string>
+  <string name="txt_Peacock">Peacock</string>
+  <string name="txt_Penguin">Penguin</string>
+  <string name="txt_Pig">Pig</string>
+  <string name="txt_Rabbit">Rabbit</string>
+  <string name="txt_Sheep">Sheep</string>
+  <string name="txt_Squirrel">Squirrel</string>
+  <string name="txt_Tiger">Tiger</string>
+  <string name="txt_Turtle">Turtle</string>
+  <string name="txt_Zebra">Zebra</string>
+  <string name="txt_LearnWith">Also Learn with Hindi</string>
+  <string name="txtYT_Banner">Nursery Rhymes &amp; Kids Songs, Watch Us on&lt;color=#E70000&gt; YouTube!&lt;/color&gt;</string>
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">আমােদর গꀰপ</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">OUR STORY</string>
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">Why Giving Back Is Important?</string>
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">How do we keep our kids' apps free?</string>
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">OUR IMPACT - 400+ Million Downloads Makes a Difference</string>
+  <string name="txtShareSpreadStory" ScaleFactor="1">Share Our Story, Help 
+Spread The Word!</string>
+  <string name="txt_skip">এꈀড়েয় যান</string>
+  <string name="txt_wait">অেপꀁা কꈄন</string>
+  <string name="txt_langdownloaded">ভাষা ডাউনেলাড করা হেয়েছ</string>
+  <string name="txtInternetIssue">ইꀢটারেনট সংেযােগ সমসꈆা।</string>
+  <string name="title_IndianLanguages">ভারতীয় ভাষা</string>
+  <string name="title_OtherLanguages">অনꈆানꈆ ভাষাসমূহ</string>
+  <string name="txt_ContinueIn">### িদেয় চািলেয় যান</string>
+  <string name="txt_EnglishWord">English</string>
+  <string name="txt_OurKidsGames">আমােদর বাꀈচােদর েগমস</string>
+  <string name="txt_SuggestedLanguages">ꁙꈤািবত ভাষা</string>
+  <string name="txt_VisitOurChannel">আমােদর চꈆােনল িভিজট কꈄন</string>
+  <string name="txt_followusandshare">আমােদর অনুসরণ কꈄন এবং েশয়ার কꈄন</string>
+  <string name="txt_ShowOurStoryBtn">ꁙধান েমনু েথেক "আমােদর গꀰপ েবাতাম" লুকান</string>
+  <string name="txt_ShowShopBtn">ꁙধান েমনু েথেক "শপ েবাতাম" লুকান</string>
+  <string name="txtShopTitleWithWorkbook" ScaleFactor="1">িট-শাটꈇ &amp; বাꀈচােদর জনꈆ িশꀁামূলক বই</string>
+  <string name="txtTShirtForToddler" ScaleFactor="1">বাꀈচােদর জনꈆ িট-শাটꈇ</string>
+  <string name="txtEducationalBooks" ScaleFactor="1">বাꀈচােদর জনꈆ িশꀁামূলক বই</string>
+  <string name="txtShopTitleWithWorkbook2" ScaleFactor="1">LUCAS &amp; FRIENDS িট-শাটꈇ &amp; িশꀁামূলক বই</string>
+  <string name="txtBooksInSetting" ScaleFactor="1">ꁙথম LUCAS &amp; FRIENDS বই</string>
+  <string name="txt_OurImpact">আমােদর ꁙভাব</string>
+  <string name="txt_OurImpactDesc">RV AppStudios আমােদর িবনামূেলꈆর বাꀈচােদর অꈆােপর মাধꈆেম ꁙিত মােস &lt;color=#EB0000&gt;14,000,000&lt;/color&gt;-এর েবিশ বাꀈচােদর িশিꀁত কের।</string>
+  <string name="txt_KidsApp">বাꀈচােদর অꈆাপ</string>
+  <string name="txt_Countries">েদশ</string>
+  <string name="txt_NoOfKidsUseApp">175,000,000 বাꀈচারা আমােদর অꈆাপস বꈆবহার করেব</string>
+  <string name="txt_Hello">হꈆােলা</string>
+  <string name="txt_SettingDesc">You can customize game settings</string>
+  <string name="txt_RvAppStudios">RV AppStudios</string>
+  <string name="txt_LucasAndFriends">Lucas &amp; Friends</string>
+  <string name="txt_ShopDesc2">নতুন িট-শাটꈇ িডজাইন সাꈈািহক েযাগ করা হয়!</string>
+  <string name="txt_LucasAndFriendsShopTitle">LUCAS &amp; FRIENDS T-SHIRTS</string>
+  <string name="txt_AllGamesAreFree">সমꈤ েগম িবনামূেলꈆ এবং েকান িবꀂাপন েনই</string>
+  <string name="txt_HideButtons">েবাতাম লুকান</string>
+  <string name="txt_HideButtonsFromMenu">ꁙধান েমনু েথেক েবাতাম লুকান</string>
+  <string name="txt_SelectParentGate">েসিটং আনলক করার িবকꀰপꈐিল িনবꈇাচন কꈄন৷</string>
+  <string name="txt_VisibleMDstng">ꁙদশꈇেনর জনꈆ েমাড িনবꈇাচন কꈄন</string>
+  <string name="txt_rateThanks">আপনার ভােলাবাসা এবং সহায়তার জনꈆ ধনꈆবাদ। আমরাও আপনােক ভালবািস!</string>
+  <string name="txt_rateFeedback">ধনꈆবাদ, আপিন িক মেন কেরন আমরা তা ꈧনেত চাই। আমােদর মতামত জানান।</string>
+  <string name="txt_rateLetUsKnow">আপনার সꈨান আমােদর অꈆাপিটেক কতটা উপেভাগ কের আমােদর তা জানান।</string>
+  <string name="txt_rateHappySad">আপিন িক অꈆাপিট িনেয় খুিশ?</string>
+  <string name="txt_rateHappy">সুখী</string>
+  <string name="txt_rateSad">SAD</string>
+  <string name="txtRateDesc1">আপিন িক েꈅ েꈁাের অꈆাপিট পযꈇােলাচনা করেত আপিꈵ করেছন? এিট অনꈆানꈆ অিভভাবকেদর অꈆাপ সꀧপেকꈇ জানেত সাহাযꈆ করেব।</string>
+  <string name="txtVeryBadCap">খুবই খারাপ</string>
+  <string name="txtGoodCap">ভাল</string>
+  <string name="txtRateAppBtn">আমােদর েরট িদন</string>
+  <string name="txtRateHdr">আমােদর েরট িদন</string>
+  <string name="FindOurApp" ScaleFactor="1">আমােদর অꈆাপস খুঁজেত RV Appstudios অনুসꈳান কꈄন</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios is on YouTube</string>
+  <string name="english_name">ইংেরিজ</string>
+  <string name="UseOurApps">বাꀈচারা ꁙিত মােস আমােদর িশꀁামূলক অꈆাপ বꈆবহার কের।</string>
+  <string name="Sendfeedback" ScaleFactor="1">ꁙিতিꀸয়া পাঠান</string>
+  <string name="txt_Transport">পিরবহন</string>
+  <string name="txt_birds">পািখ</string>
+  <string name="txt_Toys">েখলনা</string>
+  <string name="txt_Dessert">েডজাটꈇ</string>
+  <string name="Lucas_Room" ScaleFactor="1">লুকাস ꈄম</string>
+  <string name="GiphyTenor" ScaleFactor="1">আপনার GIF কীেবােডꈇ @RVAppStudios খুঁজুন</string>
+  <string name="GiphyStickers" ScaleFactor="1">অꈆািনেমেটড GIF এবং িꈁকার এখন উপলꉀ!</string>
+  <string name="Intro_Text" ScaleFactor="1">সবꈇেশষ খবেরর জনꈆ RVAppStudios.com েদখুন!</string>
+  <string name="Unicorn" ScaleFactor="1">Unicorn</string>
+  <string name="About_Us">আমােদর সꀧপেকꈇ</string>
+  <string name="MessageForAdult1">আমােদর ꁙেতꈆেকর একিট অননꈆ েমধা আেছ। আিম অꈆাপস ৈতির কির। আপিন একজন দুদꈇাꈨ িশꀁক, ডাꈡার, িশꀰপী ইতꈆািদ হেত পােরন। আিম যা ভােলাবািস তা িবনামূেলꈆ েশয়ার কির, তাই আিম আশা কির আপনার দꀁতা েশয়ার করেত আপনােক অনুꁙািণত করব। অনꈆেদর সাহাযꈆ করা আপনােক ভাল েবাধ কের এবং অনꈆেদর অনুꁙািণত কের। আমরা একসােথ িক ꁙভাব েফলেত পাির তা ভাবুন! Lucas &amp; Friends িমশন হল মানুেষর মেধꈆ েসরােক অনুꁙািণত করা। আপনার িনেজর উপােয় অনꈆেদর সাহাযꈆ কের আমােদর সমথꈇন কꈄন.</string>
+  <string name="MessageForAdultTitle">&lt;color=#FF6300&gt;ꁙাꈈবয়ꈗেদর&lt;/color&gt; জনꈆ বাতꈇা</string>
+  <string name="MessageForAdult">ꁙাꈈবয়ꈗেদর জনꈆ বাতꈇা</string>
+  <string name="txt_FunPuzzle">মজার ধাঁধা</string>
+  <string name="txt_ModeinReport">েমাড</string>
+  <string name="LucasFriendPuzzle">বꈳুরা</string>
+  <string name="Character_Puzzle">েসরা বꈳু</string>
+  <string name="Message_Parents">অিভভাবকেদর জনꈆ বাতꈇা</string>
+  <string name="For_Parents">িপতামাতার জনꈆ</string>
+  <string name="Impact_together">ꁙভাব যা আমরা ৈতির করেত পাির</string>
+  <string name="OurImpactKids1">বাꀈচারা আমােদর অꈆাপ বꈆবহার কেরেছ</string>
+  <string name="OurImpactKids">১ িবিলয়ন</string>
+  <string name="we_Inspire">আমরা মানুষেক ভােলা কাজ করেত অনুꁙািণত কির।</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends িবনামূেলꈆ িশꀁামূলক বাꀈচােদর অꈆাপ িদেয় ꈧꈄ কেরেছ একিট পꈆাশন েꁙােজꀃট িহেসেব িবꀂাপন বা ইন-অꈆাপ েকনাকাটা ছাড়াই। আমরা িবেꀲব ভাল করেত, িফিরেয় িদেত এবং ꁙভাব েফলেত আকাꀇখা কির। &lt;color=#ff0018&gt;&lt;size=45&gt;১ িবিলয়নও&lt;/size&gt;&lt;/color&gt;  েবিশ বাꀈচারা আমােদর িশꀁামূলক অꈆাপꈐিল েথেক িশেখেছ। &lt;color=#FF6400&gt;আমরা কখনই কꀰপনাও কিরিন েয একিদন আমরা বাꀈচােদর ꁡꈆাꈕ ৈতির করব এবং েখলনা িবিꀸ করব!&lt;/color&gt;</string>
+  <string name="we_Inspire_msg1">আমােদর অনুꁙািণত করেত এবং সমথꈇেনর জনꈆ ধনꈆবাদ</string>
+  <string name="txtLanguages">ভাষা</string>
+  <string name="Books_Tshirts">বই &amp; িট-শাটꈇ</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: েশখার মজাদার এবং অꈆােꈘসেযাগꈆ করার একিট িমশন! েকােনা িবꀂাপন এবং েকােনা চাজꈇ ছাড়াই িবনামূেলꈆর িশꀁামূলক অꈆাপ - বাꀈচােদর জনꈆ ꈧধুমাꁔ িবꈧꈴ এবং মজাদার িশꀁা।</string>
+  <string name="txtdontshow">আমােক আর েদখােবন না</string>
+  <string comment="This is a label text." name="txt_downloading">ডাউনেলাড হেꈠ</string>
+  <string name="txt_download_photo_video">ফেটা ডাউনেলাড কꈄন</string>
+  <string comment="This is a text for generate report." name="text_generate_report">ꁙিতেবদন ৈতির কꈄন</string>
+  <string comment="This is a text to view the report." name="text_view_report_card">িরেপাটꈇ কাডꈇ েদখুন</string>
+  <string comment="This is a heading text for report card option." name="txt_report_card">িরেপাটꈇ কাডꈇ</string>
+  <string name="Slide_Puzzle">ꀴলাইড &amp; মꈆাচ</string>
+  <string name="Storage_low">পযꈇাꈈ েꈁােরজ েꀴপস েনই</string>
+  <string name="RateUsNew">আপিন িক আমােদর েখলা উপেভাগ করেছন? আপনার পযꈇােলাচনা আমােদর িমশন এবং িবনামূেলꈆর অꈆাপꈐিলেক অনꈆ অিভভাবকেদর কােছ ছꈀড়েয় িদেত সাহাযꈆ কের৷</string>
+  <string name="txtUserChangeMsg1">সꈨােনর েꁙাফাইল সফলভােব পিরবꈀতꈇত হেয়েছ৷</string>
+  <string name="Apparel_Accessories">েপাশাক এবং আনুষািꈹক</string>
+  <string name="best_Seller">েবꈁ েসলার</string>
+  <string name="txtBrandTrust">েয ꁡꈆােꈕ ভরসা করা যায়</string>
+  <string name="txtMission">একিট িমশন আপিন ꁙশংসা করেত পােরন</string>
+  <string name="help_us">আমােদর সাহাযꈆ কꈄন</string>
+  <string name="movement_heading">Lucas &amp; Friends – আমােদর আেꀢদালেন েযাগ িদন</string>
+  <string name="movement_title_1">অিভভাবকেদর অনুꁙািণত করা, িশꈧেদর শিꈡশালী করা, একিট িচরꈓায়ী ꁡꈆাꈕ ৈতির করা</string>
+  <string name="movement_descri_1">আমরা কখনও েকােনা ꁡꈆাꈕ ৈতির করার পিরকꀰপনা কিরিন — আমরা ꈧধু িবেꀲবর সব িশꈧেদর জনꈆ িবনামূেলꈆ, মানসꈲত িশꀁামূলক অꈆাপ বানােত েচেয়িছলাম। েকােনা িবꀂাপন েনই। েকােনা িফ েনই। ꈧধু দয়া, সৃজনশীলতা, আর ভােলাবাসা। যা একসময় েছাꀓট এক েদওয়ার কাজ িহেসেব ꈧꈄ হেয়িছল, এখন তা ১৯২িট েদেশর এক িবিলয়েনরও েবিশ িশꈧর কােছ েপৗঁেছ েগেছ।</string>
+  <string name="movement_title_2">ভােলাবাসা ও দয়ায় গড়া আেꀢদালন</string>
+  <string name="movement_descri_2">Lucas &amp; Friends ꈧꈄ হেয়িছল এমন িকছু অিভভাবেকর ভােলাবাসা েথেক, যারা িবꀲবাস করেতন েশখা আনেꀢদর এবং সবার নাগােলর মেধꈆ থাকা উিচত। এই আেꀢদালেনর আসল শিꈡ ꈧধু আমােদর অꈆাপ বা েখলনায় নয়, বরং েসই পিরবারꈐিলেত, যারা আমােদর সেꈹ ভাগাভািগ কের, েশেখ এবং েবেড় ওেঠ। একসেꈹ আমরা এমন এক ꁡꈆাꈕ ৈতির কেরিছ যা বািণজꈆ নয়, ভােলাবাসা িদেয় চেল।</string>
+  <string name="movement_title_3">আমােদর লꀁꈆ</string>
+  <string name="movement_descri_3">সব িশꈧেদর জনꈆ েশখােক িচরকাল িবনামূেলꈆ রাখা। আমরা েয ꁙিতিট েখলনা, বই বা গꀰপ ৈতির কির, তা এই লꀁꈆেকই এিগেয় িনেয় যায়। আমরা ৈতির করিছ “িচরকাল িশꈧেদর ꁡꈆাꈕ” — এমন এক নাম যা অিভভাবকেদর অনুেꁙরণা েদয়, িশꈧেদর আনꀢদ েদয় এবং ꁙিতিট পেণꈆর মাধꈆেম ভােলাবাসা িফিরেয় েদয়।</string>
+  <string name="movement_title_4">আপিন কীভােব সাহাযꈆ করেত পােরন</string>
+  <string name="movement_descri_4_1">ꈓানীয় েদাকােন Lucas &amp; Friends েখলনা রাখার অনুেরাধ কꈄন</string>
+  <string name="movement_descri_4_2">আপনার িꁙয় ꈀꀴꁉিমং ꈅꈆাটফেমꈇ বলুন, আপিন Lucas &amp; Friends েদখেত চান</string>
+  <string name="movement_descri_4_3">আমােদর লꀁꈆ েসাশꈆাল িমিডয়ায় েশয়ার কꈄন এবং অনুসরণ কꈄন @rvappstudios</string>
+  <string name="movement_descri_4_4">একিট Lucas &amp; Friends েখলনা বা বই িকনুন — ꁙিতিট েকনাকাটা েশখােক িবনামূেলꈆ রাখেত সাহাযꈆ কের</string>
+  <string name="movement_title_5">চলুন, একসােথ েদওয়ােকই নতুন কুল বানাই</string>
+  <string name="movement_descri_5">আমরা িবꀲবাস কির, সতিꈆকােরর সাফলꈆ ভােলা কাজ করার মেধꈆই আেছ। Lucas &amp; Friends জীবꈨ ꁙমাণ েয উদারতা এক ৈবꈀꀲবক আেꀢদালন ꈧꈄ করেত পাের। ভােলাবাসা, হািস আর কꀰপনার মাধꈆেম ꁙিতিট িশꈧেক েশখােত সাহাযꈆ করেত আমােদর সেꈹ থাকুন।</string>
+  <string name="movement_title_6">এই গেꀰপর অংশ েহান</string>
+  <string name="movement_descri_6">Lucas &amp; Friends ꈧধু িশꈧেদর জনꈆ ꁡꈆাꈕ নয় — এিট এমন এক পিরবার, েযখােন আেছ অিভভাবক, িশꀁক আর ꈑꀣনꁖꈩারা, যারা গড়েছ একিট উꉁল ভিবষꈆৎ। আমােদর পােশ েথেক আপিনও হেয় উঠেবন এমন এক গেꀰপর অংশ, যা অনুেꁙরণা েদেব ꁙজেꀢমর পর ꁙজꀢমেক। আসুন, এমন এক পৃিথবী ৈতির কির েযখােন েদওয়াই েবেড় ওঠার সবেচেয় সুꀢদর উপায়।</string>
+  <string name="onboarding1_1">১ িবিলয়ন িশꈧ। ১৯২িট েদশ। ১৭িট অꈆাপ। </string>
+  <string name="onboarding1_2">যা একসময় মাꁔ ১,০০০ িশꈧেক সাহাযꈆ করার একিট েছাট ꈑꀣন িহেসেব ꈧꈄ হেয়িছল, তা আজ ১০০ েকািটরও েবিশ িশꈧর জীবেন ꀴপশꈇ করা একিট আেꀢদালেন পিরণত হেয়েছ।</string>
+  <string name="onboarding1_3">ꁙিত মােস ৩০ িমিলয়ন েবিশ িশꈧ Lucas &amp; Friends মাধꈆেম িশখেছ  এবং এিট সꀧপূণꈇ িবꀂাপনমুꈡ।</string>
+  <string name="onboarding1_4">একসােথ, আমরা িবেꀲবর সবেচেয় িꁙয় িশꀁামূলক ꁡꈆাꈕ ৈতির করিছ।</string>
+  <string name="onboarding2_1">ভােলাবাসায় গড়া, দয়ায় চািলত</string>
+  <string name="onboarding2_2">আমরা কখেনাই একিট েকাꀧপািন গড়ার জনꈆ ꈧꈄ কিরিন। আমরা েকবল িকছু িফিরেয় িদেত েচেয়িছলাম। এক েছাট দয়ার কাজ এক সুꀢদর িকছুেত পিরণত হেয়েছ। বাবা-মা আমােদর অꈆাপ েশয়ার কেরেছন, িশꀁকরা েযাগ িদেয়েছন, আর িশꈧরা েছাট শহর েথেক বড় শহর পযꈇꈨ িবেꀲবর িবিভꈣ ꈓােন িশখেত ꈧꈄ কেরেছ।</string>
+  <string name="onboarding2_3">Lucas &amp; Friends েবেড় উেঠেছ কারণ মানুষ ভােলা কাজ করার িবꀲবাস রােখ।</string>
+  <string name="onboarding3_1">মা-বাবােদর ধনꈆবাদ </string>
+  <string name="onboarding3_2">আপিন এমন একিট অসাধারণ উেদꈆােগর অংশ, যা িবꀂাপন বা লােভর জনꈆ নয়, ভােলাবাসা ও দােনর জনꈆ ৈতির।</string>
+  <string name="onboarding3_3">যখন আপিন আমােদর অꈆাপ েশয়ার কেরন, বꈳুেক জানান বা Lucas &amp; Friends এর েখলনা িকেনন, তখন আপিন িশꈧেদর জনꈆ িশꀁােক সব জায়গায় িꁠ রাখার কােজ সাহাযꈆ কেরন।</string>
+  <string name="onboarding3_4">একসােথ,আমরা এমন একিট িচরꈓায়ী ꁡꈆাꈕ ৈতির করিছ যা ꁙমাণ কের েয ভােলা কাজ িবেꀲবর পিরবতꈇন করেত পাের।</string>
+</resources>

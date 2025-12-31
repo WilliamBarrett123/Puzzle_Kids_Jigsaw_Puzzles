@@ -1,0 +1,1419 @@
+<resources>
+  <string name="txt_more_apps">IZINHLELO ZOKUSEBENZA EZININGI</string>
+  <string name="txt_holdfor">Bamba Imizuzwana emi-3</string>
+  <string name="txt_holdfor_lock">Bamba Imizuzwana emi-3 ukuze ukhiye</string>
+  <string name="txt_holdfor_unlock">Bamba Imizuzwana emi-3 ukuze uvule</string>
+  <string name="txt_title_for_grown_ups">KWABAKHULILE</string>
+  <string name="txt_userguide_for_grown_ups">Ukuze ufinyelele, faka izinombolo</string>
+  <string name="txt_digit_Zero">Uziro</string>
+  <string name="txt_digit_One">Eyodwa</string>
+  <string name="txt_digit_Two">Okubili</string>
+  <string name="txt_digit_Three">Ezintathu</string>
+  <string name="txt_digit_Four">Ezine</string>
+  <string name="txt_digit_Five">Ezinhlanu</string>
+  <string name="txt_digit_Six">Eziyisithupha</string>
+  <string name="txt_digit_Seven">Isikhombisa</string>
+  <string name="txt_digit_Eight">Isishiyagalombili</string>
+  <string name="txt_digit_Nine">Ayisishiyagalolunye</string>
+  <string name="txt_stickershowcase_toys">AMATHAYISI</string>
+  <string name="txt_stickershowcase_stickers">IZITIKA</string>
+  <string name="txt_stickershowcase_stamps">IZITEMBO</string>
+  <string name="txt_stickershowcase_notoys">Awekho Amathoyizi</string>
+  <string name="txt_stickershowcase_nostickers">Azikho Izitikha</string>
+  <string name="txt_stickershowcase_nostamps">Azikho Izitembu</string>
+  <string name="txt_pick_a_stamp">KHETHA ISITEMPU</string>
+  <string name="txt_collectsticker">QOQA ISIKA</string>
+  <string name="txt_collectyourGift">QOQA ISIPHO SAKHO</string>
+  <string name="text_settings">IZILUNGISELELO</string>
+  <string name="text_enjoying_the_game">Uyawujabulela Umdlalo?</string>
+  <string name="txt_rateUsReview_microsoft">Vakashela Isitolo Ukuze Ubuyekeze</string>
+  <!-- Please Visit Microsoft Store To Review -->
+  <string name="txt_rateUsReview_amazon">Vakashela Isitolo Ukuze Ubuyekeze</string>
+  <!-- Please Visit Amazon Appstore To Review -->
+  <string name="txt_rateUsReview_ios">Vakashela Isitolo Ukuze Ubuyekeze</string>
+  <!-- Please Visit App Store To Review -->
+  <string name="txt_rateUsReview_google">Vakashela Isitolo Ukuze Ubuyekeze</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="txt_rateUsReview">Vakashela Isitolo Ukuze Ubuyekeze</string>
+  <!-- Please Visit Google Play Store To Review -->
+  <string name="text_background_music">Umculo Ongemuva</string>
+  <string name="text_sound">Umsindo</string>
+  <!-- <string name="text_learn_with" comment="This is a text">Learn with</string> -->
+  <string name="text_level">Ileveli ###</string>
+  <string name="text_generate_report">Khiqiza umbiko</string>
+  <string name="text_view_report_card">Buka Ikhadi Lombiko</string>
+  <string name="text_visible_mode">Imodi Ebonakalayo</string>
+  <string name="text_VISIBLE_MODE">IMODI EBONAKALAYO</string>
+  <string name="text_more_apps_button">Inkinobho Yezinhlelo Zokusebenza Eziningi</string>
+  <string name="text_share">Yabelana</string>
+  <string name="txt_report_card">IKHADI LOKUBIKA</string>
+  <!-- <string name="txt_add" comment="This text informs user that they .">ADD</string> -->
+  <!-- <string name="txt_sub" comment="This text informs user that they .">SUB</string> -->
+  <string name="txt_number">Cha.</string>
+  <string name="txt_date_time">Usuku/Isikhathi</string>
+  <!-- <string name="txt_equation" comment="This text informs user that they .">Equation</string> -->
+  <string name="txt_mode">Imodi</string>
+  <string name="txt_retry">Zama futhi</string>
+  <string name="txt_no_report">Awukho umbiko</string>
+  <string name="txt_yes">YEBO</string>
+  <string name="txt_no">CHA</string>
+  <string name="txt_delete_report">Uqinisekile ukuthi ufuna ukususa yonke idatha yekhadi lombiko?</string>
+  <string name="txt_supportus_by_share">Sisekele Ngokwabelana</string>
+  <string name="txt_press_again_exit">Cindezela futhi ukuphuma</string>
+  <string name="txt_kids">Izingane</string>
+  <string name="txt_forparents">Abazali</string>
+  <!-- <string name="txt_moreapps_by_Rvapps" comment="This is a more apps button text.">MORE APPS</string>  -->
+  <!-- MORE APPS BY RV APPSTUDIOS -->
+  <string name="txt_moreapps_for_kids">Imidlalo ka-RV AppStudios Yezingane</string>
+  <string name="txt_moreapps_for_parent">Imidlalo Yabazali ka-RV AppStudios</string>
+  <string name="txt_Select_Languages">Khetha Ulimi</string>
+  <string name="txt_Select_Language">Khetha Ulimi</string>
+  <string name="txtLearnWith">Funda nge ###</string>
+  <string name="txt_why_its_free">INDABA YETHU</string>
+  <string name="txtLanguages">Izilimi</string>
+  <string name="txtOtherLanguages">Ezinye Izilimi</string>
+  <string name="txt_Report_a_Translation_error">Bika Iphutha Lokuhumusha</string>
+  <string name="txt_Report_a_Translation_error_msg">Sidinga usizo lwakho! Kubalulekile kithi ukuthi izinhlelo zethu zokusebenza zifundise izingane zisebenzisa ulimi olunembile. Uma ubona amaphutha embhalweni, sebenzisa ibhokisi elingezansi ukuze usithumelele umbiko. Ngiyabonga!</string>
+  <string name="txt_Report_a_Translation_error_placeholder">Bika amaphutha lapha.</string>
+  <string name="txt_send">THUMELA</string>
+  <string name="txtReadyBundle">Ukulanda kuzoqala maduze.</string>
+  <string name="txtDownloadingBundle">Ilanda iphekhi yolimi.</string>
+  <string name="txtDownloadBundleError">Ayikwazi ukulanda iphekhi yolimi. Zama futhi emuva kwesikhathi.</string>
+  <string name="txt_Welldone">WENZE KAHLE!</string>
+  <string name="txt_GoodJob">UMSEBENZI OMUHLE</string>
+  <string name="txt_ConnectionError">Iphutha Lokuxhuma</string>
+  <string name="txt_InstallNow">Faka Manje</string>
+  <string name="txt_PostSuccess">Umlayezo Uthunyelwe Ngempumelelo</string>
+  <string name="txtShareNow1">SEKELA IMFUNDO YEZINGANE</string>
+  <string name="txtShareNow2">Sicela wabelane futhi usekele imfundo yezingane. Tshela abazali, othisha, izikole nezingenzi-nzuzo.</string>
+  <string name="txtShareNow3">Ukubuyekeza kwakho nokusekelwa kusikhuthaza ukuthi sakhe izinhlelo zokusebenza zamahhala zezingane.</string>
+  <string name="txtShareNow4">Sisekele emgomweni wethu wokusiza izingane eziyi-1 bhiliyoni!</string>
+  <string name="txtShareNow">Yabelana</string>
+  <string name="txt_Play_now">Dlala manje</string>
+  <!--Multi Kids User-->
+  <string name="txtWelcome">Siyakwamukela</string>
+  <string name="txtChildProfiles">Iphrofayela Yengane</string>
+  <string name="txtBtnAdd">ENGEZA INGANE</string>
+  <string name="txtAddHelp">Engeza amaphrofayili ukuze ulondoloze izilungiselelo nemibiko yengane yakho ngayinye.</string>
+  <!--Add multiple children plus save settings for each child and view customized reports for each child.-->
+  <string name="txtAddProfileName">Igama Lengane</string>
+  <string name="txtEnterName">Faka igama...</string>
+  <string name="txtDefaultName">Ingane 1</string>
+  <string name="txtMaxLimit">Ubuningi bamagama angama-20</string>
+  <string name="txtEditProfile">Hlela iphrofayela</string>
+  <string name="txtDeleteProfile">Susa iphrofayela</string>
+  <string name="txtDeleteProfileConfirm">Uqinisekile ukuthi ufuna ukususa iphrofayela ka-###?</string>
+  <string name="txtNo">CHA</string>
+  <string name="txtYes">YEBO</string>
+  <string name="txtNameDuplication">Leli gama Selivele Likhona!</string>
+  <string name="txtUserChangeMsg">Iphrofayela ishintshwe ngempumelelo.</string>
+  <string name="txtWrongPswrdMsg">Impendulo engalungile, sicela uzame futhi.</string>
+  <string name="txtShareWithParents">Yabelana nabazali, izikole, inkulisa nokuningi</string>
+  <string name="txtBtnUpdate">Buyekeza</string>
+  <string name="txtNew">Okusha</string>
+  <string name="txtKidsGames">Imidlalo Yezingane</string>
+  <string name="txtParentsGames">Imidlalo Yabazali</string>
+  <string name="txt_DownloadNow">Landa Manje</string>
+  <string name="txtShareSupport">Yabelana uma usekela imfundo</string>
+  <string name="text_showhint">Bonisa Ukusikisela Ngenkathi Ufunda</string>
+  <string name="txtChangeLanguageHere_English">Shintsha ulimi oluncanyelwayo lapha.</string>
+  <!--Initial Help - START-->
+  <string name="txtInitHelpChangeLangTitle">Shintsha Ulimi</string>
+  <string name="txtInitHelpChangeLangDesc">Khetha ezilimini eziyi-### ezihlukene ongazisebenzisa ngenkathi ufunda.</string>
+  <string name="txtInitHelpOurMissionTitle">Umgomo Wethu</string>
+  <string name="txtInitHelpOurMissionDesc">Ukwenza izinhlelo zokusebenza zezingane yi-#PassionProject yethu futhi umgomo wethu uwukwenza izinhlelo zokusebenza zemfundo zamahhala ngaphandle kwezikhangiso nokuthenga ngaphakathi nohlelo.</string>
+  <string name="txtInitHelpCustomSettingTitle">Enza ngendlela oyifisayo Izilungiselelo</string>
+  <string name="txtInitHelpCustomSettingDesc">Yenza izilungiselelo zakho zibe ngokwakho ukuze usize ukuletha umuzwa wokufunda ongcono kakhulu ongakhona.</string>
+  <string name="txtInitMoreHelpTitle">Uthi bewazi?</string>
+  <string name="txtInitMoreHelpDesc">Sinezinhlelo zokusebenza zokufunda zamahhala zezingane! MAHHALA, ngaphandle kwezikhangiso nokuthenga.</string>
+  <!--We have other free kids' learning apps! They're all FREE, with no ads and no purchases.-->
+  <!--Initial Help - END-->
+  <string name="txt_connection_lost">Uxhumano Lulahlekile</string>
+  <string name="txt_connectionlost_detail">Inkinga yokuxhuma ku-inthanethi. Sicela uhlole izilungiselelo zenethiwekhi.</string>
+  <string name="txtNote">Qaphela</string>
+  <string name="txtBtnOK">KULUNGILE</string>
+  <string name="txtSelectLanguage">KHETHA ULIMI</string>
+  <string name="txtSelectLanguageInfo">Uyafuna ukufunda nge-### noma ngesiNgisi?</string>
+  <string name="txtShowIntroAtStart">Bonisa Isingeniso Somlingiswa ekuqaleni</string>
+  <string name="txtLanguage">Ulimi</string>
+  <string name="txt_downloadfromsetting_detail">Sinezinhlelo zokusebenza zokufunda zamahhala zezingane! MAHHALA, ngaphandle kwezikhangiso nokuthenga.</string>
+  <string name="txt_free">MAHHALA</string>
+  <string name="txtSettingsButton">IZILUNGISELELO</string>
+  <string ScaleFactor="1" name="txtInitHelpChangeLangMainTitle">Qedela okokufundisa kosizo kuqala</string>
+  <string ScaleFactor="1" name="txtInitOurStoryDesc">Umgomo wethu uwukwenza izinhlelo zokusebenza ezifundisayo ezijabulisayo zifinyeleleke ezinganeni kuzo zonke izingxenye zomhlaba MAHHALA.</string>
+  <string ScaleFactor="1" name="txtInitOurStoryDescTitle">Bheka Indaba Yethu</string>
+  <string ScaleFactor="1" name="txtloading">Iyalayisha...</string>
+  <string ScaleFactor="1" name="txt_gamename">Imidlalo Yokudweba: Ukukhanya, Upende, Umbala, Funda Ukudweba</string>
+  <string ScaleFactor="1" name="txt_gamenameiOS">Imidlalo Yokudweba: Dweba futhi Upende</string>
+  <string ScaleFactor="1" name="title_quitConfirm">YEKA UMDLALO?</string>
+  <string ScaleFactor="1" name="msg_quitConfirm">Uqinisekile ukuthi ufuna ukuyeka?</string>
+  <string ScaleFactor="1" name="txtBtnBack">EMUVA</string>
+  <string ScaleFactor="1" name="txtBtnSelect">KHETHA</string>
+  <string ScaleFactor="1" name="txtBtnDelete">SUSA</string>
+  <string ScaleFactor="1" name="txtBtnNavigate">ZULA</string>
+  <string ScaleFactor="1" name="txtBtnTab">TAB</string>
+  <string ScaleFactor="1" name="txtPressKeyToContinue">Cindezela noma yimuphi ukhiye ukuze uqhubeke...</string>
+  <string name="txtResolutionError">Ukulungiswa kwesikrini kuncane kunezimfuneko eziyisisekelo zalo mdlalo.</string>
+  <string ScaleFactor="1" name="txtSupportUsByReview">Sisekele ngokubuyekeza uhlelo lokusebenza.</string>
+  <string ScaleFactor="1" name="txtRateUsBtn">Linganisa Us</string>
+  <string ScaleFactor="1" name="txtLaterBtn">Kamuva</string>
+  <string ScaleFactor="1" name="txtHavingFun">Ukuba nesikhathi esimnandi?</string>
+  <string ScaleFactor="1" name="txtEnjoyingTheApp">Uyalujabulela uhlelo lokusebenza?</string>
+  <string ScaleFactor="1" name="txtSupportKidsEdu">Sekela Imfundo Yezingane</string>
+  <string ScaleFactor="1" name="txtWatchInspirVideo">Buka Inspiration Behind Kids' Apps!</string>
+  <string ScaleFactor="1" name="txtWhyFreeSmall">Kungani mahhala futhi ngaphandle kwezikhangisi?</string>
+  <string ScaleFactor="1" name="txtComingSoonCap">KUYEZA MADUZE</string>
+  <!-- T-Shirts Shop - START -->
+  <!-- T-Shirts Shop - START -->
+  <string ScaleFactor="1" name="txtWaysToSupportUs">Izindlela Zokusisekela</string>
+  <string ScaleFactor="1" name="txtTshirtSizeHdr">Izikibha Osayizi Bezingane &amp; Abazali</string>
+  <string ScaleFactor="1" name="txtTshirtSizeDesc">Klomelisa ingane yakho ngesikibha, futhi usisekele.</string>
+  <!-- Reward your child with a t-shirt, and support us -->
+  <string ScaleFactor="1" name="txtTshirtSupportPopup">Indlela engcono kakhulu yamahhala yokusisekela ukwabelana ngemidlalo yezingane zethu nezikole, abangani, inkundla yezokuxhumana, kanye nabezindaba (i-TV namaphephandaba).</string>
+  <!-- The best free way to support us is to share our kids' games with schools, friends, social media, and even press (TV &amp; newspapers). -->
+  <string ScaleFactor="1" name="txtVisitStoreDesc">Vakashela isitolo ukuze uthole ezinye izikibha.</string>
+  <string ScaleFactor="1" name="txtVisitStoreBtn">Vakashela Isitolo</string>
+  <string ScaleFactor="1" name="txtBuyTshirtHdr">Izikibha Zabazali Nezingane</string>
+  <string ScaleFactor="1" name="txtBuyTshirtDesc">Kungani ungayivuzi ingane yakho ngokuthenga izikibha futhi ubonise ukuthi uyabathanda abalingisi.</string>
+  <string ScaleFactor="1" name="txtBuyTshirtBtn">Thenga Manje</string>
+  <string ScaleFactor="1" name="txtShopBtn">Thenga</string>
+  <string name="txtShareCap" ScaleFactor="1">YABELANA</string>
+  <!-- T-Shirts Shop - END -->
+  <string name="txt_shopConfirmTitle">QINISEKISA</string>
+  <string name="txt_shopConfirmDetail">Uzoqondiswa kabusha kuwebhusayithi ukuze uqhubeke. Uqinisekile ukuthi ufuna ukuhamba?</string>
+  <!-- <string name="txtEarlyAccess" ScaleFactor="1" comment="This text informs user that they .">EARLY ACCESS</string> -->
+  <string ScaleFactor="1" name="txtShopOnAmazon">THENGA E-AMAZON</string>
+  <string ScaleFactor="1" name="txtShopOnTspring">THENGA E-TEESPRING</string>
+  <string ScaleFactor="1" name="txtWiderSelection">Ukukhetha Okubanzi, Kuthunyelwa Emhlabeni Wonke</string>
+  <string ScaleFactor="1" name="txtFollowUs">Silandele</string>
+  <string ScaleFactor="1" name="txtTearmAndCondition">*Kusebenza Imigomo Nemibandela..</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta">Isipho Sabalandeli be-Instagram*</string>
+  <string ScaleFactor="1" name="txtGiveAwayInsta_1">Maka ingane yakho usebenzisa uhlelo lokusebenza esingaluthumela kabusha ku-Instagram.</string>
+  <!-- New Rate US Start -->
+  <string ScaleFactor="1" name="txtTellUs">Sitshele ukuthi ucabangani ngomdlalo?</string>
+  <string ScaleFactor="1" name="txtHowIsGame">Unjani umdlalo?</string>
+  <string ScaleFactor="1" name="txtVeryBad">Kubi kakhulu</string>
+  <string ScaleFactor="1" name="txtVeryGood">Kuhle kakhulu</string>
+  <string ScaleFactor="1" name="txtReviewAndSupport">Yebo, sibuyekeze futhi usisekele</string>
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail">Ingabe ukhathazekile ngokubuyekeza uhlelo lokusebenza ku-Google Play Isitolo? Lokhu kuzosiza abanye abazali ukuthi bafunde mayelana nohlelo lokusebenza.</string>
+  <string name="txtVisitGoogeStore" ScaleFactor="1">Vakashela Isitolo Ukuze Ubuyekeze</string>
+  <string ScaleFactor="1" name="txtEnjoyGame">Jabulela Umdlalo?</string>
+  <string ScaleFactor="1" name="txtThanksForFeedBack">Siyabonga ngempendulo</string>
+  <!-- New Rate US END -->
+  <string ScaleFactor="1" name="txtReviewAndSupportDetail_microsoft">Ingabe ukhathazekile ngokubuyekeza uhlelo lokusebenza ku-Microsoft Isitolo? Lokhu kuzosiza abanye abazali ukuthi bafunde mayelana nohlelo lokusebenza.</string>
+  <string name="txtReviewAndSupportDetail_amazon" ScaleFactor="1">Ingabe ukhathazekile ngokubuyekeza uhlelo lokusebenza ku-Amazon Isitolo? Lokhu kuzosiza abanye abazali ukuthi bafunde mayelana nohlelo lokusebenza.</string>
+  <string name="txtReviewAndSupportDetail_ios" ScaleFactor="1">Ingabe ukhathazekile ngokubuyekeza uhlelo lokusebenza ku-App Isitolo? Lokhu kuzosiza abanye abazali ukuthi bafunde mayelana nohlelo lokusebenza.</string>
+  <!-- NEW MODE NAME -->
+  <!--
+<string name="txtLearnDraw" ScaleFactor="1" comment="This is a name of the mode. PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE. See the attached image for reference. (Mode-Name.PNG)">Learn to Draw</string>
+<string name="txtAutoDraw" ScaleFactor="1" comment="This is a name of the mode. PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE. See the attached image for reference. (Mode-Name.PNG)">Auto Draw</string>
+<string name="txtConnectColor" ScaleFactor="1" comment="This is a name of the mode. PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE. See the attached image for reference. (Mode-Name.PNG)">Connect &amp; Color</string>
+<string name="txtConnectDots" ScaleFactor="1" comment="This is a name of the mode. PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE. See the attached image for reference. (Mode-Name.PNG)">Connect Dots</string>
+<string name="txtMemoryDrawing" ScaleFactor="1" comment="This is a name of the mode. PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE. See the attached image for reference. (Mode-Name.PNG)">Memory Drawing</string>
+<string name="txtGlowPaint" ScaleFactor="1" comment="This is a name of the mode. PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE. See the attached image for reference. (Mode-Name.PNG)">Glow Paint</string>
+ -->
+  <!-- OLD Mode NAME -->
+  <!--
+<string name="txt_taptofill" ScaleFactor="1" comment="This is a name of the mode. Please try to make text small as possible.">Fun Paint</string>
+
+    <string name="txt_fillcolors" ScaleFactor="1" comment="This is a name of the mode. Please try to make text small as possible.">Color Fill</string>
+    <string name="txt_blanksheet" ScaleFactor="1" comment="This is a name of the mode. Please try to make text small as possible.">Drawing</string>
+    <string name="txt_glowmode" ScaleFactor="1" comment="This is a name of the mode. Please try to make text small as possible.">Glow Pen</string>
+     <string name="txt_colorbynumber" ScaleFactor="1" comment="This is a name of the mode. Please try to make text small as possible.">Number Paint</string>
+    <string name="txt_waterwow" ScaleFactor="1" comment="This is a name of the mode. Please try to make text small as possible.">Water Art</string>  -->
+  <!-- ** -->
+  <string ScaleFactor="1" name="txt_selectpicture">Khetha Isithombe</string>
+  <string ScaleFactor="1" name="txt_artgallery">I-galley yezithombe</string>
+  <string ScaleFactor="1" name="txt_myartgallery">Igalari Yami Yobuciko</string>
+  <string name="txt_print" ScaleFactor="1">Phrinta</string>
+  <string ScaleFactor="1" name="txt_comingsoon">Kuyeza maduze</string>
+  <string ScaleFactor="1" name="text_clearartgallery">Sula Igalari Yobuciko</string>
+  <string ScaleFactor="1" name="txt_delete_gallery">Uqinisekile ukuthi ufuna ukusula igalari yobuciko?</string>
+  <string ScaleFactor="1" name="text_paintoutsideborder">Vumela Ukudweba Ngaphandle Komngcele</string>
+  <string ScaleFactor="1" name="txt_deletepicture">Susa Isithombe</string>
+  <string ScaleFactor="1" name="txt_suredelete">Ingabe uqinisekile ukususa isithombe?</string>
+  <string ScaleFactor="1" name="txt_deletepicture1">Susa Izithombe</string>
+  <string ScaleFactor="1" name="txt_suredelete1">Ingabe uqinisekile ukususa zonke izithombe?</string>
+  <string ScaleFactor="1" name="txt_delete">Susa</string>
+  <string ScaleFactor="1" name="txt_selectall">Khetha konke</string>
+  <string ScaleFactor="1" name="txt_selectimagetodelete">Khetha izithombe ozozisusa</string>
+  <string ScaleFactor="1" name="txt_selectdrawing">Khetha Umdwebo</string>
+  <string ScaleFactor="1" name="txt_newsheet">Ishidi Elisha</string>
+  <string ScaleFactor="1" name="txt_resetimage">Ingabe ufuna ukusetha kabusha isithombe?</string>
+  <string ScaleFactor="1" name="txt_reset">Setha kabusha</string>
+  <string name="title_selectLanguage">Khetha Ulimi</string>
+  <string name="txtChangeLanguageHere_EN">Shintsha ulimi oluncanyelwayo lapha.</string>
+  <!--Home with Vs Audio-->
+  <string name="txt_menuoption_home">Ikhaya</string>
+  <string name="txt_menuoption_settings">Izilungiselelo</string>
+  <string name="txt_menuoption_shop">Thenga</string>
+  <string name="txt_menuoption_kidsapps">Izinhlelo zokusebenza zezingane</string>
+  <string name="txt_menuoption_parentapps">Izinhlelo zokusebenza zomzali</string>
+  <string name="txt_menuoption_worksheets">Amashidi okusebenzela</string>
+  <string name="txt_messagefromdave">UMLAYEZO OVELA KU</string>
+  <string name="txt_getfeaturedon">BONAKALA KU-INSTAGRAM</string>
+  <string name="txt_tagus">Maka @RV AppStudios futhi ube yingxenye yezindaba zethu</string>
+  <!-- Tag @RV AppStudios and be a part of our stories -->
+  <string name="txt_heading_printables">OKUphrintiwe</string>
+  <string name="txt_watchinspirationbehind">Buka Inspiration Behind Kids' Apps!</string>
+  <string name="txt_supportandrate">Ukusekela kanye Linganisela App</string>
+  <string name="txt_followusandhelp">SILANDELE USIZE USAKAZE IZWI</string>
+  <!--Home with Non English Country-->
+  <string name="txt_founderof">(Umsunguli we-RV AppStudios)</string>
+  <string name="txt_getfeatured">BONAKALA KU- Instagram</string>
+  <string name="txt_takeaphoto-videoof">Thatha isithombe/ividiyo yengane usebenzisa uhlelo lwethu lokusebenza noma ukuthola isitifiketi.</string>
+  <!-- Take a photo/video of your child using our app or receiving a certificate. -->
+  <string name="txt_sharetagusonInstagram">Yabelana futhi umake ku-Instagram @RV AppStudios ukuze ube sethubeni lokufakwa.</string>
+  <!--you-tube-banner-->
+  <string name="txt_watchkidsrhymes">Buka Imilolozelo Yezingane Namavidiyo Ezemfundo</string>
+  <!--Kids Apps-->
+  <string name="txt_appsforkidsby">Izinhlelo zokusebenza Zezingane Nge-RV AppStudios</string>
+  <!--Parent Apps-->
+  <string name="txt_appsforparentsby">Izinhlelo zokusebenza Zabazali Nge-RV AppStudios</string>
+  <!--Printables Worksheet-->
+  <string name="txt_worksheets">AMASHIDI Okusebenzela</string>
+  <string name="txt_coloringpage">IKHASI LEMIBALA</string>
+  <string name="txt_downloadmoreworksheet">Landa Ishidi Lokusebenza Eliningi Ekhasini Lethu le-Pinterest</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txt_FollowUs">SILANDELE EZOKUPHAKATHI</string>
+  <string name="txt_FollowUsDesc">Bheka ikhasi lethu le-Instagram ne-YouTube</string>
+  <string name="txtOurStorySettings">Ngokulandwa kwanyanga zonke kwezigidi ezingu-14 kwemidlalo yethu evela ezinhlelweni zethu zamahhala zezingane, sesingomunye wonjiniyela abakhulu kakhulu emhlabeni bezinhlelo Zokusebenza Zezemfundo Zezingane. Futhi siyaqhubeka sikwenza ngokuphelele MAHHALA.
+
+  Kungani? -Ngesikhathi ngiba umzali, ngangazi ukuthi ngizokwenza konke ukuze nginikeze indodakazi yami imfundo engcono kakhulu kanye namathuba angcono kakhulu njengoba ikhula. Ngikholelwa ukuthi abazali abaningi bayakubona ukulangazelela ukunikeza izingane zabo amathuba amaningi noma imfundo engcono kunaleyo ababenayo bona.
+
+  Kodwa akubona bonke abazali abanesikhathi noma ikhono lokusiza izingane zabo ngomsebenzi wazo wesikole. Futhi njengoba ngangiyifunela indodakazi yami okungcono kakhulu, ngaba nomuzwa wokuthi kwakungalungile ukuthi amashumi ezigidi zezingane emhlabeni wonke ngeke zithole ithuba elifanayo ngisho nemfundo eyisisekelo noma zifunde ukufunda nokubhala.
+
+  Ngabona ukuthi njengonjiniyela wohlelo lokusebenza, ngibe nethuba lokwenza okuthile ngakho. -Hhayi ngenjongo yokwenza inzuzo, kodwa ukunikeza izingane ezivela kuwo wonke amagumbi omhlaba kusenesikhathi ziqale ukufunda amakhono abalulekile afana nokubala, isipelingi, nezibalo ngendlela yokuzijabulisa.
+
+  Ngakho-ke ngethule igatsha lohlelo lokusebenza lwezemfundo lwezingane lwe-RV AppStudios ngenhloso yokukhiqiza izinhlelo zokusebenza ZAMAHHALA ezisiza izingane zithuthukise ubuhlakani bazo, inkumbulo nokucabanga okunengqondo ngokudlala imidlalo.
+
+  Ukuze sifinyelele lokho, kwakudingeka sigcine izinhlelo zokusebenza nemidlalo iphephile ezinganeni. Ngakho-ke nginqume ukutshala inzuzo evela kwelinye ibhizinisi lethu lokuthuthukisa izinhlelo zokusebenza ukuze ngenze izicelo ezingu-100% FREE zezingane EZINGAKHO ADS kanye nokuthenga ngaphakathi nohlelo. -Yibo kuphela okufanele bazuze kulezi zinhlelo zokusebenza yizingane.
+
+  Intshisekelo yethu iwukubona izingane zithola isiqalo ngezinhlelo zokusebenza zokufunda zasenkulisa, zibe abaholi bakusasa boshintsho emiphakathini yazo. Futhi sixhasa ngokwezimali ukuthanda kwethu ukuze kwenzeke!</string>
+  <string name="txt_messagefromdave1">DAVE</string>
+  <string name="txt_tagus1">@rvappstudios</string>
+  <string name="txtOurGoal">1. Our Goal</string>
+  <string name="txtFindingPurpose">2. Finding Our Purpose</string>
+  <string name="txtPayForward">3. Pay It Forward</string>
+  <string name="txtNoDonation">4. No Donations</string>
+  <string name="txtImpactStatement">5. Impact Statements</string>
+  <string name="txtSupportDevel">6. Supporting Kid's Developers</string>
+  <string name="txtContinue">Qhubeka</string>
+  <string name="txtContinueCaps">QHUBEKA</string>
+  <string name="txtWorksheetAndColoringPages">Amakhasi Okusebenzela Namakhasi Okufaka Umbala</string>
+  <string name="txtTapToGetWorkAndColoring">Dawuniloda, phrinte, futhi uzilolonge amakhasi okusebenzela ezingane.</string>
+  <!-- Download, print, and practice free worksheets for kids to make learning fun. -->
+  <string name="txtPrintableWorksheet">Amakhasi Okusebenzela Aphrintekayo</string>
+  <string name="txtGreatWayTolearn">Indlela enhle yokufunda nokuzilolonga</string>
+  <!-- A great way to learn &amp; practice -->
+  <!-- WHY FREE -->
+  <!-- Why Its Free Banner Text -->
+  <string ScaleFactor="1" name="txtOurStoryBtnTxt">INDABA YETHU</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">INDABA YETHU</string>
+  <string ScaleFactor="1" name="txtWhyItsFreeBannerPage2Title">Kungani Kubalulekile Ukubuyisela?</string>
+  <string ScaleFactor="1" name="txtWhyItsFreeBannerPage3Title">Sizigcina kanjani izinhlelo zokusebenza zezingane zethu zimahhala?</string>
+  <string ScaleFactor="1" name="txtWhyItsFreeBannerPage4Title">UMTHELELA WETHU - 300+ Izigidi Ukulanda Kwenza Umehluko</string>
+  <string ScaleFactor="1" name="txtShareSpreadStory">Yabelana Ngendaba Yethu, Usize Ukusabalalisa Izwi!</string>
+  <string name="txtWorksheetPintrest">Landa Ishidi Lokusebenza Eliningi ekhasini le-Pinterest</string>
+  <!-- Download More Worksheet from Our Pinterest Page -->
+  <string name="txtconnectingPintrest">Connect To Pinterest</string>
+  <string name="txtconnectingPintrestMsg">Uzoqondiswa kabusha ku-Pinterest Isitolo. Uqinisekile ukuthi ufuna ukuhamba?</string>
+  <string name="txtWatchUsYouTube">Sibukele ku-YouTube</string>
+  <string name="txtOurStorySettings">Indaba Yethu</string>
+  <string name="txtRateApp">Linganisa Manje</string>
+  <!-- Rate App -->
+  <string name="txtSubscribeYT">Bhalisa Ku-YouTube</string>
+  <string name="txtCheckYTVideo1">Bheka imilolozelo yezingane namavidiyo okufundisa</string>
+  <!-- Check out our kids' rhymes and educational videos -->
+  <string name="txtWatchNowBtn">Buka Manje</string>
+  <string name="txtContinueBtn">Qhubeka</string>
+  <string name="txtCheckYTVideo">Vakashela ku-@RVAppStudios ukuthola amavidiyo afundisayo.</string>
+  <string name="txtPrint">Phrinta</string>
+  <string name="txtconnectingPintrest">Xhuma Ku-Pinterest</string>
+  <string name="txtconnectingPintrestMsg">Uzoqondiswa kabusha ku-Pinterest Isitolo. Uqinisekile ukuthi ufuna ukuhamba?</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txt_DownloadNowCap">LANDA MANJE</string>
+  <string name="txt_Play_nowCap">DLALA MANJE</string>
+  <string name="txt_ConnectionErrorMsg1">Ukuxhumeka Kwe-inthanethi Kwehlulekile</string>
+  <string name="txt_ConnectionErrorMsg2">Sicela uzame futhi ngemva kwesikhathi!</string>
+  <string name="paperdrawhelp">Masithole iphepha nepensela esizozidweba.</string>
+  <string name="txt_Auto">Kuqondiswa</string>
+  <string name="txt_Manual">Freehand</string>
+  <string name="txt_autohelpdesc">Isiza izingane zidwebe imigqa ephelele njengoba zilandelela okusesikrinini.</string>
+  <!-- Guided mode helps kids draw perfect lines as they trace what's on the screen. -->
+  <string name="txt_manualhelpdesc">Izingane zingadweba noma yini eziyithandayo. Imigqa izovela njengoba idwetshwa.</string>
+  <!-- In Freehand mode, kids can draw anything they like. Lines will show up as they're drawn. -->
+  <string name="txt_surprisemode">Imodi yokumangalisa</string>
+  <string name="txt_random">Ngokungahleliwe</string>
+  <string name="txt_scratchcard">Ikhadi Lokuklwebha</string>
+  <string name="txt_gift">Ibhokisi Lesipho</string>
+  <string name="txt_balloon">Ibhaluni</string>
+  <!-- ** -->
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Word_Search" ScaleFactor="1">Word Search</string>
+  <string name="Jigsaw_Puzzles_Clash" ScaleFactor="1">Jigsaw Puzzles</string>
+  <string name="Balloon_Paradise" ScaleFactor="1">Balloon Paradise</string>
+  <string name="Christmas_Cookie" ScaleFactor="1">Christmas Cookie</string>
+  <string name="Fruit_Cube_Blast" ScaleFactor="1">Fruit Cube Blast</string>
+  <string name="Gummy_Paradise" ScaleFactor="1">Gummy Paradise</string>
+  <string name="Ice_Cream_Paradise" ScaleFactor="1">Ice Cream Paradise</string>
+  <string name="Pastry_Pop_Blast" ScaleFactor="1">Pastry Pop Blast</string>
+  <string name="Find_The_Differences" ScaleFactor="1">Find The Differences</string>
+  <string name="4_Pics_1_Word" ScaleFactor="1">Pics - Guess the word</string>
+  <string name="2_Pics_1_Word" ScaleFactor="1">Word Pics - Word Games</string>
+  <string name="Cake_Blast" ScaleFactor="1">Cake Blast</string>
+  <string name="Jewel_Gem" ScaleFactor="1">Jewel Gem</string>
+  <string name="Jigsaw_Puzzles_Hexa" ScaleFactor="1">Jigsaw Puzzles Hexa</string>
+  <!-- New Name for Modes -->
+  <!--
+	  <string name="txtConnetStar" comment="In this game mode, kids have to connect the stars to complete the given picture. As, kids connect the stars, a line is drawn from star to star. It is similar to joining dots to draw the picture. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Connect-a-Star</string>
+	  <string name="txtTapToFill" comment="In this game mode, kids have to tap on the picture to fill color. Region where the child taps, automatically color will be filled. Here, the kid has to choose a color prior to tapping. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Tap &amp; Paint</string>
+	  <string name="txtSurpriceColorA" comment="In this game mode, kid has to tap and drag their finger in a particular region and color will be filled automatically. In this mode, kid need not choose a color. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Magic Fill</string>
+	  <string name="txtSurpriceColorM" comment="In this game mode, kid has to choose a color and tap on the region where he/she wants to color and drag their finger, color will be filled automatically. In this mode, kid need not choose a color. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Magic Draw</string>
+	  <string name="txtLearnToDraw" comment="This mode teaches kids how to draw, step by step. See the attached image for reference. (main-memu.PNG)">Drawing Lessons</string>
+	  <string name="txtConnectAlphabet" comment="This mode is similar to joining dots to draw the picture. In place, of dots, this mode has alphabets. This mode serves two purpose, kids also learn to draw and revise their alphabets. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Alphabet Connect</string>
+	  <string name="txtConnectNumbers" comment="This mode is similar to joining dots to draw the picture. In place, of dots, this mode has numbers. This mode serves two purpose, kids also learn to draw and revise numbers. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Number Connect</string>
+	  <string name="txtGlowMode" comment="This is glow mode. Kids get to draw with glowing colors. It is not free hand drawing. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Glow Paint</string>
+	  <string name="txtGlowFree" comment="This is glow mode. Kids get to draw with glowing colors. It's free hand drawing. See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Neon-Glow</string>
+	  Neon Drawing
+	  <string name="txtColoringFree" comment="This mode allows the kid to draw and color freely. The lines are traced as the kid draws it.  See the attached image for reference. (main-memu.PNG) PLEASE TRY TO MAKE TEXT SMALL AS POSSIBLE, YOU CAN USE WORD WHICH IS COMMON IN YOUR LANGUAGE FOR THE MENTIONED MODE NAME.">Creative Coloring</string>
+
+ -->
+  <!-- LOCALIZATION PENDING - NOT SENT - 311220 -->
+  <!--
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think &#13;&#10;about where you want them to be in 10, 20 or 30 &#13;&#10;years. What opportunities do you want them to have &#13;&#10;in life? A good education? A position from where they &#13;&#10;can make a positive difference for their families and &#13;&#10;community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best &#13;&#10;opportunities we as parents and communities can &#13;&#10;give them. But not all parents have the time or ability &#13;&#10;to help their children with their homework. And most &#13;&#10;of us, as parents, can probably recognize the wish for &#13;&#10;our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to &#13;&#10;give my daughter the best education and the best &#13;&#10;opportunities as she grows up. But at the same time, &#13;&#10;I felt it was unfair that tens of millions of kids all over the &#13;&#10;world, would not get the same opportunity for even a basic &#13;&#10;education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps &#13;&#10;branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early &#13;&#10;start learning essential skills like counting, spelling, &#13;&#10;and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and &#13;&#10;having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’ &#13;&#10;apps that lets children develop their creativity and test &#13;&#10;their intelligence with fun jigsaw puzzles, challenging &#13;&#10;memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming &#13;&#10;available in all corners of the world. &#13;&#10;That is our opportunity as app developers to reach &#13;&#10;and make a positive difference for children &#13;&#10;who do not have access to schools or books, &#13;&#10;but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all &#13;&#10;corners of the world an educational advantage, &#13;&#10;but especially to teach those kids who otherwise &#13;&#10;don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills cre-&#13;&#10;ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a &#13;&#10;living doing what we love - developing gaming apps &#13;&#10;(for adults). Now we want to give back to children &#13;&#10;around the world by investing our company profits &#13;&#10;into creating some of the most popular apps for &#13;&#10;toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more &#13;&#10;rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or &#13;&#10;in-app promotions. That’s why we keep our kids’ &#13;&#10;applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>No in-app</b>]]> &#13;&#10; <![CDATA[<b>purchases.</b>]]> The only way we can make preschool &#13;&#10;learning apps available to all children, is by keeping it &#13;&#10;100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us &#13;&#10;how much their children have developed using our apps &#13;&#10;and playing our games, it shows us that our tiny &#13;&#10;contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back &#13;&#10;and make a difference. Especially that the children &#13;&#10;getting a head start through pre-school learning apps, &#13;&#10;becomes the future leaders of change in their &#13;&#10;communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 300 million people have downloaded
+our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently</b>]]><![CDATA[<b> that’s over 9 million downloads every month!</b>]]> More than
+two-thirds (7 million) of those downloads come from
+parents wanting to help their kids begin learning from
+an early age, effectively reducing the risk of falling
+behind as they start in school. It’s these millions of
+children around the world getting a chance for a better
+future that fuels our passion to continue!</string>
+
+
+  <string name="txtWhyItsFreeBannerPage1Txt1Tall" ScaleFactor="1">Take a moment to look at your children and think about where you want them to be in 10, 20 or 30 years. What opportunities do you want them to have in life? A good education? A position from where they can make a positive difference for their families and community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2Tall" ScaleFactor="1">Our children are our future, and they deserve the best opportunities we as parents and communities can give them. But not all parents have the time or ability to help their children with their homework. And most of us, as parents, can probably recognize the wish for our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3Tall" ScaleFactor="1">When I became a parent, I knew I would do everything to give my daughter the best education and the best opportunities as she grows up. But at the same time, I felt it was unfair that tens of millions of kids all over the world, would not get the same opportunity for even a basic education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4Tall" ScaleFactor="1">That’s why I decided to launch the educational apps branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early start learning essential skills like counting, spelling, and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1Tall" ScaleFactor="1">Children are meant to learn by playing games and having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’ apps that lets children develop their creativity and test their intelligence with fun jigsaw puzzles, challenging memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2Tall" ScaleFactor="1">Mobile devices and internet connection is becoming available in all corners of the world. That is our opportunity as app developers to reach and make a positive difference for children who do not have access to schools or books, but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3Tall" ScaleFactor="1">Our apps are developed to give preschoolers from all corners of the world an educational advantage, but especially to teach those kids who otherwise don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4Tall" ScaleFactor="1">Because getting an early start learning universal skills cre-ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1Tall" ScaleFactor="1">My team and I have been blessed to be able to make a living doing what we love - developing gaming apps (for adults). Now we want to give back to children around the world by investing our company profits into creating some of the most popular apps for toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1Tall" ScaleFactor="1">- We simply find making a difference much more rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2Tall" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or in-app promotions. That’s why we keep our kids’ applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>NO in-app purchases.</b>]]> The only way we can make preschool learning apps available to all children, is by keeping it 100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3Tall" ScaleFactor="1">Every time we read reviews from happy parents, telling us how much their children have developed using our apps and playing our games, it shows us that our tiny contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4Tall" ScaleFactor="1">We hope our efforts can inspire others to give back and make a difference. Especially that the children getting a head start through pre-school learning apps, becomes the future leaders of change in their communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1Tall" ScaleFactor="1">So far, more than 180 million people have downloaded our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently that’s over 2.1 million downloads every month!</b>]]> More than two-thirds (1.5 million) of those downloads come from parents wanting to help their kids begin learning from an early age, effectively reducing the risk of falling behind as they start in school. It’s these millions of children around the world getting a chance for a better future that fuels our passion to continue!</string>
+ -->
+  <!-- For Tall Devices END -->
+  <!--
+
+  <string name="txtChangeLanguageHere_German">Spiele in deiner Sprache.</string>
+  <string name="txtChangeLanguageHere_Spanish">Juega en tu idioma.</string>
+  <string name="txtChangeLanguageHere_French">Jouez dans votre langue</string>
+  <string name="txtChangeLanguageHere_Hindi">पसंदीदा भाषा यहां से बदलें।</string>
+  <string name="txtChangeLanguageHere_Italian">Gioca nella tua lingua.</string>
+  <string name="txtChangeLanguageHere_Japanese">自分の言語でプレイ。</string>
+  <string name="txtChangeLanguageHere_Korean">모국어로 플레이.</string>
+  <string name="txtChangeLanguageHere_Marathi">पसंदीची भाषा येथून बदला.</string>
+  <string name="txtChangeLanguageHere_Punjabi">ਇੱਥੇ ਪ੍ਰਚਲਿਤ ਭਾਸ਼ਾ ਬਦਲੋ.</string>
+  <string name="txtChangeLanguageHere_Portuguese">Jogue no Seu Idioma.</string>
+  <string name="txtChangeLanguageHere_Russian">Играйте на своем языке.</string>
+  <string name="txtChangeLanguageHere_Turkish">Kendi Dilinde Oyna.</string>
+
+
+  <string name="txtPassionProjectDesc" ScaleFactor="1">Our kids apps are our #PassionProject and our mission is to create amazing free kids apps with no ads or paywall. If you support our cause, we would really appreciate your support by sharing app!</string>
+  <string name="txtPassionProjectHeader" ScaleFactor="1">Our Mission</string>
+  <string name="txtPassionProjectShare" ScaleFactor="1">Share if you support education</string>
+  <string name = "txtPassionProjectFBShare" ScaleFactor= "1">I love #ColoringGames by RV AppStudios, they create free kids apps and this is a #PassionProject to help kids by creating awesome free kids apps!</string>
+  <string name = "txtPassionProjectTWShare" ScaleFactor= "1">A new way to teach or learn #colors !!! The kids loved it!</string>
+  <string name = "txtPassionProjectWhatsAppShare" ScaleFactor= "1">I love this #PassionProject for educating kids about colors! Free from third party ads, and there are no in-app purchases.</string>
+  <string name = "txtPassionProjectEmailSubject" ScaleFactor= "1">Free game for kids - thought you would like it! </string>
+  <string name = "txtPassionProjectEmailDesc" ScaleFactor= "1">
+Coloring Games is a fun and free game that helps kids learn colors, painting, and drawing.
+
+Best of all, Coloring Games is a #PassionProject and free from in-app purchases and third-party advertisements. Toddlers and adults can enjoy together without interruption.
+
+Download now and let the adventure begin!
+Play Store:
+iTunes:
+  </string>
+  <string name = "txtPassionProjectNormalShare" ScaleFactor= "1">I love #ColoringGames, this is a #PassionProject for kids to learn colors, painting, and drawing.</string>
+
+
+
+  <string name="txtEnglish_EN">English</string>
+  <string name="txtGerman_DE">Deutsch</string>
+  <string name="txtSpanish_ES">español</string>
+  <string name="txtFrench_FR">Français</string>
+  <string name="txtHindi_HI"> िहदी</string>
+  <string name="txtItalian_IT">Italiano</string>
+  <string name="txtJapanese_JA">日本語</string>
+  <string name="txtKorean_KO">한국어</string>
+  <string name="txtMarathi_MR">मराठी</string>
+  <string name="txtPanjabi_PA">ਪੰਜਾਬੀ</string>
+  <string name="txtPortuguese_PT">Português</string>
+  <string name="txtRussian_RU">русском</string>
+  <string name="txtTurkish_TR">Türkçe</string>
+
+
+<string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 1.4 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+
+<string name="txtChangeLanguageHere_DE">Spiele in deiner Sprache.</string>
+ <string name="txtChangeLanguageHere_ES">Juega en tu idioma.</string>
+ <string name="txtChangeLanguageHere_FR">Jouez dans votre langue</string>
+ <string name="txtChangeLanguageHere_HI">पसंदीदा भाषा यहां से बदलें।</string>
+ <string name="txtChangeLanguageHere_IT">Gioca nella tua lingua.</string>
+ <string name="txtChangeLanguageHere_JA">自分の言語でプレイ。</string>
+ <string name="txtChangeLanguageHere_KO">모국어로 플레이.</string>
+ <string name="txtChangeLanguageHere_MR">पसंदीची भाषा येथून बदला.</string>
+ <string name="txtChangeLanguageHere_PN">ਇੱਥੇ ਪ੍ਰਚਲਿਤ ਭਾਸ਼ਾ ਬਦਲੋ.</string>
+ <string name="txtChangeLanguageHere_PT">Jogue no Seu Idioma.</string>
+ <string name="txtChangeLanguageHere_RU">Играйте на своем языке.</string>
+ <string name="txtChangeLanguageHere_TR">Kendi Dilinde Oyna.</string>
+
+  <string name="txt_why_free">Why Free and without Ads?</string>
+  <string name="txt_why_free_content1">Coloring Games: Coloring Book, Painting, Glow Draw is a project born out of passion. Our goal is to reach kids across the world to give them a little extra educational advantage regardless of their location or schooling options.</string>
+  <string name="txt_why_free_content2">We want children to learn, which is why we built Coloring Games as a full featured app with no third party ads or in-app purchases. It's easy to download and it doesn’t cost a thing, just tap and start the fun.</string>
+  <string name="txt_why_free_content3">Parents can do their part to help, as well. Share this app with friends, family, daycares, and preschools. Post about it on Facebook or Twitter. Even one mention can make a huge difference in a child's life.</string>
+  <string name="txt_why_free_content4">It's tough to find good, kid friendly games these days. We at RV AppStudios are parents ourselves, so we know this challenge firsthand. It’s our goal to keep making free educational apps for kids, but we need your help to spread the word. Together, we can make a difference!</string>
+  <string name="txt_why_free_content5">Thank you for caring about children's education!  </string>
+  <string name="txt_why_free_content6">- RV AppStudios Management</string>
+
+
+<string name = "txt_EN">English</string>
+<string name = "txt_HI">हदी</string>
+<string name = "txt_MR">मराठी</string>
+<string name = "txt_ES">Español</string>
+<string name = "txt_FR">Français</string>
+<string name = "txt_DE">Deutsch</string>
+<string name = "txt_PT">Português</string>
+<string name = "txt_RU">русски</string>
+<string name = "txt_FBShareTextTitle">Coloring Games</string>
+<string name = "txt_FBShareText">Painting and coloring app designed for kids, completely free to enjoy! A fun way to keep your toddler entertained for hours! Download now! </string>
+<string name = "txt_WhatsappShareText">Free coloring book app for children to paint and draw in. Free from third party ads, and there are no in-app purchases. </string>
+<string name = "txt_TwitterShareText">Fun and free color &amp; paint app for kids, #toddlers, and families. Download now.</string>
+<string name = "txt_GmailSubject">Free game for kids – thought you would like it!</string>
+<string name = "txt_GmailShareText_1">Coloring Games is a fun and free color &amp; paint app for kids, toddlers, and families.</string>
+<string name = "txt_GmailShareText_2">Best of all, Coloring Games is full-featured and free from in-app purchases and third-party advertisements. Toddlers and adults can enjoy together without interruption.</string>
+<string name = "txt_GmailShareText_3">Download now and let the learning adventure begin </string>
+<string name = "txt_GeneralShareText">Coloring Games designed for kids, completely free to enjoy! A fun way to keep your toddler entertained for hours! Download now </string>
+<string name = "txtPassionProjectMessengerShare" ScaleFactor= "1">I love #ColoringGames by RV AppStudios, turning colors into a game by creating #PassionProject for kids.</string>
+<string name="txtOurStory_message_Amazon" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject![www.rvappstudios.com]</string>
+
+ <string name="txtChangeLanguageHere_EN">Change preferred language here.</string>
+
+  <string name="txtDearParents">Dear Parents,</string>
+  <string name="txtParentsInfoNote1">Jigsaw Puzzles Clash is our latest game built for family-friendly entertainment. It includes hundreds of free puzzles, two jigsaw modes, custom puzzle creation, and both single and multiplayer options.</string>
+  <string name="txtParentsInfoNote2">We have not included a link here because the game is not listed under Google Family. You can find it by searching for "Jigsaw Puzzles Clash" in the Google Play Store.</string>
+  <string name="txtParentsInfoNote3">We went out of our way to make sure the new game is a fun experience. It's free to download, too, so grab it and enjoy!</string>
+  <string name="txtThanksForSupport">Thanks for your support!</string>
+  <string name="txtTeamName">RV AppStudios Team</string>
+
+  <string name="txtWhyFreeTitle1" comment="This is a title of the why free section. Tell user for free educational kids game. See the attached image for reference. (txtWhyFreeTitle1.JPG)">FREE EDUCATION</string>
+  <string name="txtWhyFreeDesc1" comment="This is a a description for parents to inform them we want to reach kids across the world and give them an educational advantage. See the attached image for reference. (txtWhyFreeTitle1.JPG)">Education is important for young minds. Unfortunately, many children in cities, towns, and remote areas around world have poor access to quality learning materials. With this app, we can make difference.</string>
+
+  <string name="txtWhyFreeTitle2" comment="This is a title of the share paragraph. See the attached image for reference. (txtWhyFreeTitle2.JPG)">SHARING</string>
+<string name="txtWhyFreeDesc2" comment="This is a text to inform user that share this app with friends, family, schools, daycares, non-profit organizations, or simply post about it on Facebook or Twitter. One share, one tweet, can make a huge difference. See the attached image for reference. (txtWhyFreeTitle2.JPG)">Technology can help us reach children across globe and give them head start with free educational tools. You can help by sharing this app with other parents, daycares, non-profits, and friends. All it takes is few seconds to change lives of countless children.</string>
+
+
+  <string name="txtWhyFreeTitle3">GIFT OF LEARNING</string>
+  <string name="txtWhyFreeDesc3">We built our educational apps for one reason: to help kids learn. We're parents ourselves, and we know how difficult it is to find teaching materials that children enjoy. This app is our way of helping kids discover the joys of learning and empower them through education.</string>
+
+  <string name="txtQuickFacts">Quick Facts</string>
+  <string name="txtShareToSupport">Share if you support education</string>
+  <string name="txt1MUsers">1 MILLION MONTHLY APP USERS AND COUNTING</string>
+  <string name="txtQuickFact1">25,000,000 kids have never attended primary school.</string>
+  <string name="txtQuickFact2">131 million girls worldwide are out of school (2015).</string>
+  <string name="txtQuickFact3">274 million primary school children worldwide are not learning basic foundational skills necessary to lead productive and healthy lives.</string>
+  <string name="txtQuickFact4">Education is the most powerful weapon which you can use to change the world. - Nelson Mandela</string>
+  <string name="txtQuickFact5">150 million children ages 3 to 5 who do not have access to pre-primary education.</string>
+  <string name="txtQuickFact6">Education = the key to unlock the limitless potential.</string>
+
+
+  <string name="txt_ABC_Name">ABC Kids - Tracing &amp; Phonics</string>
+  <string name="txt_ABC_Desc">Fun phonics &amp; alphabet tracing game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_Spell_Name">ABC Spelling - Spell &amp; Phonics</string>
+  <string name="txt_Spell_Desc">Best free spelling and phonics game for toddlers, preschool &amp; kindergarten kids!</string>
+  <string name="txt_123_Name">123 Numbers - Count &amp; Tracing</string>
+  <string name="txt_123_Desc">Fun free way for toddlers &amp; preschoolers to learn numbers, counting, &amp; tracing.</string>
+  <string name="txt_Math_Name">Math Kids - Add, Subtract, Count, and Learn</string>
+  <string name="txt_Math_Desc">Fun free way for preschoolers to learn addition, subtraction, counting and math!</string>
+  <string name="txt_Color_Name">Colors &amp; Shapes - Kids Learn Color and Shape</string>
+  <string name="txt_Color_Desc">A free game for kids that teaches colors and shapes through fun learning games!</string>
+  <string name="txt_Puzzle_Name">Puzzle Kids - Animals Shapes and Jigsaw Puzzles</string>
+  <string name="txt_Puzzle_Desc">A fun, free, and educational jigsaw puzzle game for kids and preschoolers.</string>
+
+
+
+ -->
+  <string name="txt_TitleLanguage">isiZulu</string>
+  <string name="txt_Kezako" ScaleFactor="1">Word Spin: Word Games</string>
+  <string name="txt_Pieces" ScaleFactor="1">Puzzles: Jigsaw Puzzle Games</string>
+  <!-- YouTube NEW - START -->
+  <string name="txt_bus">WHEELS ON THE BUS</string>
+  <string name="txt_abc">LEARN ABC LETTERS</string>
+  <string name="txt_123">LEARN 123 NUMBERS</string>
+  <string name="txt_bingo">BINGO SONG</string>
+  <string name="txt_twinkle">TWINKLE TWINKLE</string>
+  <string name="txt_spider">ITSY BITSY SPIDER</string>
+  <string name="txt_kidscaps">KIDS</string>
+  <string name="txt_rvappstudiosYT">I-RV AppStudios manje iku-YouTube</string>
+  <string name="txt_textrhymesYT">Izingoma Zezemfundo Nemilolozelo Yezingane ku-YouTube</string>
+  <!-- YouTube NEW - END -->
+  <!-- NEW FOR BABY GAME -->
+  <string name="txt_photofun">Amazwi Okuqala</string>
+  <string name="txt_videofun">Ukuzijabulisa Kwevidiyo</string>
+  <string name="txt_musicfun">Igumbi Lomculo</string>
+  <string name="txt_popfun">I-Pop 'n Play</string>
+  <string name="txt_fireworkfun">Iziqhumane</string>
+  <string name="txt_balloonpop">Amabhaluni Avamile</string>
+  <string name="txt_animalpop">Amabhaluni Ezilwane</string>
+  <string name="txt_smileypop">Ubuso Obuhlekayo</string>
+  <string name="txt_fruitsmash">Isithelo Smash</string>
+  <string name="txt_phonemode">Ucingo Lwengane</string>
+  <string name="txt_rhymesmode">Hlabelela Imilolozelo</string>
+  <string name="txt_playrhymesmode">Dlala Imilolozelo</string>
+  <string name="txt_animalsoundmode">Imisindo Yezilwane</string>
+  <string ScaleFactor="1" name="txtInstrumentLock_Setting">Bonisa Inkinobho Yokukhiya (Igumbi Lomculo)</string>
+  <string ScaleFactor="1" name="txtHoldToLockInstrument">Bamba Ukuze Ukhiye Ithuluzi</string>
+  <string ScaleFactor="1" name="txtHoldToUnLockInstrument">Bamba Ukuze Uvule Insimbi</string>
+  <string ScaleFactor="1" name="txtInstrumentUnlocked">Insimbi Ivuliwe</string>
+  <string ScaleFactor="1" name="txtInstrumentLocked">Insimbi Ikhiyiwe</string>
+  <string name="txt_anim_repepeate">Ukuphindwa Kwezithombe Ezinyakazayo</string>
+  <string name="txt_fun_speed">Isivinini se-Pop Animation</string>
+  <string name="txt_slow">Kancane</string>
+  <string name="txt_medium">Maphakathi</string>
+  <string name="txt_fast">Ngokushesha</string>
+  <string name="txt_download_photo_video">Thwebula Izithombe</string>
+  <string name="txt_customize_category">Enza ngendlela oyifisayo Isigaba Samagama Okuqala</string>
+  <string name="txt_customize_category_title">Enza ngendlela oyifisayo Isigaba</string>
+  <string name="txt_cat_on_enter">Bonisa Isigaba ekuqaleni</string>
+  <string name="txt_vibration">Ukudlidliza (Ifoni Yengane Neziqhumane)</string>
+  <string name="txt_vibration1">Ukudlidliza</string>
+  <string name="txt_download_complete">Ukulanda Kuqediwe</string>
+  <string name="txt_download_detail">Izithombe zakho ezintsha zilandiwe!</string>
+  <string name="txt_ok">KULUNGILE</string>
+  <string name="txt_note">Qaphela</string>
+  <string name="txt_photo_bundle">Ilanda Inqwaba Yezithombe</string>
+  <string name="txt_download_video">Ilanda ividiyo</string>
+  <string name="txt_downloading">Iyalanda</string>
+  <string name="txt_mayTakeTime">Lokhu kungase kuthathe amaminithi ambalwa ukuqeda. Ungadlala ezinye izindlela zomdlalo ngenkathi ulindile.</string>
+  <string name="txt_Other_mayTakeTime">Kubonakala sengathi ukulanda sekuvele kuyasebenza, sicela uzame ngemva kwesikhathi esithile.</string>
+  <string name="txt_play_other_mode">Dlala Enye Imodi</string>
+  <!-- <string name="txt_download_detail">It may time a few minutes to complete. Meanwhile, you can vs.</string> -->
+  <string name="txt_note_detail">Sihlinzeka ngezinhlelo zethu zokusebenza mahhala, kodwa ukunakekela amaseva kubiza imali. Ngalesi sizathu, kufanele sikhawulele ukudluliselwa. Buya emahoreni angu-24 ukuze ulande futhi.</string>
+  <string name="txt_photos">Izithombe</string>
+  <string name="txt_videos">Amavidiyo</string>
+  <string name="txt_download_photos">Thwebula Izithombe</string>
+  <string name="txt_video_coomingnsoon">Amavidiyo engeziwe ayeza maduze!</string>
+  <string name="txt_photo_coomingnsoon">Izithombe ezengeziwe ziyeza maduze!</string>
+  <string name="txt_select_video">Khetha Ividiyo</string>
+  <string name="txt_download_more_video">Landa amavidiyo amaningi mahhala</string>
+  <string name="txt_select_category">Khetha Isigaba</string>
+  <string name="txt_select_all">Khetha konke</string>
+  <string name="txt_play">Dlala</string>
+  <string name="txt_new_update_avaibale">Okuqukethwe Okusha Kuyatholakala</string>
+  <string name="txt_downloadfromsetting_detail">Ukwenza izinhlelo zokusebenza zezingane yi-#PassionProject yethu futhi umgomo wethu uwukudala izinhlelo zokusebenza zemfundo zamahhala ngaphandle kwezikhangiso nokuthenga ngaphakathi nohlelo.</string>
+  <string name="txt_downloadfromsetting_parent">Abazali bangalanda okuqukethwe okusha, kwamahhala ngokuvakashela isikrini Sezilungiselelo.</string>
+  <string name="txt_download_limit_header">Umkhawulo Wokulanda Ufinyelelwe</string>
+  <string name="txt_download_limit_detail">Dlala izigaba ezilandiwe bese ubuya emizuzwini embalwa</string>
+  <string name="txt_ply_with_souund">Lo mdlalo uklanyelwe ukuthi udlalwe ngomsindo. Ukuyivala kungase kube nomthelela ekufundeni kwengane yakho. Uqinisekile ukuthi ufuna ukwenza lokhu?</string>
+  <string name="txtDeleteRhymes">SUSA IMIDLALO</string>
+  <string name="txtDeleteRhymesConfirm">Uqinisekile ukuthi ufuna ukususa imvumelwano ekhethiwe?</string>
+  <string name="txtRhymes">IMIDLALO</string>
+  <string name="txtRhymesDeleteTitle">Susa I-Rhyme</string>
+  <string name="txt_downloadRhymes_detail">Imvumelwano elandiwe isilungele ukudlala.</string>
+  <string name="txt_connection_lost_error">Iphutha Lokuxhuma!</string>
+  <string name="txt_No_Rhymes">Awekho Ama-Rhyme</string>
+  <string ScaleFactor="1" name="txt_gamename">Imidlalo Yezingane: Upiyano, Ucingo Lwezingane, Amagama Okuqala</string>
+  <string ScaleFactor="1" name="txt_gamenameiOS">Imidlalo Yezingane: Upiyano, Ucingo Lwezingane, Amagama Okuqala</string>
+  <string ScaleFactor="1" name="txt_ResetDownloadData">Sihlele kabusha izigaba zethu, futhi kungase kudingeke ukuthi ulande kabusha ezinye zezithombe.</string>
+  <string name="txt_MoreDownload">Khipha ku-internet Okuningi</string>
+  <string name="txt_download_limit_detail_1">Ukuze ulande imilolozelo eyengeziwe sicela ubuye emizuzwini embalwa</string>
+  <string name="txt_Other_mayTakeTimeRhymes">Kungase kuthathe amaminithi ambalwa ukuqeda. Okwamanje, ungaqhubeka neminye imilolozelo.</string>
+  <string ScaleFactor="1" name="txtEarlyAccess">UKUFINYELELA NGASEMVA</string>
+  <string ScaleFactor="1" name="txtNewGame">UMDLALO OMUSHA</string>
+  <!-- New tag for Download limit for Rhymes download Start -->
+  <string ScaleFactor="1" name="txtDownloadLimitOver">Umkhawulo wokulanda ufinyelelwe, buya ngemva: HH:MM:SS</string>
+  <string ScaleFactor="1" name="txtWasyToSupportUs">IZINDLELA ZOKUSEKELA</string>
+  <string ScaleFactor="1" name="txtServerCost">Ukulanda imilolozelo nokunakekela uhlelo lokusebenza kunezindleko, esizikhokha ngenjabulo. Ungakwazi yini ukusisekela emkhankasweni wethu wokufinyelela izingane ngokwabelana nabanye abazali?</string>
+  <string ScaleFactor="1" name="txtGood">KUHLE</string>
+  <string ScaleFactor="1" name="txtShareWithFamilyLandscape">Yabelana nomndeni nabangane!</string>
+  <string ScaleFactor="1" name="txtShareWithFamily">Yabelana nomndeni nabangane!</string>
+  <string ScaleFactor="1" name="txtBtnShare">YABELANA</string>
+  <string ScaleFactor="1" name="txtBetter">NGCONO</string>
+  <string ScaleFactor="1" name="txtShareWithSchoolLandscape">Yabelana nesikole sendawo</string>
+  <string ScaleFactor="1" name="txtShareWithSchool">Yabelana nesikole sendawo</string>
+  <string ScaleFactor="1" name="txtBest">OKUHLE</string>
+  <string ScaleFactor="1" name="txtFollowUsDownloadLimit">SILANDELE</string>
+  <string ScaleFactor="1" name="txtGiveAwayInstaLimitTxt">Isipho Sabalandeli be-Instagram*</string>
+  <string ScaleFactor="1" name="txtTearmAndConditionLimit">*Kusebenza Imigomo Nemibandela..</string>
+  <string ScaleFactor="1" name="txtShuffleOn">Shova: Vuliwe/Valiwe</string>
+  <!-- EDIT: Shuffle: ON -->
+  <string ScaleFactor="1" name="txtShuffleOff">Shova: Vuliwe/Valiwe</string>
+  <!-- EDIT: Shuffle: OFF -->
+  <string ScaleFactor="1" name="txtRepeatOn">Phinda: Vuliwe/Valiwe</string>
+  <!-- EDIT: Repeat: ON -->
+  <string ScaleFactor="1" name="txtRepeatOff">Phinda: Vuliwe/Valiwe</string>
+  <!-- EDIT: Repeat: OFF -->
+  <string ScaleFactor="1" name="txtRepeatAllOn">Phinda konke: Vuliwe/Valiwe</string>
+  <!-- EDIT: Repeat all: ON -->
+  <string ScaleFactor="1" name="txtRepeatAllOff">Phinda konke: Vuliwe/Valiwe</string>
+  <!-- EDIT: Repeat all: OFF -->
+  <string ScaleFactor="1" name="txtFavoriteOn">Kwengezwe intandokazi</string>
+  <string ScaleFactor="1" name="txtFavoriteOff">Ikhishiwe kuntandokazi</string>
+  <string ScaleFactor="1" name="txtFavoriteRhymes">Imilolozelo Eyintandokazi</string>
+  <string ScaleFactor="1" name="txtFavoriteRhymesCenter">Imilolozelo eyintandokazi ka-[KIDS-NAME] izoboniswa lapha.</string>
+  <!-- New tag for Download limit for Rhymes download End -->
+  <string name="txtPrintableSmall">Okuphrintiwe</string>
+  <string name="txtOurStorySettingsNew">Indaba Yethu</string>
+  <string name="txt_animals">Izilwane</string>
+  <string name="txt_Download">Landa</string>
+  <string name="txt_SelectRhyme">Khetha I-Rhyme</string>
+  <string name="txt_MoreRhymesCap">EMINYE IMIDLALO</string>
+  <string name="txt_Next">Olandelayo</string>
+  <string name="txt_Previous">Ngaphambilini</string>
+  <string name="txtDeleteRhymesSmall">Susa Imilolozelo</string>
+  <!-- NO NEED LOCALIZATION -->
+  <string name="txt_why_free">Why Free and without Ads?</string>
+  <string name="txt_why_free_content1">Math Kids - Add, Subtract, Count, and Learn is a project born out of passion. Our goal is to reach kids across the world to give them a little extra educational advantage regardless of their location or schooling options.</string>
+  <string name="txt_why_free_content2">We want children to learn, which is why we built Math Kids as a full featured app with no third party ads or in-app purchases. It's easy to download and it doesn’t cost a thing, just tap and start the fun.</string>
+  <string name="txt_why_free_content3">Parents can do their part to help, as well. Share this app with friends, family, daycares, and preschools. Post about it on Facebook or Twitter. Even one mention can make a huge difference in a child's life.</string>
+  <string name="txt_why_free_content4">It's tough to find good, kid friendly games these days. We at RV AppStudios are parents ourselves, so we know this challenge firsthand. It’s our goal to keep making free educational apps for kids, but we need your help to spread the word. Together, we can make a difference!</string>
+  <string name="txt_why_free_content5">Thank you for caring about children's education! </string>
+  <string name="txt_why_free_content6">- RV AppStudios Management</string>
+  <string name="txt_TitleLanguage">Zulu</string>
+  <string name="txtWhyFreeTitle1">FREE EDUCATION</string>
+  <string name="txtWhyFreeDesc1">Education is important for young minds. Unfortunately, many children in cities, towns, and remote areas around the world have poor access to quality learning materials. With this app, we can make a difference.</string>
+  <string name="txtWhyFreeTitle2">SHARING</string>
+  <string name="txtWhyFreeDesc2">Technology can help us reach children across the globe and give them a head start with free educational tools. You can help by sharing this app with other parents, daycares, non-profits, and friends. All it takes is a few seconds to change the lives of countless children.</string>
+  <string name="txtWhyFreeTitle3">GIFT OF LEARNING</string>
+  <string name="txtWhyFreeDesc3">We built our educational apps for one reason: to help kids learn. We're parents ourselves, and we know how difficult it is to find teaching materials that children enjoy. This app is our way of helping kids discover the joys of learning and empower them through education.</string>
+  <string name="txtQuickFacts">Quick Facts</string>
+  <string name="txtShareToSupport">Share if you support education</string>
+  <string name="txt1MUsers">1 MILLION MONTHLY APP USERS AND COUNTING</string>
+  <string name="txtQuickFact1">25,000,000 kids have never attended primary school.</string>
+  <string name="txtQuickFact2">131 million girls worldwide are out of school (2015).</string>
+  <string name="txtQuickFact3">274 million primary school children worldwide are not learning basic foundational skills necessary to lead productive and healthy lives.</string>
+  <string name="txtQuickFact4">Education is the most powerful weapon which you can use to change the world. - Nelson Mandela</string>
+  <string name="txtQuickFact5">150 million children ages 3 to 5 who do not have access to pre-primary education.</string>
+  <string name="txtQuickFact6">Education=the key to unlock the limitless potential.</string>
+  <string name="txtOurStoryBtnTxt" ScaleFactor="1">OUR STORY</string>
+  <string name="txtWhyItsFreeBannerPage1Title" ScaleFactor="1">OUR STORY</string>
+  <string name="txtWhyItsFreeBannerPage2Title" ScaleFactor="1">Why Giving Back Is Important?</string>
+  <string name="txtWhyItsFreeBannerPage3Title" ScaleFactor="1">How do we keep our kids' apps free?</string>
+  <string name="txtWhyItsFreeBannerPage4Title" ScaleFactor="1">OUR IMPACT - 250+ Million Downloads Makes a Difference</string>
+  <string name="txtShareSpreadStory" ScaleFactor="1">Share Our Story, Help 
+Spread The Word!</string>
+  <string name="txtWhyItsFreeBannerPage1Txt1" ScaleFactor="1">Take a moment to look at your children and think 
+about where you want them to be in 10, 20 or 30 
+years. What opportunities do you want them to have 
+in life? A good education? A position from where they 
+can make a positive difference for their families and 
+community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2" ScaleFactor="1">Our children are our future, and they deserve the best 
+opportunities we as parents and communities can 
+give them. But not all parents have the time or ability 
+to help their children with their homework. And most 
+of us, as parents, can probably recognize the wish for 
+our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3" ScaleFactor="1">When I became a parent, I knew I would do everything to 
+give my daughter the best education and the best 
+opportunities as she grows up. But at the same time, 
+I felt it was unfair that tens of millions of kids all over the 
+world, would not get the same opportunity for even a basic 
+education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4" ScaleFactor="1">That’s why I decided to launch the educational apps 
+branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early 
+start learning essential skills like counting, spelling, 
+and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1" ScaleFactor="1">Children are meant to learn by playing games and 
+having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’ 
+apps that lets children develop their creativity and test 
+their intelligence with fun jigsaw puzzles, challenging 
+memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2" ScaleFactor="1">Mobile devices and internet connection is becoming 
+available in all corners of the world. 
+That is our opportunity as app developers to reach 
+and make a positive difference for children 
+who do not have access to schools or books, 
+but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3" ScaleFactor="1">Our apps are developed to give preschoolers from all 
+corners of the world an educational advantage, 
+but especially to teach those kids who otherwise 
+don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4" ScaleFactor="1">Because getting an early start learning universal skills cre-
+ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1" ScaleFactor="1">My team and I have been blessed to be able to make a 
+living doing what we love - developing gaming apps 
+(for adults). Now we want to give back to children 
+around the world by investing our company profits 
+into creating some of the most popular apps for 
+toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1" ScaleFactor="1">- We simply find making a difference much more 
+rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or 
+in-app promotions. That’s why we keep our kids’ 
+applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>No in-app</b>]]><![CDATA[<b>purchases.</b>]]> The only way we can make preschool 
+learning apps available to all children, is by keeping it 
+100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3" ScaleFactor="1">Every time we read reviews from happy parents, telling us 
+how much their children have developed using our apps 
+and playing our games, it shows us that our tiny 
+contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4" ScaleFactor="1">We hope our efforts can inspire others to give back 
+and make a difference. Especially that the children 
+getting a head start through pre-school learning apps, 
+becomes the future leaders of change in their 
+communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1" ScaleFactor="1">So far, more than 250 million people have downloaded 
+our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently</b>]]><![CDATA[<b> that’s over 10 million downloads every month!</b>]]> More than 
+two-thirds (7 million) of those downloads come from 
+parents wanting to help their kids begin learning from 
+an early age, effectively reducing the risk of falling 
+behind as they start in school. It’s these millions of 
+children around the world getting a chance for a better 
+future that fuels our passion to continue!</string>
+  <string name="txtWhyItsFreeBannerPage1Txt1Tall" ScaleFactor="1">Take a moment to look at your children and think about where you want them to be in 10, 20 or 30 years. What opportunities do you want them to have in life? A good education? A position from where they can make a positive difference for their families and community? </string>
+  <string name="txtWhyItsFreeBannerPage1Txt2Tall" ScaleFactor="1">Our children are our future, and they deserve the best opportunities we as parents and communities can give them. But not all parents have the time or ability to help their children with their homework. And most of us, as parents, can probably recognize the wish for our kids to receive a better education than we had. </string>
+  <string name="txtWhyItsFreeBannerPage1Txt3Tall" ScaleFactor="1">When I became a parent, I knew I would do everything to give my daughter the best education and the best opportunities as she grows up. But at the same time, I felt it was unfair that tens of millions of kids all over the world, would not get the same opportunity for even a basic education or learning to read and write.</string>
+  <string name="txtWhyItsFreeBannerPage1Txt4Tall" ScaleFactor="1">That’s why I decided to launch the educational apps branch of <![CDATA[<b>RV AppStudios</b>]]> to help children get an early start learning essential skills like counting, spelling, and math… And giving those apps away for <![CDATA[<b>FREE!</b>]]></string>
+  <string name="txtWhyItsFreeBannerPage1Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage2Txt1Tall" ScaleFactor="1">Children are meant to learn by playing games and having fun! So we develop entertaining <![CDATA[<b>FREE</b>]]> kids’ apps that lets children develop their creativity and test their intelligence with fun jigsaw puzzles, challenging memory games, and much more.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt2Tall" ScaleFactor="1">Mobile devices and internet connection is becoming available in all corners of the world. That is our opportunity as app developers to reach and make a positive difference for children who do not have access to schools or books, but whose parents have a smartphone. </string>
+  <string name="txtWhyItsFreeBannerPage2Txt3Tall" ScaleFactor="1">Our apps are developed to give preschoolers from all corners of the world an educational advantage, but especially to teach those kids who otherwise don’t have the opportunity to get a basic education.</string>
+  <string name="txtWhyItsFreeBannerPage2Txt4Tall" ScaleFactor="1">Because getting an early start learning universal skills cre-ates better opportunities for children everywhere! </string>
+  <string name="txtWhyItsFreeBannerPage3Txt1Tall" ScaleFactor="1">My team and I have been blessed to be able to make a living doing what we love - developing gaming apps (for adults). Now we want to give back to children around the world by investing our company profits into creating some of the most popular apps for toddlers and children eager to have fun and learn.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt1-1Tall" ScaleFactor="1">- We simply find making a difference much more rewarding than getting rich ourselves.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt2Tall" ScaleFactor="1">We believe that kids shouldn't be influenced by ads or in-app promotions. That’s why we keep our kids’ applications <![CDATA[<b>100% AD FREE</b>]]> and with <![CDATA[<b>NO in-app purchases.</b>]]> The only way we can make preschool learning apps available to all children, is by keeping it 100% free to use.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt3Tall" ScaleFactor="1">Every time we read reviews from happy parents, telling us how much their children have developed using our apps and playing our games, it shows us that our tiny contribution to our local and global society are worth it!</string>
+  <string name="txtWhyItsFreeBannerPage3Txt4Tall" ScaleFactor="1">We hope our efforts can inspire others to give back and make a difference. Especially that the children getting a head start through pre-school learning apps, becomes the future leaders of change in their communities.</string>
+  <string name="txtWhyItsFreeBannerPage3Txt5Tall" ScaleFactor="1">- Founder of RV AppStudios</string>
+  <string name="txtWhyItsFreeBannerPage4Txt1Tall" ScaleFactor="1">So far, more than 250 million people have downloaded our mobile games and Free Kids’ Apps. <![CDATA[<b>- Currently that’s over 10 million downloads every month!</b>]]> More than two-thirds (7 million) of those downloads come from parents wanting to help their kids begin learning from an early age, effectively reducing the risk of falling behind as they start in school. It’s these millions of children around the world getting a chance for a better future that fuels our passion to continue!</string>
+  <string name="txtShareNow1">SUPPORT KIDS EDUCATION</string>
+  <string name="txtShareNow2">Please share and support kids education. Tell parents, teachers, schools and non-profits. Thank you!</string>
+  <string name="txtShareNow3">Your reviews and support inspire us to create more free kids apps.</string>
+  <string name="txtShareNow4">Support us in our goal of helping 1 billion kids!</string>
+  <string name="txtShareNow">Share Now</string>
+  <string name="txt_FBShareText">The best way for kids to learn addition, subtraction, counting and math! Download now.</string>
+  <string name="txt_WhatsappShareText">Math Kids is a free educational learning game that helps pre-K children learn to count, add, and subtract, all for FREE!</string>
+  <string name="txt_TwitterShareText">Math Kids is a fun and free way for kindergarten kids to learn counting and #math skills. Download now.</string>
+  <string name="txt_GmailSubject">Free educational game for kids - thought you would like it!</string>
+  <string name="txt_GmailShareText_1">Math Kids is a free educational learning game that helps pre-K children learn to count, add, and subtract.</string>
+  <string name="txt_GmailShareText_2">Best of all, Math Kids is absolutely free on iOS and Android, with no third party ads, paywalls, or other distractions.</string>
+  <string name="txt_GmailShareText_3">Download now and see just how much your child can learn.</string>
+  <string name="txt_GeneralShareText">Math Kids is the best way for kids to learn addition, subtraction, counting and math. Download now</string>
+  <string name="123_Numbers" ScaleFactor="1">123 Numbers</string>
+  <string name="ABC_Kids" ScaleFactor="1">ABC Kids</string>
+  <string name="ABC_Spelling" ScaleFactor="1">ABC Spelling</string>
+  <string name="Baby_Games" ScaleFactor="1">Baby Games</string>
+  <string name="Colors_Shapes" ScaleFactor="1">Colors &amp; Shapes</string>
+  <string name="Math_Kids" ScaleFactor="1">Math Kids</string>
+  <string name="Multiplication_Kids" ScaleFactor="1">Multiplication Kids</string>
+  <string name="Puzzle_Kids" ScaleFactor="1">Puzzle Kids</string>
+  <string name="Coloring_Games" ScaleFactor="1">Coloring Games</string>
+  <string name="Sight_Words" ScaleFactor="1">Sight Words</string>
+  <string name="Math_Games" ScaleFactor="1">Math Games</string>
+  <string name="Number_Kids" ScaleFactor="1">Number Kids</string>
+  <string name="Drawing_Games" ScaleFactor="1">Drawing Games</string>
+  <string name="Word_Search" ScaleFactor="1">Word Search</string>
+  <string name="Jigsaw_Puzzles_Clash" ScaleFactor="1">Jigsaw Puzzles</string>
+  <string name="Balloon_Paradise" ScaleFactor="1">Balloon Paradise</string>
+  <string name="Christmas_Cookie" ScaleFactor="1">Christmas Cookie</string>
+  <string name="Fruit_Cube_Blast" ScaleFactor="1">Fruit Cube Blast</string>
+  <string name="Gummy_Paradise" ScaleFactor="1">Gummy Paradise</string>
+  <string name="Ice_Cream_Paradise" ScaleFactor="1">Ice Cream Paradise</string>
+  <string name="Pastry_Pop_Blast" ScaleFactor="1">Pastry Pop Blast</string>
+  <string name="Find_The_Differences" ScaleFactor="1">Find The Differences</string>
+  <string name="4_Pics_1_Word" ScaleFactor="1">Pics - Guess the word</string>
+  <string name="2_Pics_1_Word" ScaleFactor="1">Word Pics - Word Games</string>
+  <string name="Cake_Blast" ScaleFactor="1">Cake Blast</string>
+  <string name="Jewel_Gem" ScaleFactor="1">Jewel Gem</string>
+  <string name="Jigsaw_Puzzles_Hexa" ScaleFactor="1">Jigsaw Puzzles Hexa</string>
+  <string name="Odd_One" ScaleFactor="1">Find The Difference</string>
+  <string name="Color_Hexa" ScaleFactor="1">Block Puzzle</string>
+  <string name="txt_Kezako" ScaleFactor="1">Word Spin: Word Games</string>
+  <string name="txt_Pieces" ScaleFactor="1">Puzzles: Jigsaw Puzzle Games</string>
+  <string name="txtSelectLanguageInfo">Do you want to learn in ### or English?</string>
+  <string name="txt_Lang_EN">English</string>
+  <string name="txt_Lang_FR">Français 
+(French)</string>
+  <string name="txt_Lang_PT">Português 
+(Portuguese)</string>
+  <string name="txt_Lang_ES">Español 
+(Spanish)</string>
+  <string name="txt_Lang_RU">Русский 
+(Russian)</string>
+  <string name="txt_Lang_NL">Nɛðərləndz 
+(Dutch)</string>
+  <string name="txt_Lang_IT">Italiano 
+(Italian)</string>
+  <string name="txt_Lang_DE">Deutsch 
+(German)</string>
+  <string name="txt_Lang_ZHsi">简体中文 
+(Chinese Simplified)</string>
+  <string name="txt_Lang_ZHtr">繁體中文 
+(Chinese Traditional)</string>
+  <string name="txt_Lang_HI">हद 
+(Hindi)</string>
+  <string name="txt_Lang_MR">मराठी (Marathi)</string>
+  <string name="txt_Lang_JA">日本語 
+(Japanese)</string>
+  <string name="txt_Lang_IN">Bahasa Indonesia 
+(Indonesian)</string>
+  <string name="txt_Lang_DA">Dansk 
+(Danish)</string>
+  <string name="txt_Lang_KO">한국어 
+(Korean)</string>
+  <string name="txt_Lang_NO">Norsk 
+(Norwegian)</string>
+  <string name="txt_Lang_FI">Suomi 
+(Finnish)</string>
+  <string name="txt_Lang_SV">Svenska 
+(Swedish)</string>
+  <string name="txt_Lang_TR">Türkçe 
+(Turkish)</string>
+  <string name="txt_Lang_VI">Tiếng Việt 
+(Vietnamese)</string>
+  <string name="txt_Lang_CS">Čeština 
+(Czech)</string>
+  <string name="txt_Lang_MS">Bahasa Melayu 
+(Malay)</string>
+  <string name="txt_Lang_EL">Ελληνικά 
+(Greek)</string>
+  <string name="txt_Lang_PL">Polski 
+(Polish)</string>
+  <string name="txt_Lang_TH">ภาษาไทย 
+(Thai)</string>
+  <string name="txt_Lang_HU">Magyar 
+(Hungarian)</string>
+  <string name="txt_Lang_RO">Limba română 
+(Romanian)</string>
+  <string name="txt_Lang_AF">Afrikaans 
+(Afrikaans)</string>
+  <string name="txt_Lang_SW">Kiswahili 
+(Swahili)</string>
+  <string name="txt_Lang_ZU">isiZulu 
+(Zulu)</string>
+  <string name="txt_dear_Parents">Dear parents,</string>
+  <string name="txt_dear_parent_txt1">Jigsaw Puzzles Clash is our latest game built for family-friendly entertainment. It includes hundreds of free puzzles, two jigsaw modes, custom puzzle creation, and both single and multiplayer options.</string>
+  <string name="txt_dear_parent_txt2">We have not included a link here because the game is not listed under Google Family. You can find it by searching for "Jigsaw Puzzles Clash" in the Google Play Store</string>
+  <string name="txt_dear_parent_txt3">We went out of our way to make sure the new game is a fun experience. It's free to download, too, so grab it and enjoy!</string>
+  <string name="txt_dear_parent_txt4">Thanks for your support!</string>
+  <string name="txtPassionProjectHeader">Our Mission</string>
+  <string name="txtPassionProjectDesc">Our kids apps are our #PassionProject and our mission is to create amazing free kids apps with no ads or paywall. If you support our cause, we would really appreciate your support by sharing app!</string>
+  <string name="txtPassionProjectShare">Share if you support education</string>
+  <string name="txtOurStory_subject" ScaleFactor="1">Support Kids Education</string>
+  <string name="txtOurStory_message" ScaleFactor="1">RV AppStudios supports #kids education by creating Free Kids Apps as a #PassionProject! Doing my part by sharing their AMAZING story, of how they now get over 10 million monthly downloads &amp; are making a difference. [www.rvappstudios.com]</string>
+  <string name="txtShareFamily1" ScaleFactor="1">Found a fantastic new app that's perfect for teaching kids some of the basics. Completely free, no ads or anything!</string>
+  <string name="txtShareFamily2" ScaleFactor="1">Hey! Just wanted to reach out and share one of my favorite apps with you. It's perfect for helping kids learn, and it's completely free! </string>
+  <string name="txtShareSchool1" ScaleFactor="1">I've been using this smart, safe, and completely free learning app with my kids. I think other parents (and teachers!) would enjoy using it, too. No ads and no purchases, just free educational content!</string>
+  <string name="txtShareSchool2" ScaleFactor="1">My kids love using this free educational app at home. No ads, no payments, just fun learning games. I thought some of the teachers and parents would like it, too!</string>
+  <string name="txtShareBottomScroll">TRY OUR OTHER KID'S GAMES. SUPPORT US BY SHARING WITH OTHER PARENTS. FOLLOW ON INSTAGRAM @rvappstudios FOR LATEST UPDATES.</string>
+  <string name="txtYouTube">YouTube</string>
+  <string name="txtYT_Banner"><![CDATA[Nursery Rhymes & Kids Songs, Watch Us on<color=#E70000> YouTube!</color>]]></string>
+  <string name="txt_common">Common</string>
+  <string name="txt_common_words">Common Words</string>
+  <string name="txt_Domestic_Animals">Domestic Animals</string>
+  <string name="txt_Fruits">Fruits</string>
+  <string name="txt_Vegetables">Vegetables</string>
+  <string name="txt_Wild_Animals">Wild Animals</string>
+  <string name="txt_birds">Birds</string>
+  <string name="txt_Sea_Animals">Sea Animals</string>
+  <string name="txt_Toys">Toys</string>
+  <string name="txt_Cloths">Clothing</string>
+  <string name="txt_Food">Food</string>
+  <string name="txt_Flowers">Flowers</string>
+  <string name="txt_Transport">Transport</string>
+  <string name="txt_Numbers">Numbers</string>
+  <string name="txt_Nature">Nature</string>
+  <string name="txt_At_The_House">In The House</string>
+  <string name="txt_Instruments">Musical Instruments</string>
+  <string name="txt_InstrumentsTitle">Instruments</string>
+  <string name="txt_Learn_Rhymes">Learn Rhymes</string>
+  <string name="txt_Mixed_Photos">Mixed Photos</string>
+  <string name="txt_Insects">Insects</string>
+  <string name="Apple">Apple</string>
+  <string name="Ball">Ball</string>
+  <string name="Balloon">Balloon</string>
+  <string name="Banana">Banana</string>
+  <string name="Bath tub">Bathtub</string>
+  <string name="Bed">Bed</string>
+  <string name="Bib">Bib</string>
+  <string name="Bird">Bird</string>
+  <string name="Biscuit">Biscuit</string>
+  <string name="Book">Book</string>
+  <string name="Bottle">Bottle</string>
+  <string name="Bus">Bus</string>
+  <string name="Car">Car</string>
+  <string name="Carpet">Carpet</string>
+  <string name="Cat">Cat</string>
+  <string name="Chair">Chair</string>
+  <string name="Chocolate">Chocolate</string>
+  <string name="Clock">Clock</string>
+  <string name="Cloud">Cloud</string>
+  <string name="Comb">Comb</string>
+  <string name="Crib">Crib</string>
+  <string name="Cupcake">Cupcake</string>
+  <string name="Dog">Dog</string>
+  <string name="Doll">Doll</string>
+  <string name="Drum">Drum</string>
+  <string name="Egg">Egg</string>
+  <string name="Fan">Fan</string>
+  <string name="Fish">Fish</string>
+  <string name="Flower">Flower</string>
+  <string name="Glass">Glass</string>
+  <string name="Gloves">Gloves</string>
+  <string name="Hat">Hat</string>
+  <string name="Juice">Juice</string>
+  <string name="Lamp">Lamp</string>
+  <string name="Laptop">Laptop</string>
+  <string name="Milk">Milk</string>
+  <string name="Milk bottle">Milk Bottle</string>
+  <string name="Mobile">Mobile</string>
+  <string name="Mug">Mug</string>
+  <string name="Piano">Piano</string>
+  <string name="Pillow">Pillow</string>
+  <string name="Plate">Plate</string>
+  <string name="Potty tub">Potty Tub</string>
+  <string name="Rain">Rain</string>
+  <string name="Soap">Soap</string>
+  <string name="Socks">Socks</string>
+  <string name="Spoon">Spoon</string>
+  <string name="Stroller">Stroller</string>
+  <string name="T shirt">T-Shirt</string>
+  <string name="Table">Table</string>
+  <string name="Teddy bear">Teddy Bear</string>
+  <string name="Teether">Teether</string>
+  <string name="Tooth brush">Toothbrush</string>
+  <string name="Towel">Towel</string>
+  <string name="Tree">Tree</string>
+  <string name="TV">TV</string>
+  <string name="Xylophone">Xylophone</string>
+  <string name="Buffalo">Buffalo</string>
+  <string name="Camel">Camel</string>
+  <string name="Cow">Cow</string>
+  <string name="Donkey">Donkey</string>
+  <string name="Goat">Goat</string>
+  <string name="Horse">Horse</string>
+  <string name="Mouse">Mouse</string>
+  <string name="Ox">Ox</string>
+  <string name="Pig">Pig</string>
+  <string name="Rabbit">Rabbit</string>
+  <string name="Sheep">Sheep</string>
+  <string name="Squirrel">Squirrel</string>
+  <string name="Yak">Yak</string>
+  <string name="Bear">Bear</string>
+  <string name="Cheetah">Cheetah</string>
+  <string name="Deer">Deer</string>
+  <string name="Elephant">Elephant</string>
+  <string name="Fox">Fox</string>
+  <string name="Giraffe">Giraffe</string>
+  <string name="Gorilla">Gorilla</string>
+  <string name="Hamster">Hamster</string>
+  <string name="Hedgehog">Hedgehog</string>
+  <string name="Hippopotamus">Hippopotamus</string>
+  <string name="Kangaroo">Kangaroo</string>
+  <string name="Koala">Koala</string>
+  <string name="Lemur">Lemur</string>
+  <string name="Leopard">Leopard</string>
+  <string name="Lion">Lion</string>
+  <string name="Monkey">Monkey</string>
+  <string name="Panda">Panda</string>
+  <string name="Polar bear">Polar Bear</string>
+  <string name="Rat">Rat</string>
+  <string name="Rhinoceros">Rhinoceros</string>
+  <string name="Snake">Snake</string>
+  <string name="Tiger">Tiger</string>
+  <string name="Wolf">Wolf</string>
+  <string name="Zebra">Zebra</string>
+  <string name="Crab">Crab</string>
+  <string name="Crocodile">Crocodile</string>
+  <string name="Dolphin">Dolphin</string>
+  <string name="Jellyfish">Jellyfish</string>
+  <string name="Octopus">Octopus</string>
+  <string name="Puffer fish">Pufferfish</string>
+  <string name="Sea lion">Sea Lion</string>
+  <string name="Sea turtle">Sea Turtle</string>
+  <string name="Seahorse">Seahorse</string>
+  <string name="Seal">Seal</string>
+  <string name="Shark">Shark</string>
+  <string name="Shrimp">Shrimp</string>
+  <string name="Starfish">Starfish</string>
+  <string name="Walrus">Walrus</string>
+  <string name="Whale">Whale</string>
+  <string name="Goldfish">Goldfish</string>
+  <string name="Ant">Ant</string>
+  <string name="Beetle">Beetle</string>
+  <string name="Butterfly">Butterfly</string>
+  <string name="Caterpillar">Caterpillar</string>
+  <string name="Cockroach">Cockroach</string>
+  <string name="Cricket">Cricket</string>
+  <string name="Dragonfly">Dragonfly</string>
+  <string name="Frog">Frog</string>
+  <string name="Grasshopper">Grasshopper</string>
+  <string name="Honey bee">Bee</string>
+  <string name="Housefly">Housefly</string>
+  <string name="Ladybird">Ladybird</string>
+  <string name="Mosquito">Mosquito</string>
+  <string name="Snail">Snail</string>
+  <string name="Spider">Spider</string>
+  <string name="Bat">Bat</string>
+  <string name="Crow">Crow</string>
+  <string name="Cuckoo">Cuckoo</string>
+  <string name="Dove">Dove</string>
+  <string name="Duck">Duck</string>
+  <string name="Eagle">Eagle</string>
+  <string name="Flamingo">Flamingo</string>
+  <string name="Goose">Goose</string>
+  <string name="Hen">Hen</string>
+  <string name="Kingfisher">Kingfisher</string>
+  <string name="Kite">Kite</string>
+  <string name="Nightingale">Nightingale</string>
+  <string name="Ostrich">Ostrich</string>
+  <string name="Owl">Owl</string>
+  <string name="Parrot">Parrot</string>
+  <string name="Peacock">Peacock</string>
+  <string name="Peahen">Peahen</string>
+  <string name="Penguin">Penguin</string>
+  <string name="Pigeon">Pigeon</string>
+  <string name="Quail">Quail</string>
+  <string name="Robin">Robin</string>
+  <string name="Rooster">Rooster</string>
+  <string name="Sparrow">Sparrow</string>
+  <string name="Starling">Starling</string>
+  <string name="Swallow">Swallow</string>
+  <string name="Swan">Swan</string>
+  <string name="Toucan">Toucan</string>
+  <string name="Vulture">Vulture</string>
+  <string name="Waxwing">Waxwing</string>
+  <string name="Weaver bird">Weaver Bird</string>
+  <string name="Woodpecker">Woodpecker</string>
+  <string name="Apricot">Apricot</string>
+  <string name="Avocado">Avocado</string>
+  <string name="Blackberry">Blackberry</string>
+  <string name="Blueberry">Blueberry</string>
+  <string name="Cherry">Cherry</string>
+  <string name="Coconut">Coconut</string>
+  <string name="Dragon fruit">Dragon Fruit</string>
+  <string name="Grapes">Grapes</string>
+  <string name="Guava">Guava</string>
+  <string name="Kiwi">Kiwi</string>
+  <string name="Lemon">Lemon</string>
+  <string name="Lime">Lime</string>
+  <string name="Mango">Mango</string>
+  <string name="Orange">Orange</string>
+  <string name="Papaya">Papaya</string>
+  <string name="Peach">Peach</string>
+  <string name="Pear">Pear</string>
+  <string name="Pineapple">Pineapple</string>
+  <string name="Plum">Plum</string>
+  <string name="Pomegranate">Pomegranate</string>
+  <string name="Strawberry">Strawberry</string>
+  <string name="Watermelon">Watermelon</string>
+  <string name="Beet root">Beetroot</string>
+  <string name="Broccoli">Broccoli</string>
+  <string name="Cabbage">Cabbage</string>
+  <string name="Carrot">Carrot</string>
+  <string name="Cauliflower">Cauliflower</string>
+  <string name="Cucumber">Cucumber</string>
+  <string name="Eggplant">Eggplant</string>
+  <string name="Garlic">Garlic</string>
+  <string name="Ginger">Ginger</string>
+  <string name="Green bean">Green Bean</string>
+  <string name="Green chili">Green Chili</string>
+  <string name="Kale">Kale</string>
+  <string name="Lettuce">Lettuce</string>
+  <string name="Olives">Olives</string>
+  <string name="Onion">Onion</string>
+  <string name="Peas">Peas</string>
+  <string name="Potato">Potato</string>
+  <string name="Pumpkin">Pumpkin</string>
+  <string name="Red chili">Red Chili</string>
+  <string name="Red pepper">Red Pepper</string>
+  <string name="Spinach">Spinach</string>
+  <string name="Sweet corn">Sweet Corn</string>
+  <string name="Sweet potato">Sweet Potato</string>
+  <string name="Tomato">Tomato</string>
+  <string name="Yellow pepper">Yellow Pepper</string>
+  <string name="Bread">Bread</string>
+  <string name="Spaghetti">Spaghetti</string>
+  <string name="Bun">Bun</string>
+  <string name="Burger">Burger</string>
+  <string name="Butter">Butter</string>
+  <string name="Cake">Cake</string>
+  <string name="Candy">Candy</string>
+  <string name="Cheese">Cheese</string>
+  <string name="Cookie">Cookie</string>
+  <string name="Doughnut">Doughnut</string>
+  <string name="Ice">Ice</string>
+  <string name="Jam">Jam</string>
+  <string name="Pastry">Pastry</string>
+  <string name="Pie">Pie</string>
+  <string name="Pizza">Pizza</string>
+  <string name="Popcorn">Popcorn</string>
+  <string name="Rice">Rice</string>
+  <string name="Salad">Salad</string>
+  <string name="Sandwich">Sandwich</string>
+  <string name="Ice cream">Ice Cream</string>
+  <string name="Board">Board</string>
+  <string name="Bubble">Bubble</string>
+  <string name="Cap">Cap</string>
+  <string name="Diaper">Diaper</string>
+  <string name="Gift">Gift</string>
+  <string name="Globe">Globe</string>
+  <string name="Hammer">Hammer</string>
+  <string name="Hut">Hut</string>
+  <string name="Igloo">Igloo</string>
+  <string name="Joker">Joker</string>
+  <string name="Map">Map</string>
+  <string name="Net">Net</string>
+  <string name="Nut">Nut</string>
+  <string name="Paper">Paper</string>
+  <string name="Park">Park</string>
+  <string name="Piggy bank">Piggy Bank</string>
+  <string name="Pin">Pin</string>
+  <string name="Sandcastle">Sandcastle</string>
+  <string name="Slide">Slide</string>
+  <string name="Snow">Snow</string>
+  <string name="Swing">Swing</string>
+  <string name="Zip">Zip</string>
+  <string name="Backpack">Backpack</string>
+  <string name="Bag">Bag</string>
+  <string name="Bell">Bell</string>
+  <string name="Bin">Bin</string>
+  <string name="Blanket">Blanket</string>
+  <string name="Box">Box</string>
+  <string name="Bowl">Bowl</string>
+  <string name="Bulb">Bulb</string>
+  <string name="Can">Can</string>
+  <string name="Computer">Computer</string>
+  <string name="Cup">Cup</string>
+  <string name="Door">Door</string>
+  <string name="Flower pot">Flower Pot</string>
+  <string name="Fork">Fork</string>
+  <string name="House">House</string>
+  <string name="Jar">Jar</string>
+  <string name="Jug">Jug</string>
+  <string name="Key">Keys</string>
+  <string name="Knife">Knife</string>
+  <string name="Light">Light</string>
+  <string name="Lock">Lock</string>
+  <string name="Mattress">Mattress</string>
+  <string name="Mirror">Mirror</string>
+  <string name="Room">Room</string>
+  <string name="Shampoo">Shampoo</string>
+  <string name="Shower cap">Shower Cap</string>
+  <string name="Sofa">Sofa</string>
+  <string name="Spout cup">Spout Cup</string>
+  <string name="Toothpaste">Toothpaste</string>
+  <string name="Umbrella">Umbrella</string>
+  <string name="Vase">Vase</string>
+  <string name="Wardrobe">Wardrobe</string>
+  <string name="Window">Window</string>
+  <string name="Airplane">Airplane</string>
+  <string name="Ambulance">Ambulance</string>
+  <string name="Bicycle">Bicycle</string>
+  <string name="Boat">Boat</string>
+  <string name="Cable car">Cable Car</string>
+  <string name="Digger">Digger</string>
+  <string name="Fire engine">Fire Engine</string>
+  <string name="Fire truck">Fire Truck</string>
+  <string name="Helicopter">Helicopter</string>
+  <string name="Jeep">Jeep</string>
+  <string name="Motorcycle">Motorcycle</string>
+  <string name="Police car">Police Car</string>
+  <string name="Rickshaw">Rickshaw</string>
+  <string name="Scooter">Scooter</string>
+  <string name="Ship">Ship</string>
+  <string name="Skateboard">Skateboard</string>
+  <string name="Taxi">Taxi</string>
+  <string name="Tractor">Tractor</string>
+  <string name="Train">Train</string>
+  <string name="Truck">Truck</string>
+  <string name="Van">Van</string>
+  <string name="Wagon">Wagon</string>
+  <string name="Yacht">Yacht</string>
+  <string name="Rocket">Rocket</string>
+  <string name="Accordion">Accordion</string>
+  <string name="Bugle">Bugle</string>
+  <string name="Cornet">Cornet</string>
+  <string name="Cymbal">Cymbal</string>
+  <string name="Flute">Flute</string>
+  <string name="French horn">French Horn</string>
+  <string name="Guitar">Guitar</string>
+  <string name="Harp">Harp</string>
+  <string name="Maracas">Maracas</string>
+  <string name="Saxophone">Saxophone</string>
+  <string name="Tambourine">Tambourine</string>
+  <string name="Triangle bell">Triangle Bell</string>
+  <string name="Tuba">Tuba</string>
+  <string name="Violin">Violin</string>
+  <string name="Trumpet">Trumpet</string>
+  <string name="Bud">Bud</string>
+  <string name="Leaf">Leaf</string>
+  <string name="Rainbow">Rainbow</string>
+  <string name="River">River</string>
+  <string name="Sea">Sea</string>
+  <string name="Sky">Sky</string>
+  <string name="Star">Star</string>
+  <string name="Sun">Sun</string>
+  <string name="Daisy">Daisy</string>
+  <string name="Jasmine">Jasmine</string>
+  <string name="Lavender">Lavender</string>
+  <string name="Lily">Lily</string>
+  <string name="Lotus">Lotus</string>
+  <string name="Marigold">Marigold</string>
+  <string name="Orchid">Orchid</string>
+  <string name="Rose">Rose</string>
+  <string name="Sunflower">Sunflower</string>
+  <string name="Tulip">Tulip</string>
+  <string name="Blocks">Blocks</string>
+  <string name="Dart">Dart</string>
+  <string name="Dice">Dice</string>
+  <string name="Pinwheel">Pinwheel</string>
+  <string name="Plane">Plane</string>
+  <string name="Racket">Racket</string>
+  <string name="Rattle">Rattle</string>
+  <string name="Ring">Ring</string>
+  <string name="Toy horse">Toy Horse</string>
+  <string name="Whistles">Whistle</string>
+  <string name="Wobble toy">Wobble Toy</string>
+  <string name="Boot">Boot</string>
+  <string name="Coat">Coat</string>
+  <string name="Dress">Dress</string>
+  <string name="Frock">Frock</string>
+  <string name="Pant">Pant</string>
+  <string name="Scarf">Scarf</string>
+  <string name="Shirt">Shirt</string>
+  <string name="Shoes">Shoes</string>
+  <string name="Skirt">Skirt</string>
+  <string name="Slipper">Slipper</string>
+  <string name="Sweater">Sweater</string>
+  <string name="One">One</string>
+  <string name="Two">Two</string>
+  <string name="Three">Three</string>
+  <string name="Four">Four</string>
+  <string name="Five">Five</string>
+  <string name="Six">Six</string>
+  <string name="Seven">Seven</string>
+  <string name="Eight">Eight</string>
+  <string name="Nine">Nine</string>
+  <string name="Ten">Ten</string>
+  <string name="Eleven">Eleven</string>
+  <string name="Twelve">Twelve</string>
+  <string name="Thirteen">Thirteen</string>
+  <string name="Fourteen">Fourteen</string>
+  <string name="Fifteen">Fifteen</string>
+  <string name="Sixteen">Sixteen</string>
+  <string name="Seventeen">Seventeen</string>
+  <string name="Eighteen">Eighteen</string>
+  <string name="Nineteen">Nineteen</string>
+  <string name="Twenty">Twenty</string>
+  <!--  -->
+  <string name="txt_songsareinenglish">Izingoma zingesiNgisi.</string>
+  <string name="txtinspirationbehind">Ugqozi Lwezinhlelo Zokusebenza Zezingane</string>
+  <string name="txt_skip">Yeqa</string>
+  <string name="txt_wait">Linda</string>
+  <string name="txt_langdownloaded">Ulimi Lulandiwe</string>
+  <string name="txtInternetIssue">Uxhumano Lwe-inthanethi Olunensa</string>
+  <string name="title_IndianLanguages">INDIAN LANGUAGES</string>
+  <string name="title_OtherLanguages">EZINYE IZILIMI</string>
+  <string name="txt_ContinueIn">Qhubeka kokuthi ###</string>
+  <string name="txt_EnglishWord">English</string>
+  <string name="FindOurApp" ScaleFactor="1">Sesha ama-RV Appstudios ukuthola izinhlelo zethu zokusebenza</string>
+  <string name="Lucas_Friends" ScaleFactor="1">Lucas &amp; Friends by RV Appstudios iku-YouTube</string>
+  <string name="english_name">IsiNgisi</string>
+  <string name="UseOurApps">Izingane zisebenzisa izinhlelo zethu zokusebenza zemfundo njalo ngenyanga.</string>
+  <string name="Sendfeedback" ScaleFactor="1">Thumela impendulo</string>
+  <string name="Lucas_Room" ScaleFactor="1">Lucas Igumbi</string>
+  <string name="Intro_Text" ScaleFactor="1">Vakashela i-RVAppStudios.com ukuthola izindaba zakamuva!</string>
+  <string name="GiphyStickers" ScaleFactor="1">Ama-GIF nezitikha ezipopayi manje seziyatholakala!</string>
+  <string name="GiphyTenor" ScaleFactor="1">Sesha ku-@RVAppStudios kukhibhodi yakho ye-GIF</string>
+  <string name="txtChristmasMode" ScaleFactor="1">Thola Izinto</string>
+  <string name="Impact_together">Umthelela Singawenza Ndawonye</string>
+  <string name="For_Parents">Kubazali</string>
+  <string name="Message_Parents">Umlayezo Kubazali</string>
+  <string name="MessageForAdult1">Ngamunye wethu unesiphiwo esiyingqayizivele. Ngenza izinhlelo zokusebenza. Ungase ube uthisha omangalisayo, udokotela, iciko, njll. Njengokuthi ngabelana engikuthandayo mahhala, ngithemba ukuthi ngizokukhuthaza ukuthi wabelane ngamakhono akho. Ukusiza abanye kukwenza uzizwe ulungile futhi kukhuthaza abanye. Cabangela umthelela esingawenza ndawonye! U-Lucas &amp; Friends bahlose ukukhuthaza okuhle kubantu. Sicela usisekele ngokubuyisela kwabanye ngendlela yakho.
+</string>
+  <string name="txtSelectBoat">Khetha Isikebhe</string>
+  <string name="OurImpactKids1">Izingane zisebenzise izinhlelo zethu zokusebenza</string>
+  <string name="OurImpactKids">1 Billion</string>
+  <string name="Storage_low">Asikho isikhala esanele sokulondoloza</string>
+  <string name="txtLanguages">Izilimi</string>
+  <string name="Books_Tshirts">Izincwadi &amp; Izikibha</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: Umgomo wokwenza ukufunda kube mnandi &amp; kuyafinyeleleka! Izinhlelo zokusebenza zemfundo zamahhala, azikho izikhangiso, azikhokhwa izindleko - ukufunda okumsulwa, okujabulisayo kwezingane.</string>
+  <string name="FunGames">Imidlalo Ejabulisayo</string>
+  <string name="RateUsNew">Uyawujabulela umdlalo wethu? Ukubuyekeza kwakho kusiza ukusabalalisa umgomo wethu nezinhlelo zokusebenza zamahhala kwabanye abazali.</string>
+  <string name="txtShopingCartMode" ScaleFactor="1">Isuphamakethe</string>
+  <string name="txtUserChangeMsg1">Iphrofayela yengane ishintshe ngempumelelo.</string>
+  <!-- New Tags for Apparel -->
+  <string name="Apparel_Accessories">Izingubo Nezinsiza</string>
+  <string name="best_Seller">Umthengisi Ongcono Kakhulu</string>
+  <string name="we_Inspire">Sifaka Ugqozi Okuhle Ebantwini</string>
+  <string name="we_Inspire_msg">Lucas &amp; Friends baqale ngezinhlelo zokusebenza zezingane ezifundisayo zamahhala njengephrojekthi yothando ngaphandle kwezikhangiso noma ukuthenga ngaphakathi nohlelo. Sifisa ukwenza okuhle emhlabeni, ukubuyisela, nokwenza umthelela. Ngaphezulu kwe &lt;color=#ff0018&gt;&lt;size=55&gt;1 Billion&lt;/size&gt;&lt;/color&gt; izingane zifunde ezinhlelweni zethu zokusebenza zemfundo. &lt;color=#FF6400&gt;Asikaze sicabange ukwakha uhlobo lwezingane futhi sidayise amathoyizi ngelinye ilanga! &lt;/color&gt;</string>
+  <string ScaleFactor="1" name="Mission_Message">Lucas &amp; Friends: Umgomo wokwenza ukufunda kube mnandi &amp; kuyafinyeleleka! Izinhlelo zokusebenza zemfundo zamahhala, azikho izikhangiso, azikhokhwa izindleko - ukufunda okumsulwa, okujabulisayo kwezingane.</string>
+  <string name="we_Inspire_msg1">Siyabonga ngokusikhuthaza nangokuseseka kwenu.</string>
+  <string name="txtBrandTrust">BRAND ONGAYETHEMBA</string>
+  <string name="txtMission">Umgomo Ongawazisa</string>
+  <string name="help_us">Sisize</string>
+  <string name="movement_heading">Lucas &amp; Friends – Joyina iNhlangano Yethu</string>
+  <string name="movement_title_1">Ukuphefumulela Abazali, Ukunika Amandla Izingane, Ukwakha i-Forever Brand</string>
+  <string name="movement_descri_1">Asikaze sihlele ukwakha i-brand — sasifuna nje ukudala izinhlelo zokusebenza zokufunda zamahhala, ezisezingeni eliphezulu zezingane yonke indawo. Azikho izikhangiso. Azikho izindonga zokukhokha. Umusa, ubuhlakani, nothando kuphela. Lokho okwaqala njengesenzo esincane sokupha manje sekukhule kwaba yinto enkulu kakhulu — inhlangano yomhlaba wonke efinyelela izingane ezingaphezu kwezigidigidi emazweni angu-192.</string>
+  <string name="movement_title_2">Inhlangano Eyakhelwe Ngomusa</string>
+  <string name="movement_descri_2">ULucas &amp; Friends waqala njengomsebenzi wentshiseko ngabazali ababekholelwa ukuthi ukufunda kufanele kujabulise futhi kufinyeleleke kuwo wonke umntwana. Okwenza le nhlangano ibe namandla akuzona nje izinhlelo zethu zokusebenza noma amathoyizi — yimindeni eyabelana, ifundise, futhi ikhule nathi. Sisonke, sakhe i-brand eqhutshwa umusa, hhayi ukuhweba.</string>
+  <string name="movement_title_3">Inhloso Yethu</string>
+  <string name="movement_descri_3">Ukuze siqhubeke nokufunda mahhala kubo bonke abantwana, kuze kube phakade. Yonke ithoyizi, incwadi, kanye nendaba esiyidalayo kukhuthaza lowo msebenzi. Sakha lokho esikubiza ngokuthi 'i-Forever Kids Brand' — ekhuthaza abazali, ijabulise izingane, futhi ibuyisele ngomkhiqizo ngamunye.</string>
+  <string name="movement_title_4">Indlela Ongasiza Ngayo</string>
+  <string name="movement_descri_4_1">Cela izitolo zakho zasendaweni ukuthi ziphathe amathoyizi kaLucas &amp; Friends</string>
+  <string name="movement_descri_4_2">Tshela izinsizakalo zokusakaza ukuthi ufuna ukuzibona imibukiso kaLucas &amp; Friends</string>
+  <string name="movement_descri_4_3">Yabelana ngomsebenzi wethu ezinkundleni zokuxhumana bese ulandela i-@rvappstudios</string>
+  <string name="movement_descri_4_4">Thenga ithoyizi likaLucas &amp; Friends noma incwadi — konke ukuthenga kusiza ukuqhubeka nokufunda mahhala</string>
+  <string name="movement_title_5">Sisonke, Singenza Ukunikeza Okusha Kube Okuhle</string>
+  <string name="movement_descri_5">Sikholelwa ukuthi ukwenza okuhle kufanele kube yincazelo entsha yempumelelo. ULucas &amp; Friends uwubufakazi obuphilayo bokuthi ukupha kungavusa ukunyakaza komhlaba wonke. Joyina nathi ekwakheni ikusasa lapho yonke ingane ifunda khona ngothando, ukuhleka, kanye nomcabango.</string>
+  <string name="movement_title_6">Yiba Ingxenye Yendaba</string>
+  <string name="movement_descri_6">ULucas &amp; Friends ungaphezu nje kophawu lwezingane — umphakathi wabazali, othisha, kanye nabaphuphi bakha ikusasa eliqhakazile. Uma usisekela, uba yingxenye yendaba ezokhuthaza izizukulwane ezizayo. Ake sakhe umhlaba lapho ukubuyisela kuyindlela enhle kakhulu yokukhula.</string>
+  <string name="onboarding1_1">Izingane Eziyizigidi Eziyi-1. Amazwe Ayi-192. Izinhlelo Zokusebenza Eziyi-17.</string>
+  <string name="onboarding1_2">Okwaqala njengephupho elincane ukusiza izingane eziyi-1,000 sekukhule kwaba yinhlangano ethinte abantu abangaphezu kwezigidi eziyi-1.</string>
+  <string name="onboarding1_3">Njalo ngenyanga, izingane ezingaphezu kwezigidi ezingama-30 zifunda ngoLucas &amp; Friends, futhi konke akunazikhangiso nhlobo.</string>
+  <string name="onboarding1_4">Sisonke, sakha uhlobo lokufunda oluthandwa kakhulu emhlabeni.</string>
+  <string name="onboarding2_1">Yakhiwe Ngothando, Inikwe Amandla Ngomusa</string>
+  <string name="onboarding2_2">Asikaze siqale ukwakha inkampani. Sasifuna nje ukubuyisela. Isenzo esisodwa esincane somusa sakhula saba yinto enhle. Abazali babelane ngezinhlelo zethu zokusebenza, othisha bajoyina, futhi izingane zaqala ukufunda kusukela emadolobheni amancane kuya emadolobheni amakhulu emhlabeni jikelele.</string>
+  <string name="onboarding2_3">ULucas &amp; Friends bakhula ngoba abantu babekholelwa ekwenzeni okuhle.</string>
+  <string name="onboarding3_1">Ngiyabonga, Bazali</string>
+  <string name="onboarding3_2">Niyingxenye yento engavamile, inhlangano engakhelwe ezikhangisweni noma enzuzweni kodwa othandweni nasekupheni.</string>
+  <string name="onboarding3_3">Uma wabelana ngezinhlelo zethu zokusebenza, utshela umngane, noma uthenga ithoyizi likaLucas &amp; Friends, usiza ekuqhubekeni nokufunda mahhala kubantwana yonke indawo.</string>
+  <string name="onboarding3_4">Sisonke, sakha uphawu oluhlala njalo olufakazela ukuthi ukwenza okuhle kungashintsha umhlaba.</string>
+</resources>
